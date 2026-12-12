@@ -1,0 +1,188 @@
+{
+ "registered": {
+  "LectureBank|both": {
+   "n": 201,
+   "auc": 0.5534260178748758
+  },
+  "LectureBank|one_sample": {
+   "n": 150,
+   "auc": 0.42079999999999995
+  },
+  "LectureBank_fixed|lbfix_both": {
+   "n": 373,
+   "auc": 0.8813542265669926
+  },
+  "MOOC|both": {
+   "n": 381,
+   "auc": 0.9152773905770839
+  },
+  "MOOC|one_sample": {
+   "n": 150,
+   "auc": 0.9155555555555556
+  },
+  "University_Course|both": {
+   "n": 387,
+   "auc": 0.910509996792473
+  },
+  "University_Course|one_sample": {
+   "n": 150,
+   "auc": 0.9387555555555556
+  },
+  "L1_like": {
+   "est": 0.03811736164051416,
+   "ci95": [
+    -0.046530766231837606,
+    0.1285549325130648
+   ]
+  }
+ },
+ "olmo_p0": {
+  "LectureBank|both": {
+   "n": 201,
+   "auc": 0.5456802383316782
+  },
+  "LectureBank|one_sample": {
+   "n": 150,
+   "auc": 0.4048
+  },
+  "LectureBank_fixed|lbfix_both": {
+   "n": 373,
+   "auc": 0.7785508913168488
+  },
+  "LectureBank_fixed|lbfix_matched_both": {
+   "n": 375,
+   "auc": 0.6819035157583344
+  },
+  "LectureBank_fixed|order_matched": {
+   "n": 286,
+   "auc": 0.6066543638732089
+  },
+  "MOOC|both": {
+   "n": 381,
+   "auc": 0.7529551156955673
+  },
+  "MOOC|one_sample": {
+   "n": 150,
+   "auc": 0.6826666666666668
+  },
+  "University_Course|both": {
+   "n": 387,
+   "auc": 0.7271998289318935
+  },
+  "University_Course|one_sample": {
+   "n": 150,
+   "auc": 0.7452444444444445
+  },
+  "spearman_vs_registered": 0.6419486234446163,
+  "n_scored": 1885,
+  "L1_like": {
+   "est": -0.07967537912125033,
+   "ci95": [
+    -0.15861543916314125,
+    0.01289291361802154
+   ]
+  }
+ },
+ "qwen_p0": {
+  "spearman_vs_registered": 0.9536160031540376,
+  "n_scored": 300
+ },
+ "qwen_p0_raw": {
+  "spearman_vs_registered": 0.9052133322112174,
+  "n_scored": 300
+ },
+ "qwen_p1": {
+  "LectureBank|both": {
+   "n": 201,
+   "auc": 0.5395729890764648
+  },
+  "LectureBank|one_sample": {
+   "n": 150,
+   "auc": 0.462311111111111
+  },
+  "LectureBank_fixed|lbfix_both": {
+   "n": 373,
+   "auc": 0.8268976423231742
+  },
+  "LectureBank_fixed|lbfix_matched_both": {
+   "n": 375,
+   "auc": 0.841463761520082
+  },
+  "LectureBank_fixed|order_matched": {
+   "n": 286,
+   "auc": 0.8316055145462441
+  },
+  "MOOC|both": {
+   "n": 381,
+   "auc": 0.84509339280736
+  },
+  "MOOC|one_sample": {
+   "n": 150,
+   "auc": 0.8639111111111111
+  },
+  "University_Course|both": {
+   "n": 387,
+   "auc": 0.8365096760397734
+  },
+  "University_Course|one_sample": {
+   "n": 150,
+   "auc": 0.8888888888888891
+  },
+  "spearman_vs_registered": 0.7175138922869185,
+  "n_scored": 1885,
+  "L1_like": {
+   "est": -0.014561754133097349,
+   "ci95": [
+    -0.10962802857848795,
+    0.08162005870552913
+   ]
+  }
+ },
+ "qwen_p2": {
+  "LectureBank|both": {
+   "n": 201,
+   "auc": 0.4747269116186693
+  },
+  "LectureBank|one_sample": {
+   "n": 150,
+   "auc": 0.4560888888888889
+  },
+  "LectureBank_fixed|lbfix_both": {
+   "n": 373,
+   "auc": 0.7685595169637723
+  },
+  "LectureBank_fixed|lbfix_matched_both": {
+   "n": 375,
+   "auc": 0.7607805211059279
+  },
+  "LectureBank_fixed|order_matched": {
+   "n": 286,
+   "auc": 0.7483174120712115
+  },
+  "MOOC|both": {
+   "n": 381,
+   "auc": 0.8711458042932811
+  },
+  "MOOC|one_sample": {
+   "n": 150,
+   "auc": 0.8775111111111112
+  },
+  "University_Course|both": {
+   "n": 387,
+   "auc": 0.8879904843365765
+  },
+  "University_Course|one_sample": {
+   "n": 150,
+   "auc": 0.9290666666666667
+  },
+  "spearman_vs_registered": 0.7495591880431133,
+  "n_scored": 1885,
+  "L1_like": {
+   "est": -0.010332706691454363,
+   "ci95": [
+    -0.07614933653726015,
+    0.06831404965296534
+   ]
+  }
+ }
+}

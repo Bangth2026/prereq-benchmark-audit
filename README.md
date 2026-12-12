@@ -24,7 +24,8 @@ Archived on Zenodo: release 1.0.0, https://doi.org/10.5281/zenodo.25113923 (all 
 | `results/v46/` | DGCPL predictions (five-seed probability average) on authors' splits and CPL-CD; per-seed AUCs; evaluation. |
 | `results/v47/` | Registered language-model scores and evaluation, LectureBank label-provenance check, E1 results, GKROM folds 0-1 (best-validation checkpoints, predictions, evaluation). |
 | `results/v48/` | Revision analyses: baselines recomputed on released / corrected / corrected-label folds, sensitivity evaluation, DGCPL sensitivity runs (`dgcpl_v48_run_log.txt`), extended label sets, provenance of the rebuilt LectureBank positives. |
-| `scripts/` | Scripts by stage (v46, v47, v48). `scripts/v48/dgcpl_run.py` runs the released DGCPL model on any fold directory, CPU or GPU. |
+| `scripts/` | Scripts by stage (v46, v47, v48). `scripts/v48/dgcpl_run.py` runs the released DGCPL model on any fold directory, CPU or GPU. `scripts/v48/llm_cpu/` scores pairs with a GGUF model through llama.cpp on CPU (robustness run of the zero-shot reference, Table 10); `v48_llm_cpu_eval.py`, `v48_llm_cpu_vs_dgcpl.py` and `v48_llm_table10.py` evaluate it. |
+| `figures/` | Figures 1-2 and the graphical abstract (PNG and PDF). |
 | `notebooks/` | Self-contained Colab cells for the v48 GPU runs (they rebuild folds and labels and check their SHA-256 before running). |
 | `pairaudit/`, `tests/` | The audit package (Algorithm 1 of the paper) and its tests. |
 | `docs/` | Analysis history, revision log, OSF registration text, file hashes. |

@@ -19,3 +19,14 @@ Analyses added after an internal pre-submission review. All are exploratory; non
 12. Holm-adjusted bootstrap p-values for the twelve DGCPL contrasts (`v48_holm.py`).
 13. Audit of GKROM's published MOOC split with pairaudit.
 14. The language-model robustness run could not be completed: the hosted GPU quota was exhausted.
+
+## Round 3 (12 Dec 2026, evening): robustness of the zero-shot reference on CPU
+
+The Colab GPU and TPU quotas were exhausted, so the planned robustness run (`notebooks/v48_llm_full.py`) was replaced by a CPU run with llama-cpp-python 0.3.38 and Q4_K_M GGUF weights (`scripts/v48/llm_cpu/`). Pair sample: `results/v48/llm_cpu/pair_sets.csv` (1,885 unique pairs). Variants: Qwen2.5-7B-Instruct with prompts p1 and p2 (all pairs), OLMo-2-1124-7B-Instruct with the registered prompt (all pairs), Qwen with the registered prompt with and without the chat template (first 300 pairs; quantisation and template checks). Paraphrased concept names were not run.
+
+Results (Table 10 of the manuscript; `results/v48/table10.md`, `llm_cpu_eval.json`, `llm_cpu_vs_dgcpl.json`):
+- Both-unseen AUC, UC / LB shifted / MOOC / LB corrected: p1 0.837 / 0.540 / 0.845 / 0.827; p2 0.888 / 0.475 / 0.871 / 0.769; OLMo-2 0.727 / 0.546 / 0.753 / 0.779.
+- L1 difference to BERT-directional: p1 -0.015 [-0.110, 0.082]; p2 -0.010 [-0.076, 0.068]; OLMo-2 -0.080 [-0.159, 0.013]. No variant changes the registered L1 outcome.
+- Minus DGCPL on corrected-label both-unseen pairs (n = 373): p1 +0.156 [0.027, 0.304]; p2 +0.098 [-0.036, 0.251]; OLMo-2 +0.108 [-0.038, 0.277].
+- Q4_K_M vs registered NF4 (281 pairs): Spearman 0.95, same side of 0.5 for 96%. Without chat template: Spearman 0.91.
+Consequence for the text: the LectureBank collapse and recovery hold across prompts and models; the 0.91-0.92 level and the size of the lead over DGCPL are specific to the registered Qwen prompt, and the manuscript now says so.
