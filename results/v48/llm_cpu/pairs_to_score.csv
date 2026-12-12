@@ -1,0 +1,1886 @@
+ds,a,b,na,nb
+LectureBank,210,193,policy gradient methods,linear algebra
+MOOC,230,299,NP_(complexity),Interpolation
+University_Course,358,102,Information_security,Firewall_(computing)
+MOOC,170,257,Programming_paradigm,Programming_language
+LectureBank,114,73,knowledge graph,probabilities
+MOOC,21,363,Web_search_engine,Imperative_programming
+University_Course,14,23,Message_Passing_Interface,Synchronization
+LectureBank,193,182,linear algebra,tsne
+MOOC,254,400,Syntax,Natural_language
+LectureBank,192,81,the ibm models,conditional probability
+University_Course,378,219,String_searching_algorithm,Suffix_tree
+MOOC,382,395,Object_(computer_science),Object-oriented_programming
+MOOC,79,81,Packet_switching,Graph_(mathematics)
+MOOC,253,144,Debugging,Control_flow
+MOOC,187,3,Mathematical_optimization,Economics
+MOOC,310,234,Algorithm,Genetic_algorithm
+LectureBank,208,244,loss function,ResNet
+LectureBank,44,193,domain adaptation,linear algebra
+MOOC,153,356,Query_language,Martingale_(probability_theory)
+MOOC,8,69,Computer_programming,Automatic_programming
+University_Course,49,350,Compiler,Java_(programming_language)
+LectureBank,132,174,heuristic search,clustering
+MOOC,33,246,Computer_network,Congestion_control
+MOOC,310,217,Algorithm,Halting_problem
+LectureBank,118,186,bootstrapping,semantic similarity
+University_Course,191,101,Computer_science,Garbage_collection_(computer_science)
+LectureBank,64,56,long short term memory networks,paraphrasing
+LectureBank,183,201,language modeling,grammar checker
+LectureBank,91,179,predicate logic,first order logic
+MOOC,257,44,Programming_language,Haskell_(programming_language)
+University_Course,342,131,Functional_programming,Software_development
+LectureBank,179,164,first order logic,bio text mining
+University_Course,187,326,System_call,Quantum_mechanics
+University_Course,74,206,Support_vector_machine,Semantics_of_programming_languages
+MOOC,385,363,Variable_(computer_science),Imperative_programming
+University_Course,271,158,Probability_theory,Machine_learning
+University_Course,162,225,Algorithm,Machine_translation
+LectureBank,174,146,clustering,spectral clustering
+LectureBank,221,106,singular value decomposition,context free grammar
+MOOC,337,248,Probability,hypothesis_testing
+MOOC,32,384,Data,Relational_model
+LectureBank,189,218,query expansion,expectation maximization algorithm
+LectureBank,25,32,transfer learning,generative adversarial networks
+LectureBank,193,180,linear algebra,matrix factorization
+MOOC,35,181,Computational_geometry,Exponential_family
+MOOC,257,153,Programming_language,Query_language
+MOOC,223,320,Scope_(computer_science),Lisp_(programming_language)
+MOOC,332,187,Matrix_(mathematics),Mathematical_optimization
+LectureBank,205,181,propositional logic,feature selection
+University_Course,131,103,Software_development,Object-oriented_programming
+University_Course,170,254,Computer_programming,JavaScript
+MOOC,104,8,Computational_science,Computer_programming
+University_Course,11,255,Correlation_and_dependence,Expected_value
+LectureBank,17,56,neural turing machine,paraphrasing
+LectureBank,107,168,radial basis function network,context free grammars
+University_Course,325,118,Relational_database,Database_design
+MOOC,138,315,Machine_learning,Hidden_Markov_model
+University_Course,113,40,Hidden_Markov_model,Signal_processing
+MOOC,295,28,Game_theory,PSPACE
+LectureBank,105,107,stemming,radial basis function network
+MOOC,379,266,List_of_undecidable_problems,Estimation_theory
+MOOC,28,365,PSPACE,Scientific_visualization
+LectureBank,207,134,image retrieval,earley parsing
+LectureBank,106,134,context free grammar,earley parsing
+University_Course,212,328,Arithmetic_logic_unit,Web_service
+University_Course,55,31,Stochastic_process,Randomization
+University_Course,272,229,Problem_solving,Data_analysis
+LectureBank,241,75,Sampling,monte carlo tree search
+LectureBank,159,109,citation networks,dual decomposition
+MOOC,245,161,Software_framework,Shading
+LectureBank,53,25,one-shot learning,transfer learning
+LectureBank,198,102,finite state machines,classification
+MOOC,187,92,Mathematical_optimization,Linear_algebra
+LectureBank,207,121,image retrieval,text similarity
+LectureBank,16,0,matrix multiplication,structured prediction
+MOOC,272,302,Rendering_(computer_graphics),Computer_graphics
+LectureBank,80,217,feature learning,knowledge representation
+University_Course,57,153,ML_(programming_language),Perl
+LectureBank,73,65,probabilities,robotics
+LectureBank,103,16,finite state transducers,matrix multiplication
+University_Course,73,344,Mathematics,Foundations_of_mathematics
+MOOC,322,216,Prediction,Big_data
+University_Course,162,90,Algorithm,3D_computer_graphics
+MOOC,6,337,Computational_learning_theory,Probability
+LectureBank,135,104,newton method,computer vision
+MOOC,337,271,Probability,Quantum_mechanics
+LectureBank,52,73,structured sparsity,probabilities
+LectureBank,240,6,Principal Component Analysis,calculus
+LectureBank,117,167,text summarization,preprocessing
+LectureBank,153,73,information retrieval,probabilities
+MOOC,130,119,Graphical_user_interface,Poisson_distribution
+University_Course,143,20,Computer_graphics,Data
+LectureBank,22,49,parts of speech,particle filter
+University_Course,50,125,Computer,Internet_Protocol_Suite
+University_Course,93,381,Superscalar,Computer_architecture
+LectureBank,6,223,calculus,Variable Elimination
+University_Course,191,357,Computer_science,Cluster_analysis
+LectureBank,193,156,linear algebra,neural machine translation
+MOOC,131,207,Lock_(computer_science),Linear_system
+LectureBank,72,23,recursive neural networks,context sensitive grammar
+MOOC,31,368,Computer_science,Formal_verification
+MOOC,366,268,Linear_programming,Artificial_intelligence
+LectureBank,3,41,markov decision processes,q learning
+LectureBank,65,73,robotics,probabilities
+LectureBank,233,32,Unsupervised learning,generative adversarial networks
+LectureBank,168,26,context free grammars,structured learning
+MOOC,254,204,Syntax,Semantics
+LectureBank,22,145,parts of speech,convolutional neural networks
+University_Course,170,103,Computer_programming,Object-oriented_programming
+University_Course,31,134,Randomization,Combinatorics
+MOOC,395,48,Object-oriented_programming,Software_development
+University_Course,406,329,Integral,Calculus_of_variations
+LectureBank,50,119,combinatory categorial grammar,bayes theorem
+LectureBank,242,204,Canonical Correlation Analysis,adversarial search
+LectureBank,192,45,the ibm models,transliteration
+LectureBank,51,203,evaluation of information retrieval,linear discriminant analysis
+University_Course,382,147,Index_(database),Query_optimization
+LectureBank,237,75,AlphaGo,monte carlo tree search
+MOOC,32,139,Data,Graphical_model
+MOOC,144,253,Control_flow,Debugging
+LectureBank,4,102,sentiment analysis,classification
+LectureBank,193,44,linear algebra,domain adaptation
+LectureBank,126,178,part of speech tagging,phonetics
+MOOC,132,79,Approximation_algorithm,Packet_switching
+LectureBank,43,193,bagging,linear algebra
+LectureBank,37,166,question answering,edit distance
+University_Course,34,155,List_of_undecidable_problems,Automated_theorem_proving
+University_Course,252,43,Random_variable,Differential_equation
+MOOC,130,53,Graphical_user_interface,Finite_set
+University_Course,170,182,Computer_programming,C_(programming_language)
+LectureBank,157,215,k means,support vector machines
+MOOC,89,42,Analysis_of_algorithms,Integral
+LectureBank,205,73,propositional logic,probabilities
+LectureBank,74,11,variational bayes models,dialog systems
+LectureBank,94,205,maximum likelihood estimation,propositional logic
+University_Course,191,210,Computer_science,Lexical_analysis
+LectureBank,138,27,word embedding,named entity recognition
+LectureBank,185,119,graphical models,bayes theorem
+University_Course,170,325,Computer_programming,Relational_database
+MOOC,257,71,Programming_language,SQL
+University_Course,193,251,Array_data_structure,Automated_planning_and_scheduling
+MOOC,239,31,Graph_theory,Computer_science
+LectureBank,219,150,entailment,expert systems
+LectureBank,201,213,grammar checker,first-order logic
+University_Course,220,147,Cryptanalysis,Query_optimization
+LectureBank,139,120,latent dirichlet allocation,capsule networks
+University_Course,73,242,Mathematics,Theoretical_computer_science
+MOOC,268,349,Artificial_intelligence,Speech_recognition
+LectureBank,193,161,linear algebra,latent variable models
+MOOC,229,8,Operating_system,Computer_programming
+MOOC,235,268,Data_structure,Artificial_intelligence
+LectureBank,74,56,variational bayes models,paraphrasing
+University_Course,231,28,Telecommunications_network,Internet
+MOOC,31,382,Computer_science,Object_(computer_science)
+LectureBank,143,110,semi supervised learning,constraint satisfaction
+University_Course,36,275,Computer_network,Routing
+LectureBank,115,63,normalization,inference
+MOOC,31,228,Computer_science,Robotics
+MOOC,32,182,Data,Database
+LectureBank,197,84,cross entropy,problem solving and search
+LectureBank,208,42,loss function,prosody
+University_Course,273,308,Theory_of_computation,Turing_machine
+MOOC,201,202,Lazy_evaluation,Assembly_language
+LectureBank,211,125,latent semantic indexing,search engine indexing
+LectureBank,157,17,k means,neural turing machine
+LectureBank,6,218,calculus,expectation maximization algorithm
+University_Course,52,71,Integer,Database_management_system
+University_Course,40,216,Signal_processing,Wavelet
+University_Course,143,191,Computer_graphics,Computer_science
+LectureBank,15,25,automated essay scoring,transfer learning
+LectureBank,109,159,dual decomposition,citation networks
+LectureBank,73,225,probabilities,State Space Models
+University_Course,48,50,User_interface_design,Computer
+LectureBank,193,90,linear algebra,speech recognition
+MOOC,363,352,Imperative_programming,Python_(programming_language)
+LectureBank,193,242,linear algebra,Canonical Correlation Analysis
+University_Course,403,266,Shortest_path_problem,Information_assurance
+LectureBank,205,163,propositional logic,computation theory
+University_Course,218,58,Polynomial,Computational_complexity_theory
+University_Course,162,217,Algorithm,Scripting_language
+MOOC,261,395,Database_design,Object-oriented_programming
+LectureBank,91,218,predicate logic,expectation maximization algorithm
+LectureBank,15,2,automated essay scoring,syntax
+LectureBank,192,182,the ibm models,tsne
+LectureBank,224,239,Message Passing,"Restricted Boltzmann machine, deep belief networks"
+University_Course,133,383,Programming_paradigm,Modular_programming
+LectureBank,109,150,dual decomposition,expert systems
+LectureBank,195,8,word sense disambiguation,harmonic functions
+LectureBank,63,81,inference,conditional probability
+MOOC,397,63,Computational_complexity_theory,Mathematics
+MOOC,102,396,Model_of_computation,Computer_architecture
+LectureBank,134,164,earley parsing,bio text mining
+LectureBank,178,60,phonetics,chat bots
+LectureBank,8,151,harmonic functions,linear programming
+MOOC,83,229,Computing,Operating_system
+University_Course,88,255,Markov_chain,Expected_value
+MOOC,323,154,Computer,JavaScript
+University_Course,10,308,Finite-state_machine,Turing_machine
+MOOC,314,127,Database_management_system,Transaction_processing
+LectureBank,182,161,tsne,latent variable models
+University_Course,0,267,Digital_signature,Reinforcement_learning
+University_Course,49,381,Compiler,Computer_architecture
+University_Course,218,292,Polynomial,Numerical_analysis
+LectureBank,4,83,sentiment analysis,decision trees
+LectureBank,178,63,phonetics,inference
+MOOC,63,299,Mathematics,Interpolation
+MOOC,134,232,Algebra,Probability_theory
+MOOC,373,194,Dynamic_programming,Recursion
+MOOC,44,8,Haskell_(programming_language),Computer_programming
+LectureBank,196,141,semantic role labeling,kernel function
+LectureBank,158,118,penn treebank,bootstrapping
+LectureBank,36,123,entropy,imagenet
+MOOC,85,326,Application_software,Superscalar
+University_Course,9,1,Computer_simulation,Graph_theory
+LectureBank,158,66,penn treebank,reinforcement learning
+LectureBank,185,127,graphical models,n-gram models
+MOOC,250,361,Higher-order_function,Wavelet
+University_Course,88,250,Markov_chain,Random_walk
+LectureBank,73,173,probabilities,dimensionality reduction
+MOOC,397,310,Computational_complexity_theory,Algorithm
+University_Course,367,325,Relational_model,Relational_database
+MOOC,323,0,Computer,User_interface_design
+LectureBank,177,49,markov chain monte carlo,particle filter
+MOOC,372,191,Random_variable,Decision_theory
+LectureBank,108,184,random walks,text mining
+University_Course,204,158,Statistical_inference,Machine_learning
+LectureBank,206,29,natural language processing intro,collaborative filtering
+University_Course,164,50,System_programming,Computer
+LectureBank,208,137,loss function,ensemble learning
+LectureBank,99,138,bidirectional recurrent neural networks,word embedding
+LectureBank,120,11,capsule networks,dialog systems
+LectureBank,44,164,domain adaptation,bio text mining
+University_Course,292,370,Numerical_analysis,Floating_point
+MOOC,330,189,Polynomial,Finite_element_method
+LectureBank,115,207,normalization,image retrieval
+University_Course,50,343,Computer,Embedded_system
+LectureBank,117,180,text summarization,matrix factorization
+LectureBank,97,187,beam search,noisy channel model
+MOOC,235,261,Data_structure,Database_design
+MOOC,328,383,Mutual_exclusion,Mechanical_engineering
+LectureBank,193,98,linear algebra,regularization
+LectureBank,64,157,long short term memory networks,k means
+LectureBank,1,83,spectral methods,decision trees
+LectureBank,221,182,singular value decomposition,tsne
+LectureBank,118,153,bootstrapping,information retrieval
+LectureBank,133,16,highway networks,matrix multiplication
+University_Course,381,49,Computer_architecture,Compiler
+LectureBank,89,160,crawling the web,lexicography
+University_Course,151,297,Expert_system,Question_answering
+University_Course,170,350,Computer_programming,Java_(programming_language)
+University_Course,20,149,Data,Sufficient_statistic
+LectureBank,34,129,gradient descent,activation functions
+LectureBank,244,104,ResNet,computer vision
+MOOC,117,260,Computer_security,Cryptography
+MOOC,136,87,String_(computer_science),Pattern_matching
+LectureBank,99,205,bidirectional recurrent neural networks,propositional logic
+MOOC,376,115,Data_(computing),Denotational_semantics
+LectureBank,109,4,dual decomposition,sentiment analysis
+University_Course,252,55,Random_variable,Stochastic_process
+MOOC,263,394,Theory_of_computation,Pushdown_automata
+LectureBank,36,48,entropy,facial recognition systems
+University_Course,308,10,Turing_machine,Finite-state_machine
+MOOC,336,358,Shortest_path_problem,NP-complete
+MOOC,109,16,3D_modeling,Expert_system
+LectureBank,36,76,entropy,recursive neural network
+MOOC,83,197,Computing,Scheduling_(computing)
+University_Course,139,73,Knowledge_representation_and_reasoning,Mathematics
+LectureBank,199,205,chomsky hierarchy,propositional logic
+LectureBank,72,69,recursive neural networks,social media analysis
+MOOC,304,229,Discrete_mathematics,Operating_system
+LectureBank,27,146,named entity recognition,spectral clustering
+University_Course,54,274,String_(computer_science),Pattern_matching
+University_Course,63,79,Variable_(computer_science),Scope_(computer_science)
+University_Course,38,50,Arithmetic,Computer
+University_Course,354,155,Mathematical_proof,Automated_theorem_proving
+University_Course,224,58,Complexity,Computational_complexity_theory
+LectureBank,129,172,activation functions,gated recurrent units
+LectureBank,15,171,automated essay scoring,handwriting recognition
+LectureBank,15,90,automated essay scoring,speech recognition
+MOOC,219,22,Computer_vision,Stochastic
+MOOC,60,120,Tensor,Markov_process
+LectureBank,66,17,reinforcement learning,neural turing machine
+MOOC,48,151,Software_development,Software_testing
+University_Course,1,191,Graph_theory,Computer_science
+LectureBank,61,174,information theory,clustering
+LectureBank,177,127,markov chain monte carlo,n-gram models
+LectureBank,158,212,penn treebank,shift-reduce parsing
+LectureBank,180,221,matrix factorization,singular value decomposition
+University_Course,162,194,Algorithm,Fast_Fourier_transform
+LectureBank,73,116,probabilities,recurrent neural networks
+University_Course,108,235,Fourier_analysis,Computer_vision
+LectureBank,14,57,a* search,search
+University_Course,403,1,Shortest_path_problem,Graph_theory
+MOOC,92,187,Linear_algebra,Mathematical_optimization
+MOOC,184,15,Algorithm_design,Divide_and_conquer_algorithm
+MOOC,148,161,Recursively_enumerable_set,Shading
+LectureBank,56,13,paraphrasing,cky parsing
+LectureBank,71,121,sentence simplification,text similarity
+MOOC,293,335,Finite-state_machine,Automata_theory
+University_Course,50,366,Computer,Microcode
+LectureBank,134,100,earley parsing,tree adjoining grammar
+MOOC,394,293,Pushdown_automata,Finite-state_machine
+University_Course,175,123,Interactivity,Human-computer_interaction
+MOOC,173,31,Concurrency_control,Computer_science
+LectureBank,62,24,multi-task learning,genetic algorithms
+University_Course,103,170,Object-oriented_programming,Computer_programming
+University_Course,10,289,Finite-state_machine,Logic
+LectureBank,15,206,automated essay scoring,natural language processing intro
+University_Course,58,246,Computational_complexity_theory,Distributed_computing
+LectureBank,102,208,classification,loss function
+MOOC,194,373,Recursion,Dynamic_programming
+University_Course,142,394,Natural_language_processing,Sentiment_analysis
+LectureBank,8,155,harmonic functions,topic modeling
+LectureBank,118,191,bootstrapping,dynamic programming
+MOOC,154,323,JavaScript,Computer
+MOOC,37,361,Cloud_computing,Wavelet
+LectureBank,206,144,natural language processing intro,parsing
+MOOC,323,229,Computer,Operating_system
+LectureBank,195,175,word sense disambiguation,speech synthesis
+University_Course,186,387,Computational_problem,Genetic_algorithm
+LectureBank,191,129,dynamic programming,activation functions
+LectureBank,114,150,knowledge graph,expert systems
+LectureBank,153,46,information retrieval,document ranking
+MOOC,167,48,Software_design,Software_development
+LectureBank,129,34,activation functions,gradient descent
+University_Course,191,270,Computer_science,Concurrency_(computer_science)
+LectureBank,10,79,semi-supervised learning,seq2seq
+MOOC,160,353,Stack_(data_structure),Microcode
+University_Course,20,146,Data,Data_mining
+LectureBank,197,20,cross entropy,statistical machine translation
+LectureBank,153,7,information retrieval,shallow parsing
+LectureBank,83,103,decision trees,finite state transducers
+University_Course,374,342,Parallel_computing,Functional_programming
+LectureBank,205,186,propositional logic,semantic similarity
+LectureBank,68,208,learning,loss function
+LectureBank,199,212,chomsky hierarchy,shift-reduce parsing
+LectureBank,20,61,statistical machine translation,information theory
+MOOC,145,183,Machine_translation,Run_time_(program_lifecycle_phase)
+LectureBank,24,219,genetic algorithms,entailment
+University_Course,211,198,Lisp_(programming_language),Introduction_to_Algorithms
+University_Course,350,31,Java_(programming_language),Randomization
+MOOC,332,207,Matrix_(mathematics),Linear_system
+University_Course,149,252,Sufficient_statistic,Random_variable
+LectureBank,126,127,part of speech tagging,n-gram models
+LectureBank,97,129,beam search,activation functions
+LectureBank,164,120,bio text mining,capsule networks
+LectureBank,38,128,toolkits for information retrieval,search engines
+LectureBank,48,125,facial recognition systems,search engine indexing
+LectureBank,81,109,conditional probability,dual decomposition
+MOOC,358,336,NP-complete,Shortest_path_problem
+MOOC,263,293,Theory_of_computation,Finite-state_machine
+LectureBank,169,50,probabilistic context free grammars,combinatory categorial grammar
+MOOC,310,343,Algorithm,Complexity
+MOOC,123,354,Encryption,Cryptographic_hash_function
+University_Course,292,278,Numerical_analysis,Approximation
+University_Course,54,355,String_(computer_science),Markov_process
+MOOC,326,115,Superscalar,Denotational_semantics
+MOOC,260,232,Cryptography,Probability_theory
+LectureBank,168,28,context free grammars,lexical semantics
+MOOC,390,329,Central_processing_unit,Multi-core_processor
+University_Course,255,249,Expected_value,Martingale_(probability_theory)
+MOOC,19,4,Information_security,Firewall_(computing)
+University_Course,218,259,Polynomial,Ordinary_differential_equation
+University_Course,319,90,Image_processing,3D_computer_graphics
+University_Course,150,395,Operating_system,File_system
+LectureBank,27,176,named entity recognition,relation extraction
+LectureBank,205,190,propositional logic,word segmentation
+LectureBank,125,219,search engine indexing,entailment
+LectureBank,89,202,crawling the web,information extraction
+LectureBank,185,226,graphical models,Belief Propagation
+University_Course,289,276,Logic,Formal_language
+University_Course,60,243,Abstract_data_type,Polymorphism_(computer_science)
+LectureBank,48,166,facial recognition systems,edit distance
+LectureBank,206,164,natural language processing intro,bio text mining
+LectureBank,122,79,backpropagation,seq2seq
+University_Course,149,204,Sufficient_statistic,Statistical_inference
+LectureBank,19,139,semantic parsing,latent dirichlet allocation
+LectureBank,94,83,maximum likelihood estimation,decision trees
+University_Course,366,116,Microcode,Assembly_language
+University_Course,58,402,Computational_complexity_theory,Artificial_intelligence
+MOOC,323,143,Computer,Arithmetic_logic_unit
+MOOC,292,339,Logic,Knowledge_representation_and_reasoning
+LectureBank,219,202,entailment,information extraction
+University_Course,80,353,Robotics,Denotational_semantics
+LectureBank,166,47,edit distance,programming languages
+MOOC,376,33,Data_(computing),Computer_network
+LectureBank,58,217,multi-modal learning,knowledge representation
+MOOC,310,302,Algorithm,Computer_graphics
+LectureBank,221,84,singular value decomposition,problem solving and search
+MOOC,8,274,Computer_programming,Application_programming_interface
+MOOC,302,68,Computer_graphics,Personal_computer
+University_Course,190,362,Graphical_user_interface,Relational_algebra
+LectureBank,178,169,phonetics,probabilistic context free grammars
+University_Course,50,91,Computer,Computer_security
+University_Course,252,149,Random_variable,Sufficient_statistic
+LectureBank,0,16,structured prediction,matrix multiplication
+University_Course,19,378,Regular_expression,String_searching_algorithm
+MOOC,397,138,Computational_complexity_theory,Machine_learning
+MOOC,105,112,Parallel_computing,Concurrency_(computer_science)
+MOOC,99,260,Cryptanalysis,Cryptography
+LectureBank,8,205,harmonic functions,propositional logic
+University_Course,169,87,Central_processing_unit,Multi-core_processor
+LectureBank,206,190,natural language processing intro,word segmentation
+MOOC,222,219,Fourier_analysis,Computer_vision
+LectureBank,10,170,semi-supervised learning,neural networks
+University_Course,170,143,Computer_programming,Computer_graphics
+MOOC,331,274,Unix,Application_programming_interface
+MOOC,323,344,Computer,CPU_cache
+LectureBank,49,107,particle filter,radial basis function network
+MOOC,395,31,Object-oriented_programming,Computer_science
+LectureBank,36,61,entropy,information theory
+University_Course,353,246,Denotational_semantics,Distributed_computing
+University_Course,261,174,Web_search_engine,Imperative_programming
+University_Course,117,7,Vulnerability_(computing),Mathematical_induction
+University_Course,118,325,Database_design,Relational_database
+LectureBank,85,115,hidden markov models,normalization
+LectureBank,45,206,transliteration,natural language processing intro
+MOOC,89,93,Analysis_of_algorithms,Bioinformatics
+LectureBank,149,185,data structures and algorithms,graphical models
+LectureBank,87,0,tokenization,structured prediction
+MOOC,202,8,Assembly_language,Computer_programming
+University_Course,83,299,Robot,Autonomous_robot
+University_Course,210,191,Lexical_analysis,Computer_science
+MOOC,214,241,Numerical_analysis,Partial_differential_equation
+University_Course,38,121,Arithmetic,Algebra
+LectureBank,126,182,part of speech tagging,tsne
+LectureBank,120,25,capsule networks,transfer learning
+LectureBank,194,169,autonomous cars,probabilistic context free grammars
+LectureBank,17,81,neural turing machine,conditional probability
+MOOC,236,41,Finite_difference,Malware
+MOOC,31,48,Computer_science,Software_development
+University_Course,402,251,Artificial_intelligence,Automated_planning_and_scheduling
+LectureBank,31,196,mathematical models,semantic role labeling
+LectureBank,205,36,propositional logic,entropy
+MOOC,229,51,Operating_system,Memory_management
+LectureBank,94,20,maximum likelihood estimation,statistical machine translation
+University_Course,250,255,Random_walk,Expected_value
+University_Course,225,322,Machine_translation,Run_time_(program_lifecycle_phase)
+University_Course,191,10,Computer_science,Finite-state_machine
+LectureBank,197,76,cross entropy,recursive neural network
+University_Course,182,103,C_(programming_language),Object-oriented_programming
+LectureBank,206,136,natural language processing intro,reading comprehension
+University_Course,339,118,Data_structure,Database_design
+University_Course,403,224,Shortest_path_problem,Complexity
+University_Course,73,224,Mathematics,Complexity
+University_Course,1,73,Graph_theory,Mathematics
+LectureBank,84,41,problem solving and search,q learning
+MOOC,184,35,Algorithm_design,Computational_geometry
+MOOC,362,28,Turing_machine,PSPACE
+MOOC,104,35,Computational_science,Computational_geometry
+MOOC,343,310,Complexity,Algorithm
+LectureBank,85,69,hidden markov models,social media analysis
+LectureBank,193,235,linear algebra,Mixture Models
+MOOC,108,271,System_call,Quantum_mechanics
+LectureBank,2,51,syntax,evaluation of information retrieval
+LectureBank,15,7,automated essay scoring,shallow parsing
+MOOC,8,44,Computer_programming,Haskell_(programming_language)
+MOOC,183,122,Run_time_(program_lifecycle_phase),Computational_problem
+MOOC,32,302,Data,Computer_graphics
+University_Course,121,239,Algebra,Calculus
+LectureBank,206,147,natural language processing intro,regular expressions
+LectureBank,57,14,search,a* search
+LectureBank,206,100,natural language processing intro,tree adjoining grammar
+University_Course,225,288,Machine_translation,Input/output
+LectureBank,92,75,object detection,monte carlo tree search
+University_Course,79,346,Scope_(computer_science),Semantics
+LectureBank,133,62,highway networks,multi-task learning
+LectureBank,102,21,classification,greedy algorithms
+LectureBank,144,47,parsing,programming languages
+LectureBank,16,12,matrix multiplication,event detection
+LectureBank,6,37,calculus,question answering
+LectureBank,115,219,normalization,entailment
+LectureBank,172,135,gated recurrent units,newton method
+University_Course,47,143,Graphics,Computer_graphics
+LectureBank,3,58,markov decision processes,multi-modal learning
+University_Course,88,113,Markov_chain,Hidden_Markov_model
+University_Course,292,107,Numerical_analysis,Round-off_error
+MOOC,8,93,Computer_programming,Bioinformatics
+LectureBank,24,166,genetic algorithms,edit distance
+MOOC,112,105,Concurrency_(computer_science),Parallel_computing
+University_Course,0,307,Digital_signature,NP-completeness
+LectureBank,11,21,dialog systems,greedy algorithms
+University_Course,332,132,Natural_language,Part-of-speech_tagging
+LectureBank,16,26,matrix multiplication,structured learning
+University_Course,80,321,Robotics,Mechanical_engineering
+LectureBank,73,245,probabilities,Naive Bayes
+University_Course,252,204,Random_variable,Statistical_inference
+MOOC,63,141,Mathematics,Foundations_of_mathematics
+MOOC,172,78,Communication,Communications_protocol
+MOOC,193,294,Number_theory,Fixed_point_(mathematics)
+LectureBank,2,158,syntax,penn treebank
+MOOC,310,129,Algorithm,Statistical_inference
+University_Course,255,341,Expected_value,SQL
+LectureBank,123,27,imagenet,named entity recognition
+University_Course,262,389,Entropy,Symmetric_multiprocessing
+LectureBank,86,242,optimization,Canonical Correlation Analysis
+MOOC,193,31,Number_theory,Computer_science
+LectureBank,100,180,tree adjoining grammar,matrix factorization
+MOOC,304,81,Discrete_mathematics,Graph_(mathematics)
+LectureBank,9,134,language identification,earley parsing
+MOOC,257,395,Programming_language,Object-oriented_programming
+MOOC,299,318,Interpolation,Linked_list
+MOOC,397,351,Computational_complexity_theory,Randomized_algorithm
+LectureBank,160,89,lexicography,crawling the web
+LectureBank,13,143,cky parsing,semi supervised learning
+University_Course,281,223,Volume_rendering,Programming_style
+LectureBank,11,15,dialog systems,automated essay scoring
+University_Course,358,82,Information_security,Authentication
+University_Course,251,13,Automated_planning_and_scheduling,Computing
+LectureBank,106,29,context free grammar,collaborative filtering
+University_Course,191,103,Computer_science,Object-oriented_programming
+LectureBank,197,35,cross entropy,convolutional neural network
+LectureBank,165,195,recommendation system,word sense disambiguation
+LectureBank,16,58,matrix multiplication,multi-modal learning
+University_Course,59,364,Message_passing,Hidden_line_removal
+University_Course,198,120,Introduction_to_Algorithms,Approximation_algorithm
+LectureBank,185,175,graphical models,speech synthesis
+MOOC,186,105,Shared_memory,Parallel_computing
+LectureBank,63,182,inference,tsne
+LectureBank,198,12,finite state machines,event detection
+University_Course,170,44,Computer_programming,Query_language
+University_Course,73,197,Mathematics,Computational_geometry
+MOOC,92,100,Linear_algebra,Programmer
+LectureBank,85,5,hidden markov models,planning
+MOOC,359,349,Markov_chain,Speech_recognition
+LectureBank,162,12,text generation,event detection
+LectureBank,139,232,latent dirichlet allocation,Markov chains
+University_Course,186,388,Computational_problem,Traffic_analysis
+LectureBank,208,35,loss function,convolutional neural network
+University_Course,339,402,Data_structure,Artificial_intelligence
+University_Course,307,43,NP-completeness,Differential_equation
+LectureBank,129,93,activation functions,gibbs sampling
+LectureBank,134,206,earley parsing,natural language processing intro
+University_Course,158,170,Machine_learning,Computer_programming
+LectureBank,189,96,query expansion,wordnet
+University_Course,211,30,Lisp_(programming_language),Computer_multitasking
+MOOC,391,63,Mathematical_proof,Mathematics
+LectureBank,126,50,part of speech tagging,combinatory categorial grammar
+University_Course,359,158,Graphical_model,Machine_learning
+MOOC,105,14,Parallel_computing,Vector_processor
+LectureBank,192,164,the ibm models,bio text mining
+MOOC,63,373,Mathematics,Dynamic_programming
+University_Course,58,73,Computational_complexity_theory,Mathematics
+LectureBank,149,175,data structures and algorithms,speech synthesis
+LectureBank,100,29,tree adjoining grammar,collaborative filtering
+University_Course,6,121,Undecidable_problem,Algebra
+LectureBank,81,210,conditional probability,policy gradient methods
+University_Course,36,279,Computer_network,Data_(computing)
+LectureBank,207,92,image retrieval,object detection
+LectureBank,113,187,variational autoencoders,noisy channel model
+University_Course,252,123,Random_variable,Human-computer_interaction
+LectureBank,4,193,sentiment analysis,linear algebra
+LectureBank,46,118,document ranking,bootstrapping
+MOOC,257,350,Programming_language,Parametric_polymorphism
+LectureBank,65,61,robotics,information theory
+MOOC,185,236,Social_network,Finite_difference
+University_Course,103,350,Object-oriented_programming,Java_(programming_language)
+LectureBank,71,42,sentence simplification,prosody
+University_Course,122,114,Application_software,Complexity_class
+LectureBank,80,53,feature learning,one-shot learning
+LectureBank,15,28,automated essay scoring,lexical semantics
+MOOC,177,324,Regular_language,Lexical_analysis
+LectureBank,175,205,speech synthesis,propositional logic
+University_Course,75,335,Computational_science,Analysis_of_algorithms
+University_Course,367,167,Relational_model,Relational_database_management_system
+University_Course,101,191,Garbage_collection_(computer_science),Computer_science
+LectureBank,193,29,linear algebra,collaborative filtering
+LectureBank,9,169,language identification,probabilistic context free grammars
+MOOC,350,257,Parametric_polymorphism,Programming_language
+University_Course,347,182,Graph_(mathematics),C_(programming_language)
+LectureBank,102,95,classification,random forest
+University_Course,378,19,String_searching_algorithm,Regular_expression
+MOOC,395,32,Object-oriented_programming,Data
+LectureBank,31,9,mathematical models,language identification
+MOOC,223,82,Scope_(computer_science),Atomicity_(database_systems)
+MOOC,86,236,Boundary_value_problem,Finite_difference
+MOOC,257,274,Programming_language,Application_programming_interface
+University_Course,18,22,Control_flow,Debugging
+MOOC,31,219,Computer_science,Computer_vision
+LectureBank,164,205,bio text mining,propositional logic
+University_Course,58,242,Computational_complexity_theory,Theoretical_computer_science
+University_Course,67,99,Programming_language,Parsing
+University_Course,205,342,Monad_(functional_programming),Functional_programming
+University_Course,335,145,Analysis_of_algorithms,Formal_methods
+MOOC,165,54,Scientific_modelling,Motion_planning
+University_Course,191,158,Computer_science,Machine_learning
+LectureBank,182,193,tsne,linear algebra
+LectureBank,122,133,backpropagation,highway networks
+MOOC,44,257,Haskell_(programming_language),Programming_language
+University_Course,252,171,Random_variable,Bayesian_network
+MOOC,103,138,Statistics,Machine_learning
+MOOC,13,337,Wireless_sensor_network,Probability
+LectureBank,99,85,bidirectional recurrent neural networks,hidden markov models
+MOOC,397,122,Computational_complexity_theory,Computational_problem
+University_Course,255,88,Expected_value,Markov_chain
+MOOC,31,66,Computer_science,Relational_database
+LectureBank,208,102,loss function,classification
+LectureBank,81,75,conditional probability,monte carlo tree search
+LectureBank,73,52,probabilities,structured sparsity
+MOOC,197,83,Scheduling_(computing),Computing
+MOOC,185,239,Social_network,Graph_theory
+MOOC,179,177,Context-free_language,Regular_language
+MOOC,138,129,Machine_learning,Statistical_inference
+LectureBank,138,36,word embedding,entropy
+MOOC,133,176,Theoretical_computer_science,Quantum_computer
+MOOC,31,302,Computer_science,Computer_graphics
+LectureBank,206,209,natural language processing intro,kernels
+University_Course,329,406,Calculus_of_variations,Integral
+University_Course,335,130,Analysis_of_algorithms,Computation
+MOOC,31,36,Computer_science,P_versus_NP_problem
+MOOC,366,225,Linear_programming,Message_Passing_Interface
+LectureBank,115,0,normalization,structured prediction
+LectureBank,174,200,clustering,dependency syntax
+LectureBank,62,216,multi-task learning,linear regression
+University_Course,15,113,Probability,Hidden_Markov_model
+University_Course,51,5,NP_(complexity),Queue_(data_structure)
+University_Course,3,150,Discrete_mathematics,Operating_system
+MOOC,353,65,Microcode,Information_theory
+MOOC,332,208,Matrix_(mathematics),Geometry
+LectureBank,118,199,bootstrapping,chomsky hierarchy
+MOOC,105,26,Parallel_computing,Functional_programming
+MOOC,394,31,Pushdown_automata,Computer_science
+LectureBank,97,50,beam search,combinatory categorial grammar
+LectureBank,91,176,predicate logic,relation extraction
+LectureBank,80,182,feature learning,tsne
+MOOC,382,182,Object_(computer_science),Database
+LectureBank,201,205,grammar checker,propositional logic
+MOOC,257,201,Programming_language,Lazy_evaluation
+MOOC,31,348,Computer_science,High-level_programming_language
+MOOC,161,34,Shading,Expected_value
+LectureBank,109,218,dual decomposition,expectation maximization algorithm
+University_Course,28,275,Internet,Routing
+LectureBank,121,78,text similarity,informed search
+MOOC,182,235,Database,Data_structure
+LectureBank,157,25,k means,transfer learning
+LectureBank,146,174,spectral clustering,clustering
+MOOC,217,185,Halting_problem,Social_network
+MOOC,63,337,Mathematics,Probability
+University_Course,32,37,Public-key_cryptography,Microprocessor
+LectureBank,144,100,parsing,tree adjoining grammar
+MOOC,397,259,Computational_complexity_theory,Computability
+LectureBank,71,167,sentence simplification,preprocessing
+University_Course,191,49,Computer_science,Compiler
+LectureBank,125,12,search engine indexing,event detection
+LectureBank,111,15,syntaxnet,automated essay scoring
+LectureBank,139,161,latent dirichlet allocation,latent variable models
+MOOC,33,79,Computer_network,Packet_switching
+LectureBank,76,4,recursive neural network,sentiment analysis
+LectureBank,205,99,propositional logic,bidirectional recurrent neural networks
+LectureBank,105,12,stemming,event detection
+LectureBank,73,234,probabilities,Meta-Learning
+MOOC,210,226,Context-free_grammar,Polymorphism_(computer_science)
+University_Course,271,372,Probability_theory,Game_theory
+University_Course,323,55,Recommender_system,Stochastic_process
+University_Course,170,221,Computer_programming,Profiling_(computer_programming)
+MOOC,93,8,Bioinformatics,Computer_programming
+University_Course,6,345,Undecidable_problem,Logic_programming
+University_Course,191,131,Computer_science,Software_development
+MOOC,310,78,Algorithm,Communications_protocol
+LectureBank,16,3,matrix multiplication,markov decision processes
+MOOC,8,268,Computer_programming,Artificial_intelligence
+LectureBank,21,1,greedy algorithms,spectral methods
+MOOC,293,31,Finite-state_machine,Computer_science
+University_Course,21,13,Scheduling_(computing),Computing
+University_Course,150,385,Operating_system,Virtual_memory
+MOOC,81,304,Graph_(mathematics),Discrete_mathematics
+University_Course,110,143,Image,Computer_graphics
+LectureBank,166,163,edit distance,computation theory
+LectureBank,153,72,information retrieval,recursive neural networks
+University_Course,352,24,Randomized_algorithm,Iterative_method
+LectureBank,139,221,latent dirichlet allocation,singular value decomposition
+MOOC,63,341,Mathematics,Ordinary_differential_equation
+University_Course,174,168,Imperative_programming,Instruction_set
+University_Course,402,113,Artificial_intelligence,Hidden_Markov_model
+MOOC,330,236,Polynomial,Finite_difference
+MOOC,138,317,Machine_learning,Natural_language_processing
+MOOC,318,41,Linked_list,Malware
+MOOC,63,310,Mathematics,Algorithm
+University_Course,399,208,Software_design,Peer-to-peer
+University_Course,274,330,Pattern_matching,Memory_management
+MOOC,136,190,String_(computer_science),Formal_grammar
+MOOC,370,188,Data_analysis,Type_system
+MOOC,262,26,Monad_(functional_programming),Functional_programming
+LectureBank,206,134,natural language processing intro,earley parsing
+LectureBank,115,90,normalization,speech recognition
+MOOC,315,121,Hidden_Markov_model,Signal_processing
+University_Course,247,343,Recursion_(computer_science),Embedded_system
+LectureBank,186,184,semantic similarity,text mining
+MOOC,330,222,Polynomial,Fourier_analysis
+University_Course,146,20,Data_mining,Data
+MOOC,232,260,Probability_theory,Cryptography
+MOOC,1,222,Program_analysis,Fourier_analysis
+LectureBank,102,4,classification,sentiment analysis
+University_Course,124,111,Geometry,Visualization_(computer_graphics)
+University_Course,112,170,Haskell_(programming_language),Computer_programming
+MOOC,124,80,ML_(programming_language),Deadlock
+MOOC,129,33,Statistical_inference,Computer_network
+MOOC,390,344,Central_processing_unit,CPU_cache
+MOOC,385,8,Variable_(computer_science),Computer_programming
+LectureBank,4,109,sentiment analysis,dual decomposition
+LectureBank,172,132,gated recurrent units,heuristic search
+LectureBank,216,77,linear regression,data structures
+University_Course,150,238,Operating_system,Web_server
+University_Course,229,148,Data_analysis,Type_system
+LectureBank,16,164,matrix multiplication,bio text mining
+University_Course,70,151,3D_modeling,Expert_system
+MOOC,219,187,Computer_vision,Mathematical_optimization
+LectureBank,190,193,word segmentation,linear algebra
+LectureBank,166,139,edit distance,latent dirichlet allocation
+LectureBank,143,213,semi supervised learning,first-order logic
+University_Course,201,271,Information_theory,Probability_theory
+University_Course,95,103,Graph_coloring,Object-oriented_programming
+LectureBank,125,110,search engine indexing,constraint satisfaction
+University_Course,130,335,Computation,Analysis_of_algorithms
+University_Course,255,11,Expected_value,Correlation_and_dependence
+MOOC,362,293,Turing_machine,Finite-state_machine
+University_Course,10,210,Finite-state_machine,Lexical_analysis
+LectureBank,20,24,statistical machine translation,genetic algorithms
+University_Course,375,242,Model_checking,Theoretical_computer_science
+LectureBank,46,153,document ranking,information retrieval
+LectureBank,75,237,monte carlo tree search,AlphaGo
+LectureBank,100,106,tree adjoining grammar,context free grammar
+MOOC,402,308,Compiler,Continuous_function
+MOOC,152,92,Geometric_modeling,Linear_algebra
+LectureBank,179,91,first order logic,predicate logic
+LectureBank,195,155,word sense disambiguation,topic modeling
+University_Course,388,323,Traffic_analysis,Recommender_system
+MOOC,31,71,Computer_science,SQL
+University_Course,235,256,Computer_vision,Stochastic
+LectureBank,57,65,search,robotics
+MOOC,132,310,Approximation_algorithm,Algorithm
+MOOC,384,60,Relational_model,Tensor
+MOOC,268,301,Artificial_intelligence,Neural_network
+LectureBank,156,192,neural machine translation,the ibm models
+MOOC,63,81,Mathematics,Graph_(mathematics)
+MOOC,28,397,PSPACE,Computational_complexity_theory
+MOOC,83,12,Computing,File_system
+LectureBank,65,101,robotics,robotic locomotion
+University_Course,131,191,Software_development,Computer_science
+LectureBank,58,108,multi-modal learning,random walks
+LectureBank,72,200,recursive neural networks,dependency syntax
+LectureBank,169,30,probabilistic context free grammars,bias-variance
+University_Course,289,139,Logic,Knowledge_representation_and_reasoning
+University_Course,178,6,Vector_processor,Undecidable_problem
+LectureBank,195,18,word sense disambiguation,graph theory
+MOOC,362,217,Turing_machine,Halting_problem
+LectureBank,7,13,shallow parsing,cky parsing
+University_Course,344,73,Foundations_of_mathematics,Mathematics
+MOOC,8,253,Computer_programming,Debugging
+MOOC,374,323,Web_browser,Computer
+University_Course,61,375,Stack_(data_structure),Model_checking
+MOOC,310,214,Algorithm,Numerical_analysis
+MOOC,81,185,Graph_(mathematics),Social_network
+MOOC,8,242,Computer_programming,Index_(database)
+LectureBank,113,42,variational autoencoders,prosody
+MOOC,243,402,Parsing,Compiler
+LectureBank,160,104,lexicography,computer vision
+LectureBank,114,109,knowledge graph,dual decomposition
+LectureBank,218,184,expectation maximization algorithm,text mining
+LectureBank,121,71,text similarity,sentence simplification
+University_Course,162,146,Algorithm,Data_mining
+LectureBank,104,244,computer vision,ResNet
+LectureBank,119,177,bayes theorem,markov chain monte carlo
+University_Course,191,381,Computer_science,Computer_architecture
+University_Course,72,215,Dynamic_memory_allocation,Interpolation
+University_Course,170,200,Computer_programming,User_interface
+LectureBank,137,53,ensemble learning,one-shot learning
+LectureBank,207,119,image retrieval,bayes theorem
+LectureBank,59,24,uncertainty,genetic algorithms
+LectureBank,65,5,robotics,planning
+MOOC,222,330,Fourier_analysis,Polynomial
+LectureBank,143,113,semi supervised learning,variational autoencoders
+LectureBank,183,11,language modeling,dialog systems
+University_Course,279,36,Data_(computing),Computer_network
+MOOC,344,180,CPU_cache,Performance_tuning
+MOOC,359,138,Markov_chain,Machine_learning
+LectureBank,200,174,dependency syntax,clustering
+MOOC,195,292,Formal_language,Logic
+LectureBank,85,47,hidden markov models,programming languages
+University_Course,155,354,Automated_theorem_proving,Mathematical_proof
+MOOC,160,59,Stack_(data_structure),Processor_register
+MOOC,337,103,Probability,Statistics
+University_Course,282,91,Security,Computer_security
+MOOC,91,324,Regular_expression,Lexical_analysis
+MOOC,323,258,Computer,Mobile_device
+LectureBank,35,36,convolutional neural network,entropy
+LectureBank,125,49,search engine indexing,particle filter
+MOOC,96,282,Uncertainty,Cache_coherence
+LectureBank,60,87,chat bots,tokenization
+LectureBank,208,51,loss function,evaluation of information retrieval
+University_Course,249,88,Martingale_(probability_theory),Markov_chain
+MOOC,261,235,Database_design,Data_structure
+MOOC,310,397,Algorithm,Computational_complexity_theory
+University_Course,216,40,Wavelet,Signal_processing
+LectureBank,90,139,speech recognition,latent dirichlet allocation
+MOOC,323,275,Computer,Web_server
+University_Course,73,218,Mathematics,Polynomial
+University_Course,351,401,Computability,Regular_language
+MOOC,332,92,Matrix_(mathematics),Linear_algebra
+MOOC,187,219,Mathematical_optimization,Computer_vision
+LectureBank,215,141,support vector machines,kernel function
+University_Course,20,103,Data,Object-oriented_programming
+MOOC,229,316,Operating_system,Virtual_memory
+MOOC,63,340,Mathematics,Spanning_tree
+University_Course,298,333,PageRank,Image_analysis
+LectureBank,65,14,robotics,a* search
+University_Course,191,159,Computer_science,Pushdown_automaton
+University_Course,381,93,Computer_architecture,Superscalar
+LectureBank,123,216,imagenet,linear regression
+LectureBank,108,20,random walks,statistical machine translation
+University_Course,170,46,Computer_programming,Bioinformatics
+University_Course,237,78,Database,Database_system
+MOOC,336,72,Shortest_path_problem,Information_assurance
+LectureBank,87,115,tokenization,normalization
+LectureBank,200,2,dependency syntax,syntax
+LectureBank,186,63,semantic similarity,inference
+University_Course,116,366,Assembly_language,Microcode
+University_Course,170,345,Computer_programming,Logic_programming
+MOOC,63,214,Mathematics,Numerical_analysis
+MOOC,373,315,Dynamic_programming,Hidden_Markov_model
+LectureBank,155,135,topic modeling,newton method
+University_Course,79,63,Scope_(computer_science),Variable_(computer_science)
+MOOC,162,228,Embedded_system,Robotics
+MOOC,67,323,Arithmetic,Computer
+LectureBank,72,107,recursive neural networks,radial basis function network
+LectureBank,72,83,recursive neural networks,decision trees
+LectureBank,73,119,probabilities,bayes theorem
+LectureBank,80,74,feature learning,variational bayes models
+LectureBank,134,210,earley parsing,policy gradient methods
+MOOC,63,103,Mathematics,Statistics
+University_Course,191,41,Computer_science,Abstraction_(computer_science)
+MOOC,186,282,Shared_memory,Cache_coherence
+LectureBank,85,201,hidden markov models,grammar checker
+LectureBank,160,202,lexicography,information extraction
+LectureBank,137,0,ensemble learning,structured prediction
+LectureBank,143,41,semi supervised learning,q learning
+LectureBank,81,50,conditional probability,combinatory categorial grammar
+MOOC,117,29,Computer_security,Network_security
+LectureBank,39,205,speech processing,propositional logic
+LectureBank,16,122,matrix multiplication,backpropagation
+University_Course,184,162,Linear_programming,Algorithm
+University_Course,342,205,Functional_programming,Monad_(functional_programming)
+LectureBank,18,85,graph theory,hidden markov models
+MOOC,315,60,Hidden_Markov_model,Tensor
+LectureBank,127,126,n-gram models,part of speech tagging
+University_Course,223,117,Programming_style,Vulnerability_(computing)
+University_Course,170,235,Computer_programming,Computer_vision
+MOOC,32,277,Data,Inter-process_communication
+LectureBank,142,112,log-linear models,k-nn
+University_Course,179,113,Dynamic_programming,Hidden_Markov_model
+MOOC,129,248,Statistical_inference,hypothesis_testing
+LectureBank,81,73,conditional probability,probabilities
+LectureBank,133,83,highway networks,decision trees
+University_Course,7,354,Mathematical_induction,Mathematical_proof
+University_Course,107,292,Round-off_error,Numerical_analysis
+University_Course,381,191,Computer_architecture,Computer_science
+LectureBank,119,245,bayes theorem,Naive Bayes
+University_Course,162,76,Algorithm,Feature_extraction
+MOOC,176,224,Quantum_computer,Program_optimization
+LectureBank,83,115,decision trees,normalization
+MOOC,139,282,Graphical_model,Cache_coherence
+University_Course,183,191,"Best,_worst_and_average_case",Computer_science
+LectureBank,129,183,activation functions,language modeling
+LectureBank,61,20,information theory,statistical machine translation
+LectureBank,171,104,handwriting recognition,computer vision
+LectureBank,158,59,penn treebank,uncertainty
+LectureBank,69,85,social media analysis,hidden markov models
+LectureBank,118,179,bootstrapping,first order logic
+LectureBank,184,127,text mining,n-gram models
+LectureBank,160,18,lexicography,graph theory
+University_Course,73,309,Mathematics,Tensor
+University_Course,13,21,Computing,Scheduling_(computing)
+LectureBank,185,19,graphical models,semantic parsing
+LectureBank,5,69,planning,social media analysis
+LectureBank,217,46,knowledge representation,document ranking
+University_Course,162,26,Algorithm,Communications_protocol
+MOOC,351,310,Randomized_algorithm,Algorithm
+University_Course,184,39,Linear_programming,Semidefinite_programming
+LectureBank,68,75,learning,monte carlo tree search
+University_Course,20,11,Data,Correlation_and_dependence
+MOOC,8,167,Computer_programming,Software_design
+University_Course,352,252,Randomized_algorithm,Random_variable
+MOOC,175,310,Time_complexity,Algorithm
+MOOC,328,389,Mutual_exclusion,Distributed_computing
+University_Course,94,194,Linked_list,Fast_Fourier_transform
+LectureBank,26,168,structured learning,context free grammars
+LectureBank,5,73,planning,probabilities
+LectureBank,210,76,policy gradient methods,recursive neural network
+LectureBank,175,113,speech synthesis,variational autoencoders
+LectureBank,27,95,named entity recognition,random forest
+MOOC,274,8,Application_programming_interface,Computer_programming
+University_Course,139,289,Knowledge_representation_and_reasoning,Logic
+MOOC,208,302,Geometry,Computer_graphics
+University_Course,198,335,Introduction_to_Algorithms,Analysis_of_algorithms
+University_Course,359,271,Graphical_model,Probability_theory
+LectureBank,16,41,matrix multiplication,q learning
+LectureBank,99,135,bidirectional recurrent neural networks,newton method
+LectureBank,53,61,one-shot learning,information theory
+MOOC,296,338,Array_data_structure,Dynamic_memory_allocation
+MOOC,0,323,User_interface_design,Computer
+University_Course,191,91,Computer_science,Computer_security
+University_Course,186,58,Computational_problem,Computational_complexity_theory
+LectureBank,63,164,inference,bio text mining
+LectureBank,16,216,matrix multiplication,linear regression
+University_Course,292,259,Numerical_analysis,Ordinary_differential_equation
+LectureBank,85,175,hidden markov models,speech synthesis
+MOOC,310,259,Algorithm,Computability
+LectureBank,205,167,propositional logic,preprocessing
+LectureBank,127,184,n-gram models,text mining
+LectureBank,15,100,automated essay scoring,tree adjoining grammar
+MOOC,237,2,Integer,Inequality_(mathematics)
+LectureBank,15,121,automated essay scoring,text similarity
+MOOC,320,303,Lisp_(programming_language),Introduction_to_Algorithms
+LectureBank,25,195,transfer learning,word sense disambiguation
+LectureBank,197,208,cross entropy,loss function
+MOOC,229,275,Operating_system,Web_server
+LectureBank,80,161,feature learning,latent variable models
+MOOC,137,400,Part-of-speech_tagging,Natural_language
+LectureBank,158,15,penn treebank,automated essay scoring
+University_Course,239,38,Calculus,Arithmetic
+LectureBank,80,25,feature learning,transfer learning
+LectureBank,110,184,constraint satisfaction,text mining
+MOOC,232,88,Probability_theory,Stochastic_process
+LectureBank,234,73,Meta-Learning,probabilities
+LectureBank,62,108,multi-task learning,random walks
+LectureBank,93,155,gibbs sampling,topic modeling
+University_Course,67,103,Programming_language,Object-oriented_programming
+LectureBank,216,217,linear regression,knowledge representation
+University_Course,170,191,Computer_programming,Computer_science
+University_Course,284,252,Decision_theory,Random_variable
+LectureBank,32,39,generative adversarial networks,speech processing
+LectureBank,81,192,conditional probability,the ibm models
+LectureBank,119,50,bayes theorem,combinatory categorial grammar
+MOOC,310,218,Algorithm,Complexity_class
+LectureBank,143,18,semi supervised learning,graph theory
+University_Course,126,285,Database_normalization,Finite_difference
+MOOC,256,187,Mathematical_model,Mathematical_optimization
+LectureBank,245,119,Naive Bayes,bayes theorem
+LectureBank,29,92,collaborative filtering,object detection
+LectureBank,34,172,gradient descent,gated recurrent units
+University_Course,73,220,Mathematics,Cryptanalysis
+University_Course,92,15,Uncertainty,Probability
+LectureBank,176,221,relation extraction,singular value decomposition
+LectureBank,15,93,automated essay scoring,gibbs sampling
+University_Course,73,1,Mathematics,Graph_theory
+MOOC,239,89,Graph_theory,Analysis_of_algorithms
+LectureBank,161,139,latent variable models,latent dirichlet allocation
+University_Course,67,18,Programming_language,Control_flow
+LectureBank,36,116,entropy,recurrent neural networks
+University_Course,170,8,Computer_programming,Concurrency_control
+University_Course,191,340,Computer_science,Automatic_programming
+University_Course,103,131,Object-oriented_programming,Software_development
+LectureBank,119,185,bayes theorem,graphical models
+LectureBank,111,173,syntaxnet,dimensionality reduction
+University_Course,373,6,Context-free_grammar,Undecidable_problem
+MOOC,232,89,Probability_theory,Analysis_of_algorithms
+LectureBank,28,25,lexical semantics,transfer learning
+MOOC,81,33,Graph_(mathematics),Computer_network
+LectureBank,5,110,planning,constraint satisfaction
+LectureBank,171,33,handwriting recognition,bag of words model
+University_Course,258,179,Algorithm_design,Dynamic_programming
+MOOC,308,88,Continuous_function,Stochastic_process
+University_Course,186,32,Computational_problem,Public-key_cryptography
+LectureBank,205,12,propositional logic,event detection
+University_Course,227,322,Object_(computer_science),Run_time_(program_lifecycle_phase)
+LectureBank,119,159,bayes theorem,citation networks
+University_Course,372,241,Game_theory,PSPACE
+MOOC,362,107,Turing_machine,Queue_(data_structure)
+University_Course,191,71,Computer_science,Database_management_system
+LectureBank,59,159,uncertainty,citation networks
+University_Course,358,310,Information_security,Cryptography
+MOOC,228,89,Robotics,Analysis_of_algorithms
+LectureBank,78,0,informed search,structured prediction
+MOOC,4,117,Firewall_(computing),Computer_security
+LectureBank,185,150,graphical models,expert systems
+LectureBank,181,12,feature selection,event detection
+University_Course,401,351,Regular_language,Computability
+University_Course,143,29,Computer_graphics,Rendering_(computer_graphics)
+LectureBank,205,185,propositional logic,graphical models
+University_Course,331,366,Interaction_design,Microcode
+LectureBank,29,193,collaborative filtering,linear algebra
+University_Course,311,396,Inheritance_(object-oriented_programming),Pipeline_(computing)
+LectureBank,169,144,probabilistic context free grammars,parsing
+LectureBank,89,118,crawling the web,bootstrapping
+LectureBank,13,7,cky parsing,shallow parsing
+MOOC,372,73,Random_variable,Large_deviations_theory
+MOOC,50,219,Image_processing,Computer_vision
+MOOC,391,300,Mathematical_proof,Automated_theorem_proving
+University_Course,191,325,Computer_science,Relational_database
+University_Course,73,179,Mathematics,Dynamic_programming
+LectureBank,160,46,lexicography,document ranking
+University_Course,275,28,Routing,Internet
+MOOC,8,202,Computer_programming,Assembly_language
+MOOC,239,81,Graph_theory,Graph_(mathematics)
+LectureBank,8,118,harmonic functions,bootstrapping
+University_Course,170,112,Computer_programming,Haskell_(programming_language)
+LectureBank,34,64,gradient descent,long short term memory networks
+LectureBank,16,79,matrix multiplication,seq2seq
+MOOC,373,63,Dynamic_programming,Mathematics
+University_Course,50,212,Computer,Arithmetic_logic_unit
+University_Course,121,271,Algebra,Probability_theory
+LectureBank,176,197,relation extraction,cross entropy
+University_Course,53,352,Conditional_probability,Randomized_algorithm
+MOOC,335,293,Automata_theory,Finite-state_machine
+LectureBank,190,81,word segmentation,conditional probability
+LectureBank,102,99,classification,bidirectional recurrent neural networks
+MOOC,248,129,hypothesis_testing,Statistical_inference
+LectureBank,105,168,stemming,context free grammars
+MOOC,138,359,Machine_learning,Markov_chain
+MOOC,221,272,Ray_tracing_(graphics),Rendering_(computer_graphics)
+University_Course,359,253,Graphical_model,Cache_coherence
+LectureBank,15,43,automated essay scoring,bagging
+MOOC,18,320,Query_optimization,Lisp_(programming_language)
+MOOC,147,34,Correlation_and_dependence,Expected_value
+LectureBank,170,210,neural networks,policy gradient methods
+LectureBank,38,208,toolkits for information retrieval,loss function
+LectureBank,176,92,relation extraction,object detection
+University_Course,73,269,Mathematics,Statistics
+LectureBank,143,125,semi supervised learning,search engine indexing
+LectureBank,160,165,lexicography,recommendation system
+University_Course,321,80,Mechanical_engineering,Robotics
+LectureBank,199,71,chomsky hierarchy,sentence simplification
+LectureBank,78,14,informed search,a* search
+MOOC,269,268,Reason,Artificial_intelligence
+University_Course,12,63,Python_(programming_language),Variable_(computer_science)
+LectureBank,119,150,bayes theorem,expert systems
+University_Course,275,62,Routing,OSI_model
+LectureBank,64,129,long short term memory networks,activation functions
+MOOC,11,133,Coding_theory,Theoretical_computer_science
+LectureBank,149,114,data structures and algorithms,knowledge graph
+University_Course,315,251,Inference,Automated_planning_and_scheduling
+LectureBank,65,56,robotics,paraphrasing
+LectureBank,192,15,the ibm models,automated essay scoring
+LectureBank,98,180,regularization,matrix factorization
+University_Course,259,292,Ordinary_differential_equation,Numerical_analysis
+MOOC,213,133,Model_checking,Theoretical_computer_science
+LectureBank,167,71,preprocessing,sentence simplification
+University_Course,118,339,Database_design,Data_structure
+MOOC,292,195,Logic,Formal_language
+University_Course,258,237,Algorithm_design,Database
+MOOC,144,245,Control_flow,Software_framework
+MOOC,353,202,Microcode,Assembly_language
+MOOC,52,21,Graphics,Web_search_engine
+University_Course,339,147,Data_structure,Query_optimization
+LectureBank,162,206,text generation,natural language processing intro
+LectureBank,169,194,probabilistic context free grammars,autonomous cars
+LectureBank,206,45,natural language processing intro,transliteration
+University_Course,271,201,Probability_theory,Information_theory
+MOOC,214,341,Numerical_analysis,Ordinary_differential_equation
+University_Course,198,179,Introduction_to_Algorithms,Dynamic_programming
+LectureBank,164,179,bio text mining,first order logic
+LectureBank,121,153,text similarity,information retrieval
+LectureBank,81,211,conditional probability,latent semantic indexing
+MOOC,32,395,Data,Object-oriented_programming
+MOOC,390,229,Central_processing_unit,Operating_system
+LectureBank,119,207,bayes theorem,image retrieval
+University_Course,182,195,C_(programming_language),Digital_electronics
+MOOC,223,385,Scope_(computer_science),Variable_(computer_science)
+University_Course,210,215,Lexical_analysis,Interpolation
+MOOC,303,351,Introduction_to_Algorithms,Randomized_algorithm
+MOOC,310,260,Algorithm,Cryptography
+LectureBank,2,212,syntax,shift-reduce parsing
+University_Course,232,329,Continuous_function,Calculus_of_variations
+LectureBank,215,213,support vector machines,first-order logic
+MOOC,31,182,Computer_science,Database
+University_Course,159,191,Pushdown_automaton,Computer_science
+MOOC,67,40,Arithmetic,Calculus
+University_Course,150,55,Operating_system,Stochastic_process
+LectureBank,104,18,computer vision,graph theory
+University_Course,130,13,Computation,Computing
+MOOC,287,8,Computational_chemistry,Computer_programming
+LectureBank,118,106,bootstrapping,context free grammar
+LectureBank,157,163,k means,computation theory
+LectureBank,205,204,propositional logic,adversarial search
+MOOC,293,263,Finite-state_machine,Theory_of_computation
+LectureBank,161,80,latent variable models,feature learning
+University_Course,394,400,Sentiment_analysis,Document_classification
+MOOC,328,38,Mutual_exclusion,Data_mining
+MOOC,27,321,Floating_point,C_(programming_language)
+LectureBank,127,189,n-gram models,query expansion
+LectureBank,208,138,loss function,word embedding
+University_Course,197,50,Computational_geometry,Computer
+University_Course,289,344,Logic,Foundations_of_mathematics
+LectureBank,5,87,planning,tokenization
+University_Course,179,73,Dynamic_programming,Mathematics
+LectureBank,81,69,conditional probability,social media analysis
+University_Course,128,246,Mutual_exclusion,Distributed_computing
+University_Course,355,53,Markov_process,Conditional_probability
+University_Course,129,73,Kernel_(computing),Mathematics
+MOOC,149,334,Digital_signature,Reinforcement_learning
+MOOC,138,337,Machine_learning,Probability
+University_Course,214,152,Concurrent_computing,Motion_planning
+LectureBank,25,45,transfer learning,transliteration
+LectureBank,207,67,image retrieval,social network extraction
+MOOC,182,71,Database,SQL
+MOOC,83,310,Computing,Algorithm
+LectureBank,143,13,semi supervised learning,cky parsing
+MOOC,63,17,Mathematics,Recurrence_relation
+University_Course,344,289,Foundations_of_mathematics,Logic
+MOOC,178,209,OSI_model,Routing
+LectureBank,83,79,decision trees,seq2seq
+LectureBank,80,123,feature learning,imagenet
+MOOC,142,282,Randomization,Cache_coherence
+MOOC,310,152,Algorithm,Geometric_modeling
+MOOC,385,352,Variable_(computer_science),Python_(programming_language)
+MOOC,289,46,"Best,_worst_and_average_case",Random_graph
+University_Course,10,159,Finite-state_machine,Pushdown_automaton
+LectureBank,65,57,robotics,search
+MOOC,129,139,Statistical_inference,Graphical_model
+University_Course,382,325,Index_(database),Relational_database
+University_Course,370,292,Floating_point,Numerical_analysis
+LectureBank,201,85,grammar checker,hidden markov models
+University_Course,38,239,Arithmetic,Calculus
+University_Course,144,109,Encryption,Cryptographic_hash_function
+University_Course,342,247,Functional_programming,Recursion_(computer_science)
+MOOC,8,264,Computer_programming,System_programming
+LectureBank,153,121,information retrieval,text similarity
+MOOC,390,323,Central_processing_unit,Computer
+University_Course,22,18,Debugging,Control_flow
+LectureBank,90,136,speech recognition,reading comprehension
+MOOC,392,31,Symbol_table,Computer_science
+MOOC,323,85,Computer,Application_software
+LectureBank,205,126,propositional logic,part of speech tagging
+MOOC,348,266,High-level_programming_language,Estimation_theory
+MOOC,395,257,Object-oriented_programming,Programming_language
+University_Course,318,356,Number_theory,Fixed_point_(mathematics)
+University_Course,246,128,Distributed_computing,Mutual_exclusion
+LectureBank,217,66,knowledge representation,reinforcement learning
+MOOC,138,103,Machine_learning,Statistics
+MOOC,123,350,Encryption,Parametric_polymorphism
+University_Course,191,66,Computer_science,P_versus_NP_problem
+LectureBank,181,132,feature selection,heuristic search
+LectureBank,125,89,search engine indexing,crawling the web
+LectureBank,92,207,object detection,image retrieval
+LectureBank,204,205,adversarial search,propositional logic
+LectureBank,118,0,bootstrapping,structured prediction
+MOOC,235,339,Data_structure,Knowledge_representation_and_reasoning
+LectureBank,100,171,tree adjoining grammar,handwriting recognition
+LectureBank,38,125,toolkits for information retrieval,search engine indexing
+University_Course,191,143,Computer_science,Computer_graphics
+LectureBank,97,196,beam search,semantic role labeling
+University_Course,316,359,Higher-order_function,Graphical_model
+University_Course,158,15,Machine_learning,Probability
+University_Course,170,131,Computer_programming,Software_development
+LectureBank,56,1,paraphrasing,spectral methods
+LectureBank,74,154,variational bayes models,monte carlo methods
+LectureBank,198,107,finite state machines,radial basis function network
+University_Course,9,35,Computer_simulation,Speech_recognition
+University_Course,132,332,Part-of-speech_tagging,Natural_language
+University_Course,191,276,Computer_science,Formal_language
+University_Course,343,233,Embedded_system,Recursion
+MOOC,33,376,Computer_network,Data_(computing)
+LectureBank,19,78,semantic parsing,informed search
+MOOC,156,332,GPU,Matrix_(mathematics)
+LectureBank,162,188,text generation,pagerank
+University_Course,80,402,Robotics,Artificial_intelligence
+University_Course,58,3,Computational_complexity_theory,Discrete_mathematics
+LectureBank,36,35,entropy,convolutional neural network
+LectureBank,32,25,generative adversarial networks,transfer learning
+MOOC,53,404,Finite_set,Combinatorics
+University_Course,402,58,Artificial_intelligence,Computational_complexity_theory
+MOOC,310,371,Algorithm,Support_vector_machine
+University_Course,15,177,Probability,Prediction
+LectureBank,85,7,hidden markov models,shallow parsing
+LectureBank,87,5,tokenization,planning
+MOOC,232,139,Probability_theory,Graphical_model
+University_Course,193,72,Array_data_structure,Dynamic_memory_allocation
+LectureBank,193,86,linear algebra,optimization
+LectureBank,104,93,computer vision,gibbs sampling
+LectureBank,119,49,bayes theorem,particle filter
+LectureBank,15,161,automated essay scoring,latent variable models
+MOOC,257,8,Programming_language,Computer_programming
+LectureBank,118,89,bootstrapping,crawling the web
+LectureBank,90,180,speech recognition,matrix factorization
+MOOC,359,315,Markov_chain,Hidden_Markov_model
+LectureBank,93,129,gibbs sampling,activation functions
+University_Course,58,181,Computational_complexity_theory,Time_complexity
+University_Course,147,382,Query_optimization,Index_(database)
+MOOC,302,32,Computer_graphics,Data
+University_Course,53,355,Conditional_probability,Markov_process
+LectureBank,137,25,ensemble learning,transfer learning
+LectureBank,87,9,tokenization,language identification
+LectureBank,107,110,radial basis function network,constraint satisfaction
+LectureBank,97,197,beam search,cross entropy
+University_Course,167,17,Relational_database_management_system,Statistical_hypothesis_testing
+LectureBank,203,4,linear discriminant analysis,sentiment analysis
+LectureBank,16,133,matrix multiplication,highway networks
+LectureBank,80,89,feature learning,crawling the web
+MOOC,38,268,Data_mining,Artificial_intelligence
+MOOC,302,285,Computer_graphics,Computer_animation
+University_Course,179,162,Dynamic_programming,Algorithm
+MOOC,384,66,Relational_model,Relational_database
+LectureBank,53,80,one-shot learning,feature learning
+University_Course,180,169,Poisson_distribution,Central_processing_unit
+MOOC,71,18,SQL,Query_optimization
+University_Course,140,253,Shared_memory,Cache_coherence
+LectureBank,5,85,planning,hidden markov models
+University_Course,122,360,Application_software,Design_of_experiments
+MOOC,225,234,Message_Passing_Interface,Genetic_algorithm
+LectureBank,118,84,bootstrapping,problem solving and search
+LectureBank,90,169,speech recognition,probabilistic context free grammars
+LectureBank,204,16,adversarial search,matrix multiplication
+LectureBank,199,11,chomsky hierarchy,dialog systems
+University_Course,347,364,Graph_(mathematics),Hidden_line_removal
+University_Course,325,170,Relational_database,Computer_programming
+University_Course,51,308,NP_(complexity),Turing_machine
+MOOC,31,263,Computer_science,Theory_of_computation
+LectureBank,206,22,natural language processing intro,parts of speech
+LectureBank,178,41,phonetics,q learning
+LectureBank,65,179,robotics,first order logic
+LectureBank,128,125,search engines,search engine indexing
+LectureBank,193,107,linear algebra,radial basis function network
+LectureBank,105,102,stemming,classification
+MOOC,130,198,Graphical_user_interface,Relational_algebra
+LectureBank,79,48,seq2seq,facial recognition systems
+University_Course,236,170,Transaction_processing,Computer_programming
+LectureBank,69,81,social media analysis,conditional probability
+LectureBank,205,116,propositional logic,recurrent neural networks
+LectureBank,118,2,bootstrapping,syntax
+MOOC,31,395,Computer_science,Object-oriented_programming
+MOOC,78,33,Communications_protocol,Computer_network
+LectureBank,64,34,long short term memory networks,gradient descent
+LectureBank,180,29,matrix factorization,collaborative filtering
+LectureBank,134,65,earley parsing,robotics
+LectureBank,184,158,text mining,penn treebank
+University_Course,373,243,Context-free_grammar,Polymorphism_(computer_science)
+LectureBank,12,16,event detection,matrix multiplication
+LectureBank,29,161,collaborative filtering,latent variable models
+University_Course,73,406,Mathematics,Integral
+MOOC,235,296,Data_structure,Array_data_structure
+MOOC,259,397,Computability,Computational_complexity_theory
+University_Course,101,166,Garbage_collection_(computer_science),Multiplication
+University_Course,73,139,Mathematics,Knowledge_representation_and_reasoning
+University_Course,73,3,Mathematics,Discrete_mathematics
+LectureBank,225,73,State Space Models,probabilities
+University_Course,169,50,Central_processing_unit,Computer
+LectureBank,90,190,speech recognition,word segmentation
+MOOC,257,167,Programming_language,Software_design
+University_Course,170,158,Computer_programming,Machine_learning
+University_Course,170,41,Computer_programming,Abstraction_(computer_science)
+University_Course,96,143,Programmer,Computer_graphics
+LectureBank,29,206,collaborative filtering,natural language processing intro
+MOOC,310,351,Algorithm,Randomized_algorithm
+MOOC,86,220,Boundary_value_problem,Logic_programming
+LectureBank,116,73,recurrent neural networks,probabilities
+University_Course,162,310,Algorithm,Cryptography
+University_Course,3,32,Discrete_mathematics,Public-key_cryptography
+University_Course,36,208,Computer_network,Peer-to-peer
+LectureBank,211,81,latent semantic indexing,conditional probability
+MOOC,40,67,Calculus,Arithmetic
+LectureBank,118,46,bootstrapping,document ranking
+MOOC,320,223,Lisp_(programming_language),Scope_(computer_science)
+LectureBank,206,106,natural language processing intro,context free grammar
+University_Course,16,372,Mathematical_model,Game_theory
+LectureBank,75,210,monte carlo tree search,policy gradient methods
+University_Course,35,80,Speech_recognition,Robotics
+MOOC,397,345,Computational_complexity_theory,Software_engineering
+MOOC,202,31,Assembly_language,Computer_science
+LectureBank,179,170,first order logic,neural networks
+MOOC,381,262,Computation,Monad_(functional_programming)
+University_Course,51,203,NP_(complexity),Propositional_calculus
+University_Course,159,10,Pushdown_automaton,Finite-state_machine
+MOOC,182,384,Database,Relational_model
+LectureBank,143,206,semi supervised learning,natural language processing intro
+MOOC,295,253,Game_theory,Debugging
+University_Course,228,242,Coding_theory,Theoretical_computer_science
+LectureBank,5,172,planning,gated recurrent units
+LectureBank,212,199,shift-reduce parsing,chomsky hierarchy
+LectureBank,59,116,uncertainty,recurrent neural networks
+MOOC,45,391,Mathematical_induction,Mathematical_proof
+LectureBank,134,94,earley parsing,maximum likelihood estimation
+University_Course,292,24,Numerical_analysis,Iterative_method
+University_Course,311,67,Inheritance_(object-oriented_programming),Programming_language
+MOOC,240,55,Monte_Carlo_method,Instruction_set
+University_Course,197,234,Computational_geometry,Ray_tracing_(graphics)
+MOOC,235,364,Data_structure,B-tree
+LectureBank,63,115,inference,normalization
+University_Course,58,335,Computational_complexity_theory,Analysis_of_algorithms
+MOOC,400,243,Natural_language,Parsing
+LectureBank,48,216,facial recognition systems,linear regression
+MOOC,74,219,Pattern_recognition,Computer_vision
+MOOC,277,225,Inter-process_communication,Message_Passing_Interface
+University_Course,50,380,Computer,Software_engineering
+LectureBank,104,181,computer vision,feature selection
+LectureBank,41,143,q learning,semi supervised learning
+LectureBank,129,177,activation functions,markov chain monte carlo
+University_Course,252,245,Random_variable,Mathematical_optimization
+LectureBank,2,200,syntax,dependency syntax
+LectureBank,239,224,"Restricted Boltzmann machine, deep belief networks",Message Passing
+University_Course,270,191,Concurrency_(computer_science),Computer_science
+LectureBank,63,178,inference,phonetics
+LectureBank,196,151,semantic role labeling,linear programming
+LectureBank,144,134,parsing,earley parsing
+LectureBank,192,156,the ibm models,neural machine translation
+LectureBank,80,49,feature learning,particle filter
+University_Course,235,170,Computer_vision,Computer_programming
+MOOC,390,258,Central_processing_unit,Mobile_device
+LectureBank,166,12,edit distance,event detection
+LectureBank,121,119,text similarity,bayes theorem
+MOOC,34,147,Expected_value,Correlation_and_dependence
+University_Course,395,150,File_system,Operating_system
+LectureBank,91,114,predicate logic,knowledge graph
+University_Course,170,49,Computer_programming,Compiler
+LectureBank,90,193,speech recognition,linear algebra
+LectureBank,153,32,information retrieval,generative adversarial networks
+University_Course,174,67,Imperative_programming,Programming_language
+LectureBank,118,143,bootstrapping,semi supervised learning
+MOOC,257,94,Programming_language,Inheritance_(object-oriented_programming)
+University_Course,57,222,ML_(programming_language),Deadlock
+LectureBank,108,158,random walks,penn treebank
+University_Course,163,136,HTML,Computational_chemistry
+MOOC,70,29,Security,Network_security
+LectureBank,34,113,gradient descent,variational autoencoders
+MOOC,31,394,Computer_science,Pushdown_automata
+University_Course,47,271,Graphics,Probability_theory
+University_Course,116,50,Assembly_language,Computer
+LectureBank,81,190,conditional probability,word segmentation
+University_Course,73,347,Mathematics,Graph_(mathematics)
+MOOC,31,74,Computer_science,Pattern_recognition
+University_Course,50,334,Computer,Mobile_device
+MOOC,323,268,Computer,Artificial_intelligence
+University_Course,36,125,Computer_network,Internet_Protocol_Suite
+University_Course,400,394,Document_classification,Sentiment_analysis
+MOOC,114,278,Volume_rendering,Programming_style
+University_Course,162,119,Algorithm,Distributed_algorithms
+MOOC,13,289,Wireless_sensor_network,"Best,_worst_and_average_case"
+University_Course,13,57,Computing,ML_(programming_language)
+LectureBank,186,73,semantic similarity,probabilities
+University_Course,383,198,Modular_programming,Introduction_to_Algorithms
+University_Course,358,368,Information_security,Malware
+University_Course,39,381,Semidefinite_programming,Computer_architecture
+MOOC,329,249,Multi-core_processor,Very_long_instruction_word
+LectureBank,193,136,linear algebra,reading comprehension
+LectureBank,117,196,text summarization,semantic role labeling
+MOOC,273,235,Hash_table,Data_structure
+MOOC,214,380,Numerical_analysis,Least_squares
+LectureBank,89,84,crawling the web,problem solving and search
+MOOC,294,376,Fixed_point_(mathematics),Data_(computing)
+LectureBank,15,24,automated essay scoring,genetic algorithms
+LectureBank,173,220,dimensionality reduction,kullback leibler divergence
+LectureBank,35,208,convolutional neural network,loss function
+LectureBank,222,85,Markov Random Fields,hidden markov models
+LectureBank,90,221,speech recognition,singular value decomposition
+LectureBank,175,158,speech synthesis,penn treebank
+MOOC,182,66,Database,Relational_database
+University_Course,82,310,Authentication,Cryptography
+LectureBank,32,150,generative adversarial networks,expert systems
+University_Course,206,67,Semantics_of_programming_languages,Programming_language
+LectureBank,15,145,automated essay scoring,convolutional neural networks
+University_Course,10,191,Finite-state_machine,Computer_science
+University_Course,191,345,Computer_science,Logic_programming
+LectureBank,205,179,propositional logic,first order logic
+MOOC,63,53,Mathematics,Finite_set
+LectureBank,118,189,bootstrapping,query expansion
+University_Course,367,309,Relational_model,Tensor
+University_Course,366,50,Microcode,Computer
+LectureBank,73,186,probabilities,semantic similarity
+LectureBank,29,134,collaborative filtering,earley parsing
+MOOC,241,86,Partial_differential_equation,Boundary_value_problem
+LectureBank,84,70,problem solving and search,perceptron
+University_Course,146,162,Data_mining,Algorithm
+LectureBank,128,26,search engines,structured learning
+University_Course,192,347,Packet_switching,Graph_(mathematics)
+LectureBank,159,185,citation networks,graphical models
+University_Course,181,374,Time_complexity,Parallel_computing
+MOOC,63,343,Mathematics,Complexity
+MOOC,36,31,P_versus_NP_problem,Computer_science
+University_Course,358,220,Information_security,Cryptanalysis
+MOOC,168,384,Predicate_logic,Relational_model
+MOOC,57,59,Computer_simulation,Processor_register
+University_Course,46,170,Bioinformatics,Computer_programming
+MOOC,228,31,Robotics,Computer_science
+University_Course,31,55,Randomization,Stochastic_process
+MOOC,144,257,Control_flow,Programming_language
+University_Course,277,402,Reason,Artificial_intelligence
+University_Course,162,307,Algorithm,NP-completeness
+LectureBank,210,63,policy gradient methods,inference
+LectureBank,125,86,search engine indexing,optimization
+LectureBank,185,205,graphical models,propositional logic
+MOOC,289,7,"Best,_worst_and_average_case",Amortized_analysis
+MOOC,63,391,Mathematics,Mathematical_proof
+MOOC,26,262,Functional_programming,Monad_(functional_programming)
+MOOC,293,394,Finite-state_machine,Pushdown_automata
+MOOC,385,223,Variable_(computer_science),Scope_(computer_science)
+LectureBank,103,80,finite state transducers,feature learning
+LectureBank,124,174,logic and reasoning,clustering
+LectureBank,208,145,loss function,convolutional neural networks
+MOOC,35,184,Computational_geometry,Algorithm_design
+LectureBank,73,57,probabilities,search
+University_Course,332,225,Natural_language,Machine_translation
+LectureBank,177,149,markov chain monte carlo,data structures and algorithms
+MOOC,230,247,NP_(complexity),3D_computer_graphics
+LectureBank,193,210,linear algebra,policy gradient methods
+MOOC,257,124,Programming_language,ML_(programming_language)
+LectureBank,14,78,a* search,informed search
+LectureBank,66,41,reinforcement learning,q learning
+University_Course,236,158,Transaction_processing,Machine_learning
+MOOC,204,140,Semantics,Lexical_semantics
+LectureBank,182,192,tsne,the ibm models
+LectureBank,93,183,gibbs sampling,language modeling
+LectureBank,208,146,loss function,spectral clustering
+University_Course,150,68,Operating_system,Unix
+LectureBank,80,154,feature learning,monte carlo methods
+LectureBank,50,96,combinatory categorial grammar,wordnet
+MOOC,182,32,Database,Data
+University_Course,51,90,NP_(complexity),3D_computer_graphics
+LectureBank,154,74,monte carlo methods,variational bayes models
+MOOC,5,262,Input/output,Monad_(functional_programming)
+LectureBank,86,125,optimization,search engine indexing
+MOOC,63,294,Mathematics,Fixed_point_(mathematics)
+MOOC,135,117,Entropy,Computer_security
+MOOC,401,181,Thread_(computer_science),Exponential_family
+University_Course,235,245,Computer_vision,Mathematical_optimization
+MOOC,198,66,Relational_algebra,Relational_database
+LectureBank,133,108,highway networks,random walks
+LectureBank,159,50,citation networks,combinatory categorial grammar
+LectureBank,76,194,recursive neural network,autonomous cars
+LectureBank,155,93,topic modeling,gibbs sampling
+University_Course,354,7,Mathematical_proof,Mathematical_induction
+LectureBank,205,16,propositional logic,matrix multiplication
+University_Course,50,116,Computer,Assembly_language
+LectureBank,202,89,information extraction,crawling the web
+MOOC,396,326,Computer_architecture,Superscalar
+MOOC,208,219,Geometry,Computer_vision
+LectureBank,171,98,handwriting recognition,regularization
+LectureBank,6,24,calculus,genetic algorithms
+LectureBank,85,18,hidden markov models,graph theory
+LectureBank,170,238,neural networks,Autoencoders
+MOOC,259,132,Computability,Approximation_algorithm
+LectureBank,129,17,activation functions,neural turing machine
+MOOC,398,162,Recursion_(computer_science),Embedded_system
+University_Course,344,265,Foundations_of_mathematics,Predicate_logic
+LectureBank,57,73,search,probabilities
+LectureBank,6,240,calculus,Principal Component Analysis
+University_Course,62,36,OSI_model,Computer_network
+LectureBank,190,174,word segmentation,clustering
+MOOC,268,219,Artificial_intelligence,Computer_vision
+LectureBank,133,60,highway networks,chat bots
+University_Course,276,191,Formal_language,Computer_science
+MOOC,248,337,hypothesis_testing,Probability
+LectureBank,85,222,hidden markov models,Markov Random Fields
+MOOC,360,87,Combinational_logic,Pattern_matching
+LectureBank,211,205,latent semantic indexing,propositional logic
+LectureBank,51,208,evaluation of information retrieval,loss function
+LectureBank,123,204,imagenet,adversarial search
+University_Course,224,162,Complexity,Algorithm
+MOOC,310,132,Algorithm,Approximation_algorithm
+LectureBank,150,185,expert systems,graphical models
+University_Course,134,335,Combinatorics,Analysis_of_algorithms
+LectureBank,118,81,bootstrapping,conditional probability
+University_Course,82,358,Authentication,Information_security
+University_Course,67,339,Programming_language,Data_structure
+LectureBank,73,228,probabilities,Dirichlet Processes
+University_Course,271,294,Probability_theory,Exponential_family
+LectureBank,88,10,generative and discriminative models,semi-supervised learning
+LectureBank,123,53,imagenet,one-shot learning
+MOOC,219,50,Computer_vision,Image_processing
+MOOC,397,230,Computational_complexity_theory,NP_(complexity)
+LectureBank,75,72,monte carlo tree search,recursive neural networks
+MOOC,146,164,Conditional_probability,Bayesian_network
+MOOC,8,31,Computer_programming,Computer_science
+LectureBank,85,93,hidden markov models,gibbs sampling
+LectureBank,98,193,regularization,linear algebra
+LectureBank,81,90,conditional probability,speech recognition
+LectureBank,85,73,hidden markov models,probabilities
+LectureBank,173,145,dimensionality reduction,convolutional neural networks
+MOOC,33,56,Computer_network,Internet
+LectureBank,176,80,relation extraction,feature learning
+LectureBank,199,158,chomsky hierarchy,penn treebank
+MOOC,263,217,Theory_of_computation,Halting_problem
+LectureBank,56,77,paraphrasing,data structures
+MOOC,160,119,Stack_(data_structure),Poisson_distribution
+University_Course,170,164,Computer_programming,System_programming
+University_Course,345,191,Logic_programming,Computer_science
+University_Course,191,336,Computer_science,Parallel_algorithm
+University_Course,191,183,Computer_science,"Best,_worst_and_average_case"
+LectureBank,33,98,bag of words model,regularization
+LectureBank,16,205,matrix multiplication,propositional logic
+MOOC,368,31,Formal_verification,Computer_science
+MOOC,64,58,Feature_extraction,Nonlinear_system
+MOOC,404,310,Combinatorics,Algorithm
+MOOC,214,189,Numerical_analysis,Finite_element_method
+MOOC,31,239,Computer_science,Graph_theory
+MOOC,397,304,Computational_complexity_theory,Discrete_mathematics
+LectureBank,146,197,spectral clustering,cross entropy
+LectureBank,44,211,domain adaptation,latent semantic indexing
+LectureBank,128,38,search engines,toolkits for information retrieval
+MOOC,220,320,Logic_programming,Lisp_(programming_language)
+University_Course,406,272,Integral,Problem_solving
+LectureBank,72,87,recursive neural networks,tokenization
+MOOC,321,124,C_(programming_language),ML_(programming_language)
+LectureBank,205,25,propositional logic,transfer learning
+LectureBank,36,99,entropy,bidirectional recurrent neural networks
+LectureBank,0,122,structured prediction,backpropagation
+University_Course,390,254,World_Wide_Web,JavaScript
+MOOC,323,272,Computer,Rendering_(computer_graphics)
+MOOC,124,272,ML_(programming_language),Rendering_(computer_graphics)
+LectureBank,7,56,shallow parsing,paraphrasing
+University_Course,109,297,Cryptographic_hash_function,Question_answering
+University_Course,254,170,JavaScript,Computer_programming
+LectureBank,72,221,recursive neural networks,singular value decomposition
+University_Course,18,233,Control_flow,Recursion
+MOOC,8,389,Computer_programming,Distributed_computing
+LectureBank,60,187,chat bots,noisy channel model
+MOOC,169,389,Abstract_data_type,Distributed_computing
+University_Course,103,182,Object-oriented_programming,C_(programming_language)
+LectureBank,242,193,Canonical Correlation Analysis,linear algebra
+LectureBank,12,48,event detection,facial recognition systems
+LectureBank,182,221,tsne,singular value decomposition
+MOOC,31,373,Computer_science,Dynamic_programming
+LectureBank,26,128,structured learning,search engines
+University_Course,39,184,Semidefinite_programming,Linear_programming
+LectureBank,2,208,syntax,loss function
+University_Course,196,85,Amortized_analysis,Estimation_theory
+LectureBank,98,33,regularization,bag of words model
+MOOC,343,397,Complexity,Computational_complexity_theory
+MOOC,8,287,Computer_programming,Computational_chemistry
+University_Course,15,55,Probability,Stochastic_process
+University_Course,308,51,Turing_machine,NP_(complexity)
+LectureBank,74,17,variational bayes models,neural turing machine
+LectureBank,61,95,information theory,random forest
+LectureBank,80,17,feature learning,neural turing machine
+MOOC,335,394,Automata_theory,Pushdown_automata
+MOOC,83,133,Computing,Theoretical_computer_science
+LectureBank,169,133,probabilistic context free grammars,highway networks
+LectureBank,190,82,word segmentation,bayesian network
+MOOC,397,98,Computational_complexity_theory,Undecidable_problem
+University_Course,3,58,Discrete_mathematics,Computational_complexity_theory
+LectureBank,20,212,statistical machine translation,shift-reduce parsing
+LectureBank,66,24,reinforcement learning,genetic algorithms
+MOOC,46,93,Random_graph,Bioinformatics
+MOOC,382,384,Object_(computer_science),Relational_model
+MOOC,268,333,Artificial_intelligence,Question_answering
+University_Course,156,285,Social_network,Finite_difference
+University_Course,162,136,Algorithm,Computational_chemistry
+MOOC,68,302,Personal_computer,Computer_graphics
+MOOC,53,63,Finite_set,Mathematics
+LectureBank,169,24,probabilistic context free grammars,genetic algorithms
+MOOC,384,282,Relational_model,Cache_coherence
+LectureBank,119,218,bayes theorem,expectation maximization algorithm
+LectureBank,205,192,propositional logic,the ibm models
+LectureBank,41,3,q learning,markov decision processes
+LectureBank,215,151,support vector machines,linear programming
+University_Course,363,124,Matrix_(mathematics),Geometry
+University_Course,255,250,Expected_value,Random_walk
+LectureBank,17,175,neural turing machine,speech synthesis
+LectureBank,61,53,information theory,one-shot learning
+LectureBank,205,211,propositional logic,latent semantic indexing
+MOOC,235,18,Data_structure,Query_optimization
+MOOC,310,138,Algorithm,Machine_learning
+LectureBank,23,66,context sensitive grammar,reinforcement learning
+MOOC,397,102,Computational_complexity_theory,Model_of_computation
+University_Course,205,91,Monad_(functional_programming),Computer_security
+MOOC,197,123,Scheduling_(computing),Encryption
+University_Course,204,149,Statistical_inference,Sufficient_statistic
+MOOC,31,293,Computer_science,Finite-state_machine
+University_Course,7,155,Mathematical_induction,Automated_theorem_proving
+University_Course,83,239,Robot,Calculus
+LectureBank,157,15,k means,automated essay scoring
+LectureBank,211,45,latent semantic indexing,transliteration
+University_Course,342,211,Functional_programming,Lisp_(programming_language)
+LectureBank,36,197,entropy,cross entropy
+LectureBank,202,165,information extraction,recommendation system
+LectureBank,185,103,graphical models,finite state transducers
+LectureBank,205,39,propositional logic,speech processing
+MOOC,404,134,Combinatorics,Algebra
+University_Course,33,59,Design_pattern_(computer_science),Message_passing
+MOOC,292,310,Logic,Algorithm
+MOOC,253,8,Debugging,Computer_programming
+University_Course,191,146,Computer_science,Data_mining
+MOOC,190,324,Formal_grammar,Lexical_analysis
+LectureBank,173,73,dimensionality reduction,probabilities
+University_Course,128,273,Mutual_exclusion,Theory_of_computation
+University_Course,271,300,Probability_theory,Random_graph
+LectureBank,182,121,tsne,text similarity
+MOOC,145,5,Machine_translation,Input/output
+University_Course,191,36,Computer_science,Computer_network
+MOOC,323,374,Computer,Web_browser
+LectureBank,150,220,expert systems,kullback leibler divergence
+LectureBank,120,201,capsule networks,grammar checker
+University_Course,67,174,Programming_language,Imperative_programming
+University_Course,76,398,Feature_extraction,Nonlinear_system
+MOOC,105,118,Parallel_computing,Parallel_algorithm
+MOOC,323,390,Computer,Central_processing_unit
+MOOC,133,11,Theoretical_computer_science,Coding_theory
+University_Course,318,276,Number_theory,Formal_language
+University_Course,191,170,Computer_science,Computer_programming
+LectureBank,65,134,robotics,earley parsing
+LectureBank,27,19,named entity recognition,semantic parsing
+LectureBank,193,232,linear algebra,Markov chains
+University_Course,339,67,Data_structure,Programming_language
+LectureBank,185,159,graphical models,citation networks
+LectureBank,11,163,dialog systems,computation theory
+MOOC,47,184,Database_system,Algorithm_design
+LectureBank,10,66,semi-supervised learning,reinforcement learning
+MOOC,235,150,Data_structure,Data_warehouse
+LectureBank,28,168,lexical semantics,context free grammars
+LectureBank,216,87,linear regression,tokenization
+LectureBank,139,166,latent dirichlet allocation,edit distance
+LectureBank,188,183,pagerank,language modeling
+LectureBank,172,151,gated recurrent units,linear programming
+MOOC,323,348,Computer,High-level_programming_language
+LectureBank,25,28,transfer learning,lexical semantics
+LectureBank,5,153,planning,information retrieval
+LectureBank,75,241,monte carlo tree search,Sampling
+LectureBank,104,171,computer vision,handwriting recognition
+MOOC,133,310,Theoretical_computer_science,Algorithm
+LectureBank,166,44,edit distance,domain adaptation
+LectureBank,123,38,imagenet,toolkits for information retrieval
+MOOC,91,402,Regular_expression,Compiler
+MOOC,145,273,Machine_translation,Hash_table
+LectureBank,208,197,loss function,cross entropy
+University_Course,191,240,Computer_science,Flow_network
+MOOC,302,405,Computer_graphics,Motion_capture
+MOOC,66,384,Relational_database,Relational_model
+LectureBank,187,105,noisy channel model,stemming
+LectureBank,238,170,Autoencoders,neural networks
+MOOC,257,202,Programming_language,Assembly_language
+University_Course,63,174,Variable_(computer_science),Imperative_programming
+LectureBank,193,221,linear algebra,singular value decomposition
+LectureBank,165,112,recommendation system,k-nn
+MOOC,324,273,Lexical_analysis,Hash_table
+University_Course,58,307,Computational_complexity_theory,NP-completeness
+LectureBank,129,97,activation functions,beam search
+MOOC,63,241,Mathematics,Partial_differential_equation
+University_Course,285,328,Finite_difference,Web_service
+University_Course,103,191,Object-oriented_programming,Computer_science
+LectureBank,90,115,speech recognition,normalization
+University_Course,252,329,Random_variable,Calculus_of_variations
+MOOC,230,89,NP_(complexity),Analysis_of_algorithms
+University_Course,242,228,Theoretical_computer_science,Coding_theory
+MOOC,310,345,Algorithm,Software_engineering
+LectureBank,49,177,particle filter,markov chain monte carlo
+University_Course,88,249,Markov_chain,Martingale_(probability_theory)
+LectureBank,119,196,bayes theorem,semantic role labeling
+LectureBank,232,139,Markov chains,latent dirichlet allocation
+University_Course,52,245,Integer,Mathematical_optimization
+LectureBank,159,49,citation networks,particle filter
+LectureBank,205,164,propositional logic,bio text mining
+University_Course,191,235,Computer_science,Computer_vision
+University_Course,287,168,Monte_Carlo_method,Instruction_set
+LectureBank,72,85,recursive neural networks,hidden markov models
+University_Course,63,12,Variable_(computer_science),Python_(programming_language)
+University_Course,15,86,Probability,Pattern_recognition
+MOOC,191,372,Decision_theory,Random_variable
+LectureBank,150,21,expert systems,greedy algorithms
+LectureBank,32,233,generative adversarial networks,Unsupervised learning
+LectureBank,182,186,tsne,semantic similarity
+LectureBank,145,208,convolutional neural networks,loss function
+University_Course,78,258,Database_system,Algorithm_design
+LectureBank,119,187,bayes theorem,noisy channel model
+LectureBank,81,63,conditional probability,inference
+MOOC,257,144,Programming_language,Control_flow
+MOOC,63,397,Mathematics,Computational_complexity_theory
+MOOC,303,89,Introduction_to_Algorithms,Analysis_of_algorithms
+University_Course,185,367,Data_type,Relational_model
+LectureBank,156,44,neural machine translation,domain adaptation
+MOOC,300,168,Automated_theorem_proving,Predicate_logic
+LectureBank,166,105,edit distance,stemming
+MOOC,302,31,Computer_graphics,Computer_science
+MOOC,315,388,Hidden_Markov_model,Public-key_cryptography
+LectureBank,115,19,normalization,semantic parsing
+University_Course,23,14,Synchronization,Message_Passing_Interface
+University_Course,136,191,Computational_chemistry,Computer_science
+University_Course,55,232,Stochastic_process,Continuous_function
+MOOC,292,272,Logic,Rendering_(computer_graphics)
+LectureBank,125,38,search engine indexing,toolkits for information retrieval
+University_Course,382,269,Index_(database),Statistics
+MOOC,113,39,Hidden_line_removal,Multiplication
+LectureBank,75,45,monte carlo tree search,transliteration
+LectureBank,94,71,maximum likelihood estimation,sentence simplification
+LectureBank,197,99,cross entropy,bidirectional recurrent neural networks
+LectureBank,36,71,entropy,sentence simplification
+University_Course,288,150,Input/output,Operating_system
+MOOC,31,279,Computer_science,Interactivity
+MOOC,61,175,Document_classification,Time_complexity
+LectureBank,118,65,bootstrapping,robotics
+LectureBank,100,206,tree adjoining grammar,natural language processing intro
+University_Course,292,199,Numerical_analysis,Partial_differential_equation
+LectureBank,196,31,semantic role labeling,mathematical models
+MOOC,31,1,Computer_science,Program_analysis
+MOOC,166,343,Virtual_reality,Complexity
+MOOC,48,31,Software_development,Computer_science
+University_Course,213,31,Syntax,Randomization
+LectureBank,15,17,automated essay scoring,neural turing machine
+MOOC,88,308,Stochastic_process,Continuous_function
+University_Course,271,359,Probability_theory,Graphical_model
+University_Course,175,308,Interactivity,Turing_machine
+LectureBank,100,190,tree adjoining grammar,word segmentation
+University_Course,36,62,Computer_network,OSI_model
+MOOC,73,372,Large_deviations_theory,Random_variable
+LectureBank,129,113,activation functions,variational autoencoders
+MOOC,260,193,Cryptography,Number_theory
+LectureBank,114,189,knowledge graph,query expansion
+University_Course,339,139,Data_structure,Knowledge_representation_and_reasoning
+LectureBank,101,65,robotic locomotion,robotics
+University_Course,378,232,String_searching_algorithm,Continuous_function
+LectureBank,193,192,linear algebra,the ibm models
+University_Course,82,368,Authentication,Malware
+MOOC,337,129,Probability,Statistical_inference
+LectureBank,148,21,logistic regression,greedy algorithms
+University_Course,1,142,Graph_theory,Natural_language_processing
+MOOC,346,315,Recommender_system,Hidden_Markov_model
+LectureBank,14,65,a* search,robotics
+LectureBank,164,33,bio text mining,bag of words model
+LectureBank,161,15,latent variable models,automated essay scoring
+University_Course,41,191,Abstraction_(computer_science),Computer_science
+LectureBank,122,238,backpropagation,Autoencoders
+MOOC,202,70,Assembly_language,Security
+MOOC,215,211,Telecommunications_network,Randomness
+MOOC,402,90,Compiler,Java_(programming_language)
+LectureBank,44,99,domain adaptation,bidirectional recurrent neural networks
+MOOC,8,136,Computer_programming,String_(computer_science)
+LectureBank,84,89,problem solving and search,crawling the web
+LectureBank,25,157,transfer learning,k means
+LectureBank,25,53,transfer learning,one-shot learning
+University_Course,75,402,Computational_science,Artificial_intelligence
+University_Course,24,292,Iterative_method,Numerical_analysis
+LectureBank,5,65,planning,robotics
+LectureBank,15,157,automated essay scoring,k means
+LectureBank,171,126,handwriting recognition,part of speech tagging
+MOOC,323,331,Computer,Unix
+University_Course,142,1,Natural_language_processing,Graph_theory
+MOOC,362,89,Turing_machine,Analysis_of_algorithms
+LectureBank,16,191,matrix multiplication,dynamic programming
+LectureBank,183,112,language modeling,k-nn
+LectureBank,82,94,bayesian network,maximum likelihood estimation
+MOOC,242,8,Index_(database),Computer_programming
+LectureBank,193,139,linear algebra,latent dirichlet allocation
+LectureBank,205,8,propositional logic,harmonic functions
+MOOC,178,33,OSI_model,Computer_network
+LectureBank,190,206,word segmentation,natural language processing intro
+University_Course,110,381,Image,Computer_architecture
+LectureBank,79,130,seq2seq,machine translation
+MOOC,402,91,Compiler,Regular_expression
+LectureBank,57,78,search,informed search
+MOOC,202,353,Assembly_language,Microcode
+University_Course,339,99,Data_structure,Parsing
+University_Course,29,143,Rendering_(computer_graphics),Computer_graphics
+MOOC,48,395,Software_development,Object-oriented_programming
+LectureBank,141,104,kernel function,computer vision
+LectureBank,86,107,optimization,radial basis function network
+LectureBank,28,12,lexical semantics,event detection
+LectureBank,186,117,semantic similarity,text summarization
+University_Course,58,186,Computational_complexity_theory,Computational_problem
+MOOC,305,117,MATLAB,Computer_security
+LectureBank,28,165,lexical semantics,recommendation system
+University_Course,54,386,String_(computer_science),Formal_grammar
+LectureBank,205,183,propositional logic,language modeling
+LectureBank,91,47,predicate logic,programming languages
+LectureBank,157,188,k means,pagerank
+LectureBank,206,105,natural language processing intro,stemming
+MOOC,326,396,Superscalar,Computer_architecture
+LectureBank,209,206,kernels,natural language processing intro
+MOOC,154,403,JavaScript,Profiling_(computer_programming)
+LectureBank,210,15,policy gradient methods,automated essay scoring
+LectureBank,164,156,bio text mining,neural machine translation
+MOOC,230,83,NP_(complexity),Computing
+LectureBank,232,193,Markov chains,linear algebra
+University_Course,211,79,Lisp_(programming_language),Scope_(computer_science)
+University_Course,254,221,JavaScript,Profiling_(computer_programming)
+MOOC,229,331,Operating_system,Unix
+LectureBank,139,85,latent dirichlet allocation,hidden markov models
+LectureBank,182,44,tsne,domain adaptation
+LectureBank,58,16,multi-modal learning,matrix multiplication
+LectureBank,205,135,propositional logic,newton method
+LectureBank,235,193,Mixture Models,linear algebra
+LectureBank,206,162,natural language processing intro,text generation
+LectureBank,22,206,parts of speech,natural language processing intro
+MOOC,209,178,Routing,OSI_model
+MOOC,310,247,Algorithm,3D_computer_graphics
+MOOC,133,51,Theoretical_computer_science,Memory_management
+University_Course,49,153,Compiler,Perl
+University_Course,58,380,Computational_complexity_theory,Software_engineering
+University_Course,57,29,ML_(programming_language),Rendering_(computer_graphics)
+University_Course,182,13,C_(programming_language),Computing
+MOOC,301,0,Neural_network,User_interface_design
+University_Course,158,359,Machine_learning,Graphical_model
+LectureBank,87,60,tokenization,chat bots
+University_Course,186,396,Computational_problem,Pipeline_(computing)
+University_Course,143,348,Computer_graphics,Scientific_visualization
+University_Course,204,151,Statistical_inference,Expert_system
+MOOC,102,397,Model_of_computation,Computational_complexity_theory
+University_Course,304,191,Big_data,Computer_science
+LectureBank,169,193,probabilistic context free grammars,linear algebra
+University_Course,155,183,Automated_theorem_proving,"Best,_worst_and_average_case"
+MOOC,8,62,Computer_programming,Scripting_language
+LectureBank,74,112,variational bayes models,k-nn
+LectureBank,95,102,random forest,classification
+LectureBank,153,51,information retrieval,evaluation of information retrieval
+University_Course,50,190,Computer,Graphical_user_interface
+MOOC,128,113,Message_passing,Hidden_line_removal
+University_Course,191,8,Computer_science,Concurrency_control
+MOOC,310,21,Algorithm,Web_search_engine
+LectureBank,156,57,neural machine translation,search
+University_Course,62,275,OSI_model,Routing
+LectureBank,164,19,bio text mining,semantic parsing
+University_Course,148,67,Type_system,Programming_language
+University_Course,341,275,SQL,Routing
+University_Course,135,245,Linear_algebra,Mathematical_optimization
+University_Course,8,191,Concurrency_control,Computer_science
+University_Course,162,404,Algorithm,Recurrence_relation
+LectureBank,16,115,matrix multiplication,normalization
+LectureBank,51,153,evaluation of information retrieval,information retrieval
+University_Course,398,259,Nonlinear_system,Ordinary_differential_equation
+LectureBank,109,173,dual decomposition,dimensionality reduction
+LectureBank,141,112,kernel function,k-nn
+University_Course,162,233,Algorithm,Recursion
+LectureBank,81,139,conditional probability,latent dirichlet allocation
+LectureBank,219,133,entailment,highway networks
+University_Course,63,170,Variable_(computer_science),Computer_programming
+LectureBank,118,217,bootstrapping,knowledge representation
+LectureBank,72,25,recursive neural networks,transfer learning
+University_Course,318,191,Number_theory,Computer_science
+LectureBank,29,90,collaborative filtering,speech recognition
+LectureBank,137,35,ensemble learning,convolutional neural network
+University_Course,204,17,Statistical_inference,Statistical_hypothesis_testing
+University_Course,198,378,Introduction_to_Algorithms,String_searching_algorithm
+MOOC,8,153,Computer_programming,Query_language
+University_Course,188,158,Sparse_matrix,Machine_learning
+University_Course,294,360,Exponential_family,Design_of_experiments
+LectureBank,109,185,dual decomposition,graphical models
+University_Course,291,292,Eigenvalues_and_eigenvectors,Numerical_analysis
+MOOC,352,385,Python_(programming_language),Variable_(computer_science)
+MOOC,228,311,Robotics,Autonomous_robot
+University_Course,217,50,Scripting_language,Computer
+MOOC,259,310,Computability,Algorithm
+LectureBank,187,119,noisy channel model,bayes theorem
+LectureBank,45,190,transliteration,word segmentation
+LectureBank,95,117,random forest,text summarization
+University_Course,305,162,Program_optimization,Algorithm
+University_Course,170,337,Computer_programming,Software_framework
+MOOC,214,299,Numerical_analysis,Interpolation
+MOOC,89,228,Analysis_of_algorithms,Robotics
+MOOC,8,257,Computer_programming,Programming_language
+MOOC,31,173,Computer_science,Concurrency_control
+MOOC,184,295,Algorithm_design,Game_theory
+LectureBank,8,215,harmonic functions,support vector machines
+MOOC,180,344,Performance_tuning,CPU_cache
+University_Course,50,8,Computer,Concurrency_control
+LectureBank,118,8,bootstrapping,harmonic functions
+LectureBank,82,101,bayesian network,robotic locomotion
+MOOC,129,138,Statistical_inference,Machine_learning
+University_Course,29,281,Rendering_(computer_graphics),Volume_rendering
+LectureBank,156,139,neural machine translation,latent dirichlet allocation
+MOOC,287,31,Computational_chemistry,Computer_science
+LectureBank,129,145,activation functions,convolutional neural networks
+University_Course,365,313,Hash_table,Geometric_modeling
+University_Course,303,200,Very_long_instruction_word,User_interface
+LectureBank,205,175,propositional logic,speech synthesis
+University_Course,210,10,Lexical_analysis,Finite-state_machine
+LectureBank,106,100,context free grammar,tree adjoining grammar
+LectureBank,206,15,natural language processing intro,automated essay scoring
+MOOC,31,320,Computer_science,Lisp_(programming_language)
+University_Course,161,116,Lazy_evaluation,Assembly_language
+University_Course,18,174,Control_flow,Imperative_programming
+MOOC,345,310,Software_engineering,Algorithm
+MOOC,300,391,Automated_theorem_proving,Mathematical_proof
+MOOC,182,227,Database,Database_normalization
+MOOC,16,193,Expert_system,Number_theory
+LectureBank,193,120,linear algebra,capsule networks
+LectureBank,80,168,feature learning,context free grammars
+University_Course,199,369,Partial_differential_equation,Boundary_value_problem
+MOOC,84,162,Microprocessor,Embedded_system
+University_Course,193,211,Array_data_structure,Lisp_(programming_language)
+MOOC,121,101,Signal_processing,Fast_Fourier_transform
+University_Course,237,146,Database,Data_mining
+University_Course,20,204,Data,Statistical_inference
+University_Course,18,67,Control_flow,Programming_language
+University_Course,91,69,Computer_security,Network_security
+University_Course,29,304,Rendering_(computer_graphics),Big_data
+MOOC,337,138,Probability,Machine_learning
+MOOC,31,392,Computer_science,Symbol_table
+LectureBank,73,233,probabilities,Unsupervised learning
+LectureBank,8,195,harmonic functions,word sense disambiguation
+LectureBank,116,205,recurrent neural networks,propositional logic
+University_Course,50,217,Computer,Scripting_language
+MOOC,57,31,Computer_simulation,Computer_science
+LectureBank,129,64,activation functions,long short term memory networks
+MOOC,235,243,Data_structure,Parsing
+University_Course,232,55,Continuous_function,Stochastic_process
+LectureBank,223,6,Variable Elimination,calculus
+University_Course,271,256,Probability_theory,Stochastic
+LectureBank,85,108,hidden markov models,random walks
+University_Course,24,54,Iterative_method,String_(computer_science)
