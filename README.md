@@ -26,7 +26,23 @@ Archived on Zenodo: release 1.0.0, https://doi.org/10.5281/zenodo.25113923 (all 
 | `results/v48/` | Revision analyses: baselines recomputed on released / corrected / corrected-label folds, sensitivity evaluation, DGCPL sensitivity runs (`dgcpl_v48_run_log.txt`), extended label sets, provenance of the rebuilt LectureBank positives. |
 | `scripts/` | Scripts by stage (v46, v47, v48). `scripts/v48/dgcpl_run.py` runs the released DGCPL model on any fold directory, CPU or GPU. |
 | `notebooks/` | Self-contained Colab cells for the v48 GPU runs (they rebuild folds and labels and check their SHA-256 before running). |
+| `pairaudit/`, `tests/` | The audit package (Algorithm 1 of the paper) and its tests. |
 | `docs/` | Analysis history, revision log, OSF registration text, file hashes. |
+
+## pairaudit: audit any pair-input benchmark
+
+```
+pip install .            # from this repository
+python -c "
+import pandas as pd
+from pairaudit import audit_split, member_folds, two_way_bootstrap
+tr = pd.read_csv('train.csv'); te = pd.read_csv('test.csv')   # columns a, b, y
+print(audit_split(tr, te))   # members seen, reverse leakage, reverse-rule AUC and its bound, label-count AUC
+"
+```
+
+`member_folds(pairs, k, seed)` yields member-disjoint folds tagged one_unseen / both_unseen; `two_way_bootstrap(df, cols)`
+returns replicate AUCs for intervals and paired differences. `pytest tests` checks Proposition 1 and reproduces Table 2.
 
 ## Reproducing
 

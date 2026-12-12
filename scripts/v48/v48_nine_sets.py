@@ -44,7 +44,7 @@ def lc_feats(Ptr, ytr):
         deg[a] = deg.get(a, 0) + 1; deg[b] = deg.get(b, 0) + 1
         if t: pre[a] = pre.get(a, 0) + 1; post[b] = post.get(b, 0) + 1
     f = lambda c: ((pre.get(c, 0) - post.get(c, 0)) / (pre.get(c, 0) + post.get(c, 0) + 1), (pre.get(c, 0) + post.get(c, 0)) / (deg.get(c, 0) + 1))
-    return lambda Q: np.array([[*f(a), *f(b), f(a)[0] - f(b)[0], f(a)[1] - f(b)[1]] for a, b in Q])
+    return lambda Q: np.array([[*f(a), *f(b), f(a)[0] - f(b)[0]] for a, b in Q])
 
 
 def boot(c1, c2, y, s, B_=1000, seed=0):

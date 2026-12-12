@@ -6,7 +6,6 @@ training + validation pairs. Embeddings: released DGCPL BERT vectors and all-Min
 each reduced to 64 dimensions by PCA fitted on all concept names of the benchmark (no labels).
 Usage: v48_baselines.py FOLD_ROOT OUT_CSV [benchmarks...]
 """
-import os
 import sys, glob, numpy as np, pandas as pd
 from sklearn.linear_model import LogisticRegression
 from sklearn.decomposition import PCA
@@ -37,7 +36,7 @@ def label_count_features(P, y):
     def F(Q):
         R = []
         for a, b in Q:
-            ra, sa = f(a); rb, sb = f(b); R.append([ra, sa, rb, sb, ra - rb, sa - sb])
+            ra, sa = f(a); rb, sb = f(b); R.append([ra, sa, rb, sb, ra - rb])
         return np.array(R)
     return F
 

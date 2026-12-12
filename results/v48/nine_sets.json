@@ -3,7 +3,7 @@
   "concepts": 120,
   "pairs": 826,
   "positives": 292,
-  "label_counts_pair_split": 0.9363520342722281,
+  "label_counts_pair_split": 0.935005258837412,
   "minilm_dir_pair_split": 0.9163652454979221,
   "minilm_dir_concept_ge1": 0.8688565716749637,
   "ci_ge1": [
@@ -18,7 +18,7 @@
   "concepts": 89,
   "pairs": 1681,
   "positives": 524,
-  "label_counts_pair_split": 0.9698606886723363,
+  "label_counts_pair_split": 0.9694796690572486,
   "minilm_dir_pair_split": 0.9751067184809358,
   "minilm_dir_concept_ge1": 0.9505548328997397,
   "ci_ge1": [
@@ -33,7 +33,7 @@
   "concepts": 153,
   "pairs": 1962,
   "positives": 487,
-  "label_counts_pair_split": 0.9305516305293565,
+  "label_counts_pair_split": 0.9304249469251384,
   "minilm_dir_pair_split": 0.9220018793721504,
   "minilm_dir_concept_ge1": 0.8828377743242456,
   "ci_ge1": [
@@ -48,7 +48,7 @@
   "concepts": 224,
   "pairs": 2060,
   "positives": 699,
-  "label_counts_pair_split": 0.9663248326831971,
+  "label_counts_pair_split": 0.9662365360823009,
   "minilm_dir_pair_split": 0.966726897562278,
   "minilm_dir_concept_ge1": 0.9418502513449157,
   "ci_ge1": [
@@ -63,7 +63,7 @@
   "concepts": 206,
   "pairs": 41921,
   "positives": 913,
-  "label_counts_pair_split": 0.9125558115126415,
+  "label_counts_pair_split": 0.9122626782090231,
   "minilm_dir_pair_split": 0.8989397361730823,
   "minilm_dir_concept_ge1": 0.8626964169062165,
   "ci_ge1": [
@@ -78,7 +78,7 @@
   "concepts": 100,
   "pairs": 8140,
   "positives": 234,
-  "label_counts_pair_split": 0.7286970730874094,
+  "label_counts_pair_split": 0.7284516682126093,
   "minilm_dir_pair_split": 0.7919609903546153,
   "minilm_dir_concept_ge1": 0.7520915673369193,
   "ci_ge1": [
@@ -93,7 +93,7 @@
   "concepts": 151,
   "pairs": 12003,
   "positives": 929,
-  "label_counts_pair_split": 0.99140963433584,
+  "label_counts_pair_split": 0.9913883468740383,
   "minilm_dir_pair_split": 0.9429256904282046,
   "minilm_dir_concept_ge1": 0.8707528056718138,
   "ci_ge1": [
@@ -108,7 +108,7 @@
   "concepts": 406,
   "pairs": 2176,
   "positives": 1004,
-  "label_counts_pair_split": 0.8436259229294427,
+  "label_counts_pair_split": 0.8430250839644834,
   "minilm_dir_pair_split": 0.8381788545476796,
   "minilm_dir_concept_ge1": 0.8041775894818052,
   "ci_ge1": [

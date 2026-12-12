@@ -2,8 +2,28 @@
   "title": "prereq-benchmark-audit: code, concept-disjoint splits (CPL-CD), corrected LectureBank labels and analyses for \"Seen concepts, inflated scores: leakage-corrected splits and an audit of concept prerequisite benchmarks\"",
   "upload_type": "software",
   "description": "Audit of concept prerequisite relation benchmarks (University Course, LectureBank, MOOC) as released with DGCPL: leakage descriptors, concept-disjoint five-fold splits (CPL-CD, as used and corrected), DGCPL and GKROM reruns, five inductive baselines, a zero-shot language-model reference, the LectureBank label-provenance check and labels rebuilt from LectureBank 2.0, with all predictions, evaluation scripts and analysis logs. The final analysis stage was preregistered on OSF (osf.io/zrhn6).",
-  "creators": [{"name": "Truong, Hai Bang", "affiliation": "Saigon International University", "orcid": "0000-0001-5094-3128"}],
+  "creators": [
+    {
+      "name": "Truong, Hai Bang",
+      "affiliation": "Saigon International University",
+      "orcid": "0000-0001-5094-3128"
+    }
+  ],
   "license": "MIT",
-  "keywords": ["prerequisite relation learning", "data leakage", "benchmark audit", "pair-input prediction", "label provenance", "concept-disjoint evaluation"],
-  "related_identifiers": [{"identifier": "https://osf.io/zrhn6", "relation": "isSupplementTo", "scheme": "url"}]
+  "keywords": [
+    "prerequisite relation learning",
+    "data leakage",
+    "benchmark audit",
+    "pair-input prediction",
+    "label provenance",
+    "concept-disjoint evaluation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://osf.io/zrhn6",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "version": "1.1.0"
 }
