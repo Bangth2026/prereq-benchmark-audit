@@ -1,0 +1,49 @@
+# prereq-benchmark-audit
+
+Code, data splits, predictions and analysis logs for
+
+> Truong, H.B. *Seen concepts, inflated scores: leakage-corrected splits and an audit of concept prerequisite benchmarks.* Manuscript submitted to Information Sciences (2026).
+
+The audit covers the University Course, LectureBank and MOOC benchmarks as released with DGCPL
+(github.com/wisejw/DGCPL, commit 8bfa55ac), DGCPL itself, GKROM (github.com/wisejw/GKROM, MOOC only),
+five simple inductive baselines and a zero-shot language-model reference. The last analysis stage was
+preregistered on OSF: osf.io/zrhn6 (embargoed until publication).
+
+## Contents
+
+| Path | What it is |
+|---|---|
+| `data/cpl-cd-splits/` | CPL-CD: concept-group five-fold splits (seed 100) as used for the main results; `test.csv` has a `setting` column (`one_unseen` = exactly one withheld concept, `both_unseen`). `fold_stats.csv` confirms zero reverse pairs and zero withheld concepts in training. |
+| `data/cpl-cd-splits-corrected/` | The same folds with the 13-51 training/validation pairs per fold that an index error dropped restored (`dropped_pairs.csv`); identical test files. **Use these for new work.** |
+| `data/sensitivity/concept-disjoint-validation/` | Corrected folds whose validation set is all training pairs touching one eighth of the training concepts (seed 200 + fold). |
+| `data/LectureBank_corrected_pairs.csv` | LectureBank labels for the 246 DGCPL concepts rebuilt from the LectureBank 2.0 split files read with 0-based ids (915 + 915 pairs; SHA-256 0f0488ca...78858). |
+| `data/LectureBank_corrected_matched_pairs.csv` | The same positives with half the negatives replaced by reversed positives (DGCPL negative mix). |
+| `data/lecturebank-corrected-folds/`, `data/lecturebank-corrected-matched-folds/` | Concept-group folds on the corrected labels. |
+| `results/v46/` | DGCPL predictions (five-seed probability average) on authors' splits and CPL-CD; per-seed AUCs; evaluation. |
+| `results/v47/` | Registered language-model scores and evaluation, LectureBank label-provenance check, E1 results, GKROM folds 0-1 (best-validation checkpoints, predictions, evaluation). |
+| `results/v48/` | Revision analyses: baselines recomputed on released / corrected / corrected-label folds, sensitivity evaluation, DGCPL sensitivity runs (`dgcpl_v48_run_log.txt`), extended label sets, provenance of the rebuilt LectureBank positives. |
+| `scripts/` | Scripts by stage (v46, v47, v48). `scripts/v48/dgcpl_run.py` runs the released DGCPL model on any fold directory, CPU or GPU. |
+| `notebooks/` | Self-contained Colab cells for the v48 GPU runs (they rebuild folds and labels and check their SHA-256 before running). |
+| `docs/` | Analysis history, revision log, OSF registration text, file hashes. |
+
+## Reproducing
+
+```
+pip install numpy pandas scikit-learn scipy torch sentence-transformers
+git clone https://github.com/wisejw/DGCPL && git -C DGCPL checkout 8bfa55ac97b64f29017acf604bc18bb15d0abb68
+git clone https://github.com/Yale-LILY/LectureBank
+export AUDIT_WORK=$PWD           # scripts read DGCPL/, LectureBank/, results/ and release/ under this folder
+python scripts/v48/v48_build_folds.py
+python scripts/v48/v48_baselines.py data/cpl-cd-splits results/v48/baselines_released.csv
+python scripts/v48/v48_eval.py
+```
+
+Intervals throughout are two-way concept bootstraps (each concept gets a multinomial weight w; a pair (a, b) enters a replicate w(a)·w(b) times).
+
+## Recommended protocol for these benchmarks
+
+Concept-group folds with exactly-one-unseen and both-unseen test sets; no pair and its reverse on different sides of a split; label-count and directional name-embedding baselines on the same folds; concept-level intervals; the corrected LectureBank labels; a label-free reference score.
+
+## Licence
+
+Code and derived files: MIT. The benchmark data belong to their original authors (DGCPL, LectureBank, AL-CPL, PREREQ releases); the files here contain only concept ids, labels and derived splits.

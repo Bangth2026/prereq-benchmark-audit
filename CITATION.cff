@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these splits, labels or code, please cite the software and the accompanying article."
+title: "prereq-benchmark-audit"
+version: 1.0.0
+date-released: 2026-12-12
+license: MIT
+authors:
+  - family-names: Truong
+    given-names: Hai Bang
+    affiliation: Saigon International University
+    orcid: "https://orcid.org/0000-0001-5094-3128"
+repository-code: "https://github.com/Bangth2026/prereq-benchmark-audit"

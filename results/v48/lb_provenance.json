@@ -1,0 +1,15 @@
+{
+ "split_positives": {
+  "lb2_annotation": 471,
+  "lb1_only": 423,
+  "neither": 657,
+  "n": 1551
+ },
+ "rebuilt_positives": {
+  "lb2_annotation": 223,
+  "lb1_only": 355,
+  "neither": 337,
+  "n": 915
+ },
+ "lb1_positive_pairs_mappable": 428
+}

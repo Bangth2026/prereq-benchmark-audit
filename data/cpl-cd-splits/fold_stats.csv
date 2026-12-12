@@ -1,0 +1,16 @@
+benchmark,fold,train,val,test_one_unseen,test_both_unseen,reverse_pairs_in_train,withheld_concepts,withheld_concepts_in_train,dup_dropped
+LectureBank,0,636,73,378,36,0,43,0,79
+LectureBank,1,663,78,348,22,0,43,0,91
+LectureBank,2,680,79,306,47,0,43,0,90
+LectureBank,3,582,67,418,56,0,43,0,79
+LectureBank,4,587,67,438,40,0,42,0,70
+MOOC,0,1026,118,616,93,0,81,0,153
+MOOC,1,1088,126,567,52,0,81,0,173
+MOOC,2,946,109,692,105,0,81,0,154
+MOOC,3,1109,126,546,73,0,81,0,152
+MOOC,4,1069,124,585,58,0,81,0,170
+University_Course,0,1090,126,568,68,0,82,0,162
+University_Course,1,1040,120,625,71,0,81,0,158
+University_Course,2,1149,131,526,55,0,81,0,153
+University_Course,3,962,111,663,116,0,81,0,162
+University_Course,4,1032,119,628,77,0,81,0,158

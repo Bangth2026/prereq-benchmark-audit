@@ -1,0 +1,16 @@
+benchmark,fold,released_trainval,fixed_trainval,dropped_in_release,test,cval_train,cval_val,cval_val_concepts
+University_Course,0,1216,1256,40,636,1046,210,40
+University_Course,1,1160,1196,36,696,920,276,40
+University_Course,2,1280,1311,31,581,1009,302,40
+University_Course,3,1073,1113,40,779,750,363,40
+University_Course,4,1151,1187,36,705,968,219,40
+LectureBank,0,709,731,22,414,556,175,21
+LectureBank,1,741,775,34,370,627,148,21
+LectureBank,2,759,792,33,353,535,257,21
+LectureBank,3,649,671,22,474,503,168,21
+LectureBank,4,654,667,13,478,519,148,21
+MOOC,0,1144,1175,31,709,932,243,40
+MOOC,1,1214,1265,51,619,1031,234,40
+MOOC,2,1055,1087,32,797,862,225,39
+MOOC,3,1235,1265,30,619,1006,259,40
+MOOC,4,1193,1241,48,643,1029,212,40

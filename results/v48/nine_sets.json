@@ -1,0 +1,122 @@
+{
+ "AL-CPL data mining": {
+  "concepts": 120,
+  "pairs": 826,
+  "positives": 292,
+  "label_counts_pair_split": 0.9363520342722281,
+  "minilm_dir_pair_split": 0.9163652454979221,
+  "minilm_dir_concept_ge1": 0.8688565716749637,
+  "ci_ge1": [
+   0.7902747775346405,
+   0.9167823541838181
+  ],
+  "n_both": 156,
+  "minilm_dir_concept_both": 0.8172061928219564,
+  "drop_pair_to_concept_ge1": 0.047508673822958425
+ },
+ "AL-CPL geometry": {
+  "concepts": 89,
+  "pairs": 1681,
+  "positives": 524,
+  "label_counts_pair_split": 0.9698606886723363,
+  "minilm_dir_pair_split": 0.9751067184809358,
+  "minilm_dir_concept_ge1": 0.9505548328997397,
+  "ci_ge1": [
+   0.895573924956938,
+   0.9775963702970536
+  ],
+  "n_both": 308,
+  "minilm_dir_concept_both": 0.9356656948493682,
+  "drop_pair_to_concept_ge1": 0.02455188558119603
+ },
+ "AL-CPL physics": {
+  "concepts": 153,
+  "pairs": 1962,
+  "positives": 487,
+  "label_counts_pair_split": 0.9305516305293565,
+  "minilm_dir_pair_split": 0.9220018793721504,
+  "minilm_dir_concept_ge1": 0.8828377743242456,
+  "ci_ge1": [
+   0.8131044969819837,
+   0.9271472575750788
+  ],
+  "n_both": 386,
+  "minilm_dir_concept_both": 0.83078231292517,
+  "drop_pair_to_concept_ge1": 0.039164105047904796
+ },
+ "AL-CPL precalculus": {
+  "concepts": 224,
+  "pairs": 2060,
+  "positives": 699,
+  "label_counts_pair_split": 0.9663248326831971,
+  "minilm_dir_pair_split": 0.966726897562278,
+  "minilm_dir_concept_ge1": 0.9418502513449157,
+  "ci_ge1": [
+   0.884490383551857,
+   0.9687712459297099
+  ],
+  "n_both": 390,
+  "minilm_dir_concept_both": 0.9225300605599602,
+  "drop_pair_to_concept_ge1": 0.024876646217362297
+ },
+ "LectureBank NLP (1.0)": {
+  "concepts": 206,
+  "pairs": 41921,
+  "positives": 913,
+  "label_counts_pair_split": 0.9125558115126415,
+  "minilm_dir_pair_split": 0.8989397361730823,
+  "minilm_dir_concept_ge1": 0.8626964169062165,
+  "ci_ge1": [
+   0.7823230050890694,
+   0.9060927934608295
+  ],
+  "n_both": 8225,
+  "minilm_dir_concept_both": 0.8418714211311914,
+  "drop_pair_to_concept_ge1": 0.03624331926686586
+ },
+ "LectureBankCD BIO": {
+  "concepts": 100,
+  "pairs": 8140,
+  "positives": 234,
+  "label_counts_pair_split": 0.7286970730874094,
+  "minilm_dir_pair_split": 0.7919609903546153,
+  "minilm_dir_concept_ge1": 0.7520915673369193,
+  "ci_ge1": [
+   0.6943842669300002,
+   0.7991295835857947
+  ],
+  "n_both": 1573,
+  "minilm_dir_concept_both": 0.6960480316157471,
+  "drop_pair_to_concept_ge1": 0.039869423017696026
+ },
+ "LectureBankCD CV": {
+  "concepts": 151,
+  "pairs": 12003,
+  "positives": 929,
+  "label_counts_pair_split": 0.99140963433584,
+  "minilm_dir_pair_split": 0.9429256904282046,
+  "minilm_dir_concept_ge1": 0.8707528056718138,
+  "ci_ge1": [
+   0.8106810090922876,
+   0.9180948886982642
+  ],
+  "n_both": 2324,
+  "minilm_dir_concept_both": 0.7732363320313728,
+  "drop_pair_to_concept_ge1": 0.07217288475639083
+ },
+ "University Course (PREREQ)": {
+  "concepts": 406,
+  "pairs": 2176,
+  "positives": 1004,
+  "label_counts_pair_split": 0.8436259229294427,
+  "minilm_dir_pair_split": 0.8381788545476796,
+  "minilm_dir_concept_ge1": 0.8041775894818052,
+  "ci_ge1": [
+   0.7511535960135752,
+   0.8435929697123469
+  ],
+  "n_both": 597,
+  "minilm_dir_concept_both": 0.7491659564105686,
+  "drop_pair_to_concept_ge1": 0.03400126506587442
+ }
+}

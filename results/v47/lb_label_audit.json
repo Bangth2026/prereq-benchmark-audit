@@ -1,0 +1,69 @@
+{
+ "dgcpl_positives": 601,
+ "dgcpl_negatives": 544,
+ "lb2_split_positive_edges": 1551,
+ "lb2_annotation_positives": 471,
+ "split_ids_0based_check": {
+  "split(+1) in annotation positives": 471,
+  "split(+0) in annotation positives": 2
+ },
+ "k=-2": {
+  "pos_matched": 19,
+  "neg_matched": 7
+ },
+ "k=-1": {
+  "pos_matched": 2,
+  "neg_matched": 9
+ },
+ "k=0": {
+  "pos_matched": 589,
+  "neg_matched": 1
+ },
+ "k=1": {
+  "pos_matched": 3,
+  "neg_matched": 5
+ },
+ "k=2": {
+  "pos_matched": 4,
+  "neg_matched": 12
+ },
+ "permutation_null_pos_matched": {
+  "mean": 8.675,
+  "max": 34,
+  "p_value_k0": 0.000999000999000999
+ },
+ "examples": [
+  {
+   "dgcpl_label_1_on": "feature learning -> markov decision processes",
+   "intended_lb2_pair": "conditional probability -> sentiment analysis"
+  },
+  {
+   "dgcpl_label_1_on": "gradient descent -> spectral methods",
+   "intended_lb2_pair": "convolutional neural network -> graph convolutional networks"
+  },
+  {
+   "dgcpl_label_1_on": "image retrieval -> text similarity",
+   "intended_lb2_pair": "loss function -> backpropagation"
+  },
+  {
+   "dgcpl_label_1_on": "collaborative filtering -> latent variable models",
+   "intended_lb2_pair": "evaluation of language modeling -> character level language models"
+  },
+  {
+   "dgcpl_label_1_on": "propositional logic -> structured learning",
+   "intended_lb2_pair": "natural language processing intro -> named entity recognition"
+  },
+  {
+   "dgcpl_label_1_on": "automated essay scoring -> convolutional neural networks",
+   "intended_lb2_pair": "matrix multiplication -> spectral clustering"
+  },
+  {
+   "dgcpl_label_1_on": "capsule networks -> k means",
+   "intended_lb2_pair": "text similarity -> document representation"
+  },
+  {
+   "dgcpl_label_1_on": "edit distance -> graph theory",
+   "intended_lb2_pair": "preprocessing -> semantic parsing"
+  }
+ ]
+}
