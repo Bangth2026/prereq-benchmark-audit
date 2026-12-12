@@ -9,7 +9,7 @@ The audit covers the University Course, LectureBank and MOOC benchmarks as relea
 five simple inductive baselines and a zero-shot language-model reference. The last analysis stage was
 preregistered on OSF: osf.io/zrhn6 (embargoed until publication).
 
-Archived on Zenodo: release 1.0.0, https://doi.org/10.5281/zenodo.25113923 (all versions: https://doi.org/10.5281/zenodo.25113922); release 1.1.0: https://doi.org/10.5281/zenodo.25115108.
+Archived on Zenodo: release 1.0.0, https://doi.org/10.5281/zenodo.25113923 (all versions: https://doi.org/10.5281/zenodo.25113922); release 1.1.0: https://doi.org/10.5281/zenodo.25115108; release 1.2.0: https://doi.org/10.5281/zenodo.25123978.
 
 ## Contents
 
