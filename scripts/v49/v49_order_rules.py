@@ -6,7 +6,7 @@ transitivity of other positives; AUC of three label-free-at-test rules under a r
 R-trans (score 1 if a training-positive path a->...->b exists, else 0.5), and their combination."""
 import os, glob, json, numpy as np, networkx as nx
 from sklearn.metrics import roc_auc_score
-B = "/home/claude/ext"
+B = os.environ.get("EXT_DATA", "/home/claude/ext")  # local clones of harrylclc/AL-CPL-dataset and harrylclc/RefD-dataset
 
 def load():
     D = {}

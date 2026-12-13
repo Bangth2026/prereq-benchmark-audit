@@ -1,0 +1,26 @@
+{
+ "AL-CPL data mining": {
+  "ungrouped": 0.9588047047355189,
+  "grouped": 0.7896016109999487
+ },
+ "AL-CPL geometry": {
+  "ungrouped": 0.9745986923274855,
+  "grouped": 0.9046098425118924
+ },
+ "AL-CPL physics": {
+  "ungrouped": 0.9557296488358332,
+  "grouped": 0.7906546479657537
+ },
+ "AL-CPL precalculus": {
+  "ungrouped": 0.9716809675625617,
+  "grouped": 0.818136857629089
+ },
+ "Course CS (RefD)": {
+  "ungrouped": 0.6210851202079272,
+  "grouped": 0.6660899935022742
+ },
+ "Course MATH (RefD)": {
+  "ungrouped": 0.49690108633504865,
+  "grouped": 0.50147512864494
+ }
+}

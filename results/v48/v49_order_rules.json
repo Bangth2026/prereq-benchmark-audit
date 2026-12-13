@@ -1,0 +1,68 @@
+{
+ "AL-CPL data mining": {
+  "pairs": 826,
+  "positives": 292,
+  "share_pos_with_reverse_negative": 1.0,
+  "share_pos_implied_by_transitivity": 0.6164383561643836,
+  "auc_reverse_rule": 0.5,
+  "auc_transitivity_rule": 0.738013698630137,
+  "auc_combined": 0.738013698630137,
+  "coverage_reverse": 0.0,
+  "coverage_transitivity": 0.1682808716707022
+ },
+ "AL-CPL geometry": {
+  "pairs": 1681,
+  "positives": 524,
+  "share_pos_with_reverse_negative": 1.0,
+  "share_pos_implied_by_transitivity": 0.7900763358778626,
+  "auc_reverse_rule": 0.5,
+  "auc_transitivity_rule": 0.8616412213740459,
+  "auc_combined": 0.8616412213740459,
+  "coverage_reverse": 0.0,
+  "coverage_transitivity": 0.22546103509815585
+ },
+ "AL-CPL physics": {
+  "pairs": 1962,
+  "positives": 487,
+  "share_pos_with_reverse_negative": 1.0,
+  "share_pos_implied_by_transitivity": 0.6324435318275154,
+  "auc_reverse_rule": 0.5,
+  "auc_transitivity_rule": 0.7546201232032854,
+  "auc_combined": 0.7546201232032854,
+  "coverage_reverse": 0.0,
+  "coverage_transitivity": 0.12640163098878696
+ },
+ "AL-CPL precalculus": {
+  "pairs": 2060,
+  "positives": 699,
+  "share_pos_with_reverse_negative": 1.0,
+  "share_pos_implied_by_transitivity": 0.6494992846924177,
+  "auc_reverse_rule": 0.5,
+  "auc_transitivity_rule": 0.7603719599427754,
+  "auc_combined": 0.7603719599427754,
+  "coverage_reverse": 0.0,
+  "coverage_transitivity": 0.1766990291262136
+ },
+ "Course CS (RefD)": {
+  "pairs": 678,
+  "positives": 108,
+  "share_pos_with_reverse_negative": 0.12962962962962962,
+  "share_pos_implied_by_transitivity": 0.32407407407407407,
+  "auc_reverse_rule": 0.5,
+  "auc_transitivity_rule": 0.6089668615984405,
+  "auc_combined": 0.6089668615984405,
+  "coverage_reverse": 0.0,
+  "coverage_transitivity": 0.05752212389380531
+ },
+ "Course MATH (RefD)": {
+  "pairs": 658,
+  "positives": 75,
+  "share_pos_with_reverse_negative": 0.13333333333333333,
+  "share_pos_implied_by_transitivity": 0.2,
+  "auc_reverse_rule": 0.5,
+  "auc_transitivity_rule": 0.5305660377358491,
+  "auc_combined": 0.5305660377358491,
+  "coverage_reverse": 0.0,
+  "coverage_transitivity": 0.025835866261398176
+ }
+}

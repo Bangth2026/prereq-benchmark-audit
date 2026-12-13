@@ -30,3 +30,11 @@ Results (Table 10 of the manuscript; `results/v48/table10.md`, `llm_cpu_eval.jso
 - Minus DGCPL on corrected-label both-unseen pairs (n = 373): p1 +0.156 [0.027, 0.304]; p2 +0.098 [-0.036, 0.251]; OLMo-2 +0.108 [-0.038, 0.277].
 - Q4_K_M vs registered NF4 (281 pairs): Spearman 0.95, same side of 0.5 for 96%. Without chat template: Spearman 0.91.
 Consequence for the text: the LectureBank collapse and recovery hold across prompts and models; the 0.91-0.92 level and the size of the lead over DGCPL are specific to the registered Qwen prompt, and the manuscript now says so.
+
+## Round 4 (13 Dec 2026): order-structure leakage and protocol table (Section 5.9)
+
+- AL-CPL (4 domains) and Course CS/MATH (RefD) added. In AL-CPL every positive has its reverse labelled negative and 62-79% of positives are implied by transitivity.
+- Semantics-free order-structure scorer (four indicators from training labels, LR C = 0.5; `pairaudit.order_structure_scores`): AUC 0.956-0.975 under random ordered-pair folds, 0.790-0.905 with pair and reverse in one fold, 0.488-0.498 under concept-group folds (`results/v48/v49_order_struct.json`, `v49_course_sets.json`).
+- Course CS: directional MiniLM drops 0.206 (0.871 -> 0.665 [0.589, 0.762]) from pair split to concept-group folds; Course MATH 0.020.
+- Table 12: split protocols of ten CPL studies (2019-2026), as stated in each paper; none withholds test concepts within a domain; Layoun et al. (2024) remove transitive leakage only.
+- Scripts: `scripts/v49/`. Data are read from local clones (env EXT_DATA) and not redistributed.

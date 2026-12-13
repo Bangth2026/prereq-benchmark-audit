@@ -4,10 +4,10 @@ Features of a pair (a,b), from training labels only: reverse (b,a) is a training
 a path a->...->b of training positives exists (for a training pair, a path that does not use the edge (a,b) itself);
 a path b->...->a exists. L2 logistic regression, C = 0.5. Splits: 5 random folds over ordered pairs ('ungrouped':
 (a,b) and (b,a) may fall in different folds) and over unordered pairs ('grouped')."""
-import json, sys, numpy as np, networkx as nx
+import os, json, sys, numpy as np, networkx as nx
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import roc_auc_score
-sys.path.insert(0, "/home/claude/bench/scripts"); from v49_order_rules import load
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from v49_order_rules import load
 
 def scorer(P, y, tr, te):
     lab = {P[i]: y[i] for i in tr}; H = nx.DiGraph(); H.add_edges_from(p for p, v in lab.items() if v == 1)

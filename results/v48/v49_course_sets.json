@@ -1,0 +1,58 @@
+{
+ "AL-CPL data mining": {
+  "concepts": 120,
+  "pairs": 826,
+  "positives": 292,
+  "order_struct_concept_ge1": 0.49742830024113693
+ },
+ "AL-CPL geometry": {
+  "concepts": 89,
+  "pairs": 1681,
+  "positives": 524,
+  "order_struct_concept_ge1": 0.4982854117321053
+ },
+ "AL-CPL physics": {
+  "concepts": 153,
+  "pairs": 1962,
+  "positives": 487,
+  "order_struct_concept_ge1": 0.48761980997459364
+ },
+ "AL-CPL precalculus": {
+  "concepts": 224,
+  "pairs": 2060,
+  "positives": 699,
+  "order_struct_concept_ge1": 0.49746042157422327
+ },
+ "Course CS (RefD)": {
+  "concepts": 63,
+  "pairs": 678,
+  "positives": 108,
+  "order_struct_concept_ge1": 0.3838775178687459,
+  "label_counts_pair_split": 0.8789879792072774,
+  "minilm_dir_pair_split": 0.8709876543209877,
+  "minilm_dir_concept_ge1": 0.6648903607807717,
+  "ci_ge1": [
+   0.5891128559279782,
+   0.7617931365805866
+  ],
+  "drop_pair_to_concept_ge1": 0.206097293540216,
+  "n_both": 139,
+  "minilm_dir_concept_both": 0.46489104116222757
+ },
+ "Course MATH (RefD)": {
+  "concepts": 65,
+  "pairs": 658,
+  "positives": 75,
+  "order_struct_concept_ge1": 0.40665523156089195,
+  "label_counts_pair_split": 0.7314579759862778,
+  "minilm_dir_pair_split": 0.7787078330474557,
+  "minilm_dir_concept_ge1": 0.7588568086929321,
+  "ci_ge1": [
+   0.6390400259071949,
+   0.8445297533534274
+  ],
+  "drop_pair_to_concept_ge1": 0.019851024354523572,
+  "n_both": 119,
+  "minilm_dir_concept_both": 0.8787878787878788
+ }
+}

@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """v49 (exploratory): Course CS and MATH (RefD; Liang et al. 2015) through the Supplementary S3 pipeline, and the
 order-structure scorer under concept-group 5-fold (seed 100) for all six AL-CPL/Course sets."""
-import json, sys, numpy as np, pandas as pd
+import os, json, sys, numpy as np, pandas as pd
 from sklearn.linear_model import LogisticRegression
 from sklearn.decomposition import PCA
 from sklearn.metrics import roc_auc_score
-sys.path.insert(0, "/home/claude/bench/scripts")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from v49_order_rules import load
 from v49_order_struct import scorer
 import importlib.util
