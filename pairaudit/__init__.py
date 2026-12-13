@@ -10,8 +10,10 @@ A labelled pair-input benchmark is a set of ordered pairs (a, b) with binary lab
 All functions take pandas DataFrames with columns a, b (member ids, any hashable type) and y (0/1).
 """
 from .core import (audit_split, reverse_rule_scores, reverse_rule_auc_bound, label_count_features,
-                   label_count_auc, member_folds, two_way_bootstrap, bootstrap_p)
+                   label_count_auc, member_folds, two_way_bootstrap, bootstrap_p,
+                   order_structure_features, order_structure_scores)
 
 __all__ = ["audit_split", "reverse_rule_scores", "reverse_rule_auc_bound", "label_count_features",
-           "label_count_auc", "member_folds", "two_way_bootstrap", "bootstrap_p"]
-__version__ = "1.1.0"
+           "label_count_auc", "member_folds", "two_way_bootstrap", "bootstrap_p",
+           "order_structure_features", "order_structure_scores"]
+__version__ = "1.3.0"

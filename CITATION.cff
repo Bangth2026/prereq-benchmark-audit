@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use these splits, labels or code, please cite the software and the accompanying article."
 title: "prereq-benchmark-audit"
-version: 1.2.0
-date-released: 2026-12-12
+version: 1.3.0
+date-released: 2026-12-13
 license: MIT
 authors:
   - family-names: Truong

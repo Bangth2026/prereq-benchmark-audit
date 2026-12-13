@@ -118,3 +118,25 @@ def bootstrap_p(diff_replicates: np.ndarray) -> float:
     d = np.asarray(diff_replicates); B = len(d)
     p = 2 * min((d <= 0).mean(), (d >= 0).mean())
     return float(max(min(p, 1.0), 1.0 / (B + 1)))
+
+
+def order_structure_features(train: pd.DataFrame):
+    """Return f(df, own=False) -> (n, 4) array of order-structure indicators computed from training labels only:
+    reverse pair is a training positive; reverse is a training negative; a path of training positives a->...->b
+    (with own=True the path must not start with the edge (a, b) itself); a path b->...->a. No member names are used."""
+    import networkx as nx
+    tr = _check(train); lab = {(a, b): y for a, b, y in tr[["a", "b", "y"]].itertuples(index=False)}
+    H = nx.DiGraph(); H.add_edges_from(p for p, v in lab.items() if v == 1)
+    desc = {u: nx.descendants(H, u) for u in H}
+    path = lambda u, v: u in desc and v in desc[u]
+    path_wo = lambda u, v: u in H and any(m != v and v in desc[m] for m in H.successors(u))
+    def f(df: pd.DataFrame, own: bool = False) -> np.ndarray:
+        return np.array([[lab.get((b, a)) == 1, lab.get((b, a)) == 0, path_wo(a, b) if own else path(a, b), path(b, a)]
+                         for a, b in _check(df)[["a", "b"]].itertuples(index=False)], float)
+    return f
+
+
+def order_structure_scores(train: pd.DataFrame, test: pd.DataFrame, C: float = 0.5) -> np.ndarray:
+    """Semantics-free scorer of Section 5.9: logistic regression on the four order-structure indicators."""
+    f = order_structure_features(train)
+    return LogisticRegression(C=C, max_iter=2000).fit(f(train, own=True), _check(train)["y"]).predict_proba(f(test))[:, 1]

@@ -52,3 +52,14 @@ def test_table2_reproduced():
         rd = lambda s: pd.read_csv(f"{root}/DGCPL/data/{ds}/{s}.csv").rename(columns={"start_concept": "a", "end_concept": "b", "result": "y"})
         r = audit_split(rd("train"), rd("test"))
         assert round(r["reverse_in_train"] * nte) == nrev and abs(r["reverse_rule_auc"] - auc) < 0.0015
+
+
+def test_order_structure_transitive_chain():
+    from pairaudit import order_structure_scores
+    from sklearn.metrics import roc_auc_score
+    # a chain 0->1->...->29 closed under transitivity, reverses as negatives: transitive test pairs must score high
+    pos = [(i, j) for i in range(30) for j in range(i + 1, 30)]
+    df = pd.DataFrame(pos + [(j, i) for i, j in pos], columns=["a", "b"]); df["y"] = [1] * len(pos) + [0] * len(pos)
+    rng = np.random.default_rng(0); m = rng.random(len(df)) < 0.8
+    s = order_structure_scores(df[m], df[~m])
+    assert roc_auc_score(df[~m].y, s) > 0.95
