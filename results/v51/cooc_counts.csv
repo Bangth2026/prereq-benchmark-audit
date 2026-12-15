@@ -1,0 +1,2168 @@
+dataset,set,a,b,y,name_a,name_b,n_a,n_b,n_ab
+LectureBank,both,118,191,1,bootstrapping,dynamic programming,1693553,869242,3417
+LectureBank,both,46,118,0,document ranking,bootstrapping,12117,1693553,104
+LectureBank,both,143,125,1,semi supervised learning,search engine indexing,2489,32770,0
+LectureBank,both,27,146,0,named entity recognition,spectral clustering,134612,121746,96
+LectureBank,both,118,189,1,bootstrapping,query expansion,1693553,62607,924
+LectureBank,both,78,0,1,informed search,structured prediction,9899,45481,0
+LectureBank,both,46,153,1,document ranking,information retrieval,12117,932634,5252
+LectureBank,both,89,84,0,crawling the web,problem solving and search,31304,243,0
+LectureBank,both,143,110,1,semi supervised learning,constraint satisfaction,2489,130584,14
+LectureBank,both,217,46,0,knowledge representation,document ranking,381214,12117,66
+LectureBank,both,68,75,0,learning,monte carlo tree search,438475127,1522,912
+LectureBank,both,118,153,1,bootstrapping,information retrieval,1693553,932634,4043
+LectureBank,both,118,199,1,bootstrapping,chomsky hierarchy,1693553,26864,92
+LectureBank,both,89,118,0,crawling the web,bootstrapping,31304,1693553,113
+LectureBank,both,118,46,1,bootstrapping,document ranking,1693553,12117,104
+LectureBank,both,29,90,1,collaborative filtering,speech recognition,342071,2919411,2732
+LectureBank,both,106,29,0,context free grammar,collaborative filtering,35548,342071,6
+LectureBank,both,143,18,1,semi supervised learning,graph theory,2489,852867,9
+LectureBank,both,41,143,0,q learning,semi supervised learning,24900,2489,13
+LectureBank,both,84,41,0,problem solving and search,q learning,243,24900,0
+LectureBank,both,84,89,1,problem solving and search,crawling the web,243,31304,0
+LectureBank,both,196,31,1,semantic role labeling,mathematical models,21316,1812864,231
+LectureBank,both,31,196,0,mathematical models,semantic role labeling,1812864,21316,231
+LectureBank,both,118,0,1,bootstrapping,structured prediction,1693553,45481,98
+LectureBank,both,90,115,0,speech recognition,normalization,2919411,8092640,78590
+LectureBank,both,118,217,1,bootstrapping,knowledge representation,1693553,381214,1492
+LectureBank,both,160,46,1,lexicography,document ranking,234355,12117,1
+LectureBank,both,115,90,1,normalization,speech recognition,8092640,2919411,78590
+LectureBank,both,118,84,1,bootstrapping,problem solving and search,1693553,243,0
+LectureBank,both,118,143,1,bootstrapping,semi supervised learning,1693553,2489,14
+LectureBank,both,153,46,0,information retrieval,document ranking,932634,12117,5252
+LectureBank,both,125,89,0,search engine indexing,crawling the web,32770,31304,22
+LectureBank,both,118,106,1,bootstrapping,context free grammar,1693553,35548,146
+LectureBank,both,118,89,1,bootstrapping,crawling the web,1693553,31304,113
+LectureBank,both,143,41,1,semi supervised learning,q learning,2489,24900,13
+LectureBank,both,125,110,1,search engine indexing,constraint satisfaction,32770,130584,0
+LectureBank,both,33,98,1,bag of words model,regularization,9118,2675685,309
+LectureBank,both,219,150,0,entailment,expert systems,527735,488522,1244
+LectureBank,both,181,132,1,feature selection,heuristic search,927109,103694,3982
+LectureBank,both,97,129,1,beam search,activation functions,107784,289428,320
+LectureBank,both,219,202,0,entailment,information extraction,527735,312274,5586
+LectureBank,both,200,174,1,dependency syntax,clustering,5327,13584056,492
+LectureBank,both,124,174,0,logic and reasoning,clustering,297724,13584056,126
+LectureBank,both,98,33,0,regularization,bag of words model,2675685,9118,309
+LectureBank,both,129,97,0,activation functions,beam search,289428,107784,320
+LectureBank,both,129,93,0,activation functions,gibbs sampling,289428,145032,431
+LectureBank,both,97,197,0,beam search,cross entropy,107784,185511,2489
+LectureBank,both,132,174,0,heuristic search,clustering,103694,13584056,14554
+LectureBank,both,183,201,1,language modeling,grammar checker,174621,241596,132
+LectureBank,both,102,21,0,classification,greedy algorithms,48945760,65432,24378
+LectureBank,both,172,132,0,gated recurrent units,heuristic search,8226,103694,11
+LectureBank,both,2,51,0,syntax,evaluation of information retrieval,40385008,1206,0
+LectureBank,both,104,181,0,computer vision,feature selection,3416256,927109,25840
+LectureBank,both,1,83,0,spectral methods,decision trees,67762,800705,108
+LectureBank,both,174,200,0,clustering,dependency syntax,13584056,5327,492
+LectureBank,both,150,21,0,expert systems,greedy algorithms,488522,65432,154
+LectureBank,both,198,102,1,finite state machines,classification,99660,48945760,4497
+LectureBank,both,93,129,1,gibbs sampling,activation functions,145032,289428,431
+LectureBank,both,166,47,0,edit distance,programming languages,255159,8201134,2826
+LectureBank,both,169,144,1,probabilistic context free grammars,parsing,736,11587563,689
+LectureBank,both,6,218,0,calculus,expectation maximization algorithm,16890784,11969,58
+LectureBank,both,87,5,0,tokenization,planning,928545,191560842,7354
+LectureBank,both,113,187,0,variational autoencoders,noisy channel model,30066,4072,0
+LectureBank,both,166,105,0,edit distance,stemming,255159,6488431,4711
+LectureBank,both,5,73,1,planning,probabilities,191560842,14351360,2738972
+LectureBank,both,109,4,0,dual decomposition,sentiment analysis,13534,1249655,26
+LectureBank,both,5,85,1,planning,hidden markov models,191560842,15738,0
+LectureBank,both,81,73,1,conditional probability,probabilities,725977,14351360,869165
+LectureBank,both,87,9,1,tokenization,language identification,928545,57570,2722
+LectureBank,both,100,171,0,tree adjoining grammar,handwriting recognition,629,314246,0
+LectureBank,both,60,187,1,chat bots,noisy channel model,251908,4072,0
+LectureBank,both,91,114,0,predicate logic,knowledge graph,214766,402250,227
+LectureBank,both,38,208,0,toolkits for information retrieval,loss function,2,1550757,0
+LectureBank,both,91,176,0,predicate logic,relation extraction,214766,104128,108
+LectureBank,both,69,85,0,social media analysis,hidden markov models,71893,15738,0
+LectureBank,both,37,166,1,question answering,edit distance,355783,255159,1087
+LectureBank,both,60,87,0,chat bots,tokenization,251908,928545,347
+LectureBank,both,139,85,0,latent dirichlet allocation,hidden markov models,5980,15738,52
+LectureBank,both,166,139,0,edit distance,latent dirichlet allocation,255159,5980,0
+LectureBank,both,139,166,1,latent dirichlet allocation,edit distance,5980,255159,0
+LectureBank,both,81,109,0,conditional probability,dual decomposition,725977,13534,86
+LectureBank,both,85,69,1,hidden markov models,social media analysis,15738,71893,0
+LectureBank,both,178,63,0,phonetics,inference,1216126,17309877,3157
+LectureBank,both,9,169,1,language identification,probabilistic context free grammars,57570,736,0
+LectureBank,both,169,194,1,probabilistic context free grammars,autonomous cars,736,905572,0
+LectureBank,both,81,50,0,conditional probability,combinatory categorial grammar,725977,1803,61
+LectureBank,both,187,105,0,noisy channel model,stemming,4072,6488431,0
+LectureBank,both,208,244,0,loss function,resnet,1550757,275306,26312
+LectureBank,both,85,5,0,hidden markov models,planning,15738,191560842,0
+LectureBank,both,5,87,1,planning,tokenization,191560842,928545,7354
+LectureBank,both,4,109,1,sentiment analysis,dual decomposition,1249655,13534,26
+LectureBank,both,120,11,1,capsule networks,dialog systems,14339,39495,54
+LectureBank,both,69,81,0,social media analysis,conditional probability,71893,725977,56
+LectureBank,both,85,73,1,hidden markov models,probabilities,15738,14351360,2493
+LectureBank,both,144,47,1,parsing,programming languages,11587563,8201134,476864
+LectureBank,both,63,178,1,inference,phonetics,17309877,1216126,3157
+LectureBank,both,91,47,1,predicate logic,programming languages,214766,8201134,16329
+LectureBank,both,81,69,1,conditional probability,social media analysis,725977,71893,56
+LectureBank,both,91,218,0,predicate logic,expectation maximization algorithm,214766,11969,0
+LectureBank,both,85,47,0,hidden markov models,programming languages,15738,8201134,138
+LectureBank,both,166,44,1,edit distance,domain adaptation,255159,200806,292
+LectureBank,both,169,50,1,probabilistic context free grammars,combinatory categorial grammar,736,1803,0
+LectureBank,both,114,73,0,knowledge graph,probabilities,402250,14351360,9856
+LectureBank,both,5,69,1,planning,social media analysis,191560842,71893,412
+LectureBank,both,194,169,0,autonomous cars,probabilistic context free grammars,905572,736,0
+LectureBank,both,16,205,0,matrix multiplication,propositional logic,709849,269240,954
+LectureBank,both,204,205,0,adversarial search,propositional logic,4335,269240,202
+LectureBank,both,99,205,0,bidirectional recurrent neural networks,propositional logic,2430,269240,0
+LectureBank,both,103,16,0,finite state transducers,matrix multiplication,6492,709849,18
+LectureBank,both,205,164,1,propositional logic,bio text mining,269240,189,0
+LectureBank,both,149,175,0,data structures and algorithms,speech synthesis,167959,371690,19
+LectureBank,both,242,204,0,canonical correlation analysis,adversarial search,45345,4335,0
+LectureBank,both,211,205,0,latent semantic indexing,propositional logic,34254,269240,12
+LectureBank,both,204,16,0,adversarial search,matrix multiplication,4335,709849,12
+LectureBank,both,205,116,1,propositional logic,recurrent neural networks,269240,243257,396
+LectureBank,both,195,175,1,word sense disambiguation,speech synthesis,53280,371690,363
+LectureBank,both,65,179,1,robotics,first order logic,12427419,114265,4809
+LectureBank,both,65,56,0,robotics,paraphrasing,12427419,3040466,3009
+LectureBank,both,134,65,0,earley parsing,robotics,3050,12427419,0
+LectureBank,both,8,205,0,harmonic functions,propositional logic,126894,269240,13
+LectureBank,both,179,164,1,first order logic,bio text mining,114265,189,0
+LectureBank,both,205,126,1,propositional logic,part of speech tagging,269240,18704,23
+LectureBank,both,175,158,1,speech synthesis,penn treebank,371690,2913,2
+LectureBank,both,185,103,0,graphical models,finite state transducers,209127,6492,105
+LectureBank,both,205,179,0,propositional logic,first order logic,269240,114265,13038
+LectureBank,both,99,135,0,bidirectional recurrent neural networks,newton method,2430,79707,0
+LectureBank,both,205,163,1,propositional logic,computation theory,269240,23396,140
+LectureBank,both,205,204,1,propositional logic,adversarial search,269240,4335,202
+LectureBank,both,205,16,1,propositional logic,matrix multiplication,269240,709849,954
+LectureBank,both,8,195,0,harmonic functions,word sense disambiguation,126894,53280,47
+LectureBank,both,205,8,1,propositional logic,harmonic functions,269240,126894,13
+LectureBank,both,205,99,1,propositional logic,bidirectional recurrent neural networks,269240,2430,0
+LectureBank,both,184,158,1,text mining,penn treebank,631557,2913,44
+LectureBank,both,108,184,1,random walks,text mining,439091,631557,654
+LectureBank,both,185,19,1,graphical models,semantic parsing,209127,54531,550
+LectureBank,both,185,175,1,graphical models,speech synthesis,209127,371690,463
+LectureBank,both,205,185,1,propositional logic,graphical models,269240,209127,575
+LectureBank,both,43,193,0,bagging,linear algebra,1859822,1935531,719
+LectureBank,both,205,39,1,propositional logic,speech processing,269240,206487,236
+LectureBank,both,205,167,1,propositional logic,preprocessing,269240,2384036,1634
+LectureBank,both,56,13,1,paraphrasing,cky parsing,3040466,10,0
+LectureBank,both,205,175,1,propositional logic,speech synthesis,269240,371690,115
+LectureBank,both,65,61,0,robotics,information theory,12427419,1298512,20903
+LectureBank,both,205,211,1,propositional logic,latent semantic indexing,269240,34254,12
+LectureBank,both,116,205,0,recurrent neural networks,propositional logic,243257,269240,396
+LectureBank,both,65,134,1,robotics,earley parsing,12427419,3050,0
+LectureBank,both,205,186,1,propositional logic,semantic similarity,269240,234770,74
+LectureBank,both,134,94,0,earley parsing,maximum likelihood estimation,3050,189898,0
+LectureBank,both,16,164,0,matrix multiplication,bio text mining,709849,189,0
+LectureBank,both,205,135,1,propositional logic,newton method,269240,79707,2
+LectureBank,both,205,192,1,propositional logic,the ibm models,269240,2,0
+LectureBank,both,164,179,0,bio text mining,first order logic,189,114265,0
+LectureBank,both,186,117,0,semantic similarity,text summarization,234770,82906,2726
+LectureBank,both,185,205,0,graphical models,propositional logic,209127,269240,575
+LectureBank,both,164,205,0,bio text mining,propositional logic,189,269240,0
+LectureBank,both,164,19,0,bio text mining,semantic parsing,189,54531,0
+LectureBank,both,39,205,0,speech processing,propositional logic,206487,269240,236
+LectureBank,both,108,158,1,random walks,penn treebank,439091,2913,6
+LectureBank,both,195,8,1,word sense disambiguation,harmonic functions,53280,126894,47
+LectureBank,both,175,205,0,speech synthesis,propositional logic,371690,269240,115
+LectureBank,both,205,12,1,propositional logic,event detection,269240,151429,109
+LectureBank,both,207,121,1,image retrieval,text similarity,185024,24027,327
+LectureBank,both,15,145,1,automated essay scoring,convolutional neural networks,7281,453750,7
+LectureBank,both,157,25,0,k means,transfer learning,51833,607634,133
+LectureBank,both,161,80,0,latent variable models,feature learning,35198,125883,427
+LectureBank,both,15,121,1,automated essay scoring,text similarity,7281,24027,12
+LectureBank,both,25,28,1,transfer learning,lexical semantics,607634,64994,261
+LectureBank,both,36,48,1,entropy,facial recognition systems,18464728,114463,340
+LectureBank,both,80,154,1,feature learning,monte carlo methods,125883,16970,35
+LectureBank,both,49,107,0,particle filter,radial basis function network,166798,7025,13
+LectureBank,both,25,157,1,transfer learning,k means,607634,51833,133
+LectureBank,both,80,17,1,feature learning,neural turing machine,125883,356,4
+LectureBank,both,119,207,0,bayes theorem,image retrieval,107896,185024,63
+LectureBank,both,48,216,0,facial recognition systems,linear regression,114463,3289334,61
+LectureBank,both,157,15,0,k means,automated essay scoring,51833,7281,0
+LectureBank,both,28,25,0,lexical semantics,transfer learning,64994,607634,261
+LectureBank,both,15,157,1,automated essay scoring,k means,7281,51833,0
+LectureBank,both,182,161,1,tsne,latent variable models,46048,35198,8
+LectureBank,both,207,67,0,image retrieval,social network extraction,185024,547,0
+LectureBank,both,80,49,1,feature learning,particle filter,125883,166798,141
+LectureBank,both,72,107,1,recursive neural networks,radial basis function network,10535,7025,0
+LectureBank,both,157,17,0,k means,neural turing machine,51833,356,0
+LectureBank,both,182,121,0,tsne,text similarity,46048,24027,0
+LectureBank,both,161,15,0,latent variable models,automated essay scoring,35198,7281,2
+LectureBank,both,121,119,1,text similarity,bayes theorem,24027,107896,19
+LectureBank,both,32,25,0,generative adversarial networks,transfer learning,104647,607634,6887
+LectureBank,both,22,145,0,parts of speech,convolutional neural networks,992684,453750,280
+LectureBank,both,59,159,0,uncertainty,citation networks,51241514,28585,936
+LectureBank,both,207,119,1,image retrieval,bayes theorem,185024,107896,63
+LectureBank,both,59,24,0,uncertainty,genetic algorithms,51241514,634894,66067
+LectureBank,both,25,32,1,transfer learning,generative adversarial networks,607634,104647,6887
+LectureBank,both,80,161,1,feature learning,latent variable models,125883,35198,427
+LectureBank,both,15,25,1,automated essay scoring,transfer learning,7281,607634,32
+LectureBank,both,15,161,1,automated essay scoring,latent variable models,7281,35198,2
+LectureBank,both,22,49,1,parts of speech,particle filter,992684,166798,77
+LectureBank,both,80,182,1,feature learning,tsne,125883,46048,14
+LectureBank,both,72,25,1,recursive neural networks,transfer learning,10535,607634,204
+LectureBank,both,15,24,1,automated essay scoring,genetic algorithms,7281,634894,1
+LectureBank,both,15,28,1,automated essay scoring,lexical semantics,7281,64994,2
+LectureBank,both,15,17,1,automated essay scoring,neural turing machine,7281,356,0
+LectureBank,both,123,216,1,imagenet,linear regression,108775,3289334,784
+LectureBank,one_sample,191,129,1,dynamic programming,activation functions,869242,289428,1125
+LectureBank,one_sample,4,83,1,sentiment analysis,decision trees,1249655,800705,9436
+LectureBank,one_sample,171,98,1,handwriting recognition,regularization,314246,2675685,2186
+LectureBank,one_sample,205,36,1,propositional logic,entropy,269240,18464728,5406
+LectureBank,one_sample,72,200,1,recursive neural networks,dependency syntax,10535,5327,21
+LectureBank,one_sample,27,19,1,named entity recognition,semantic parsing,134612,54531,2182
+LectureBank,one_sample,176,221,1,relation extraction,singular value decomposition,104128,246230,228
+LectureBank,one_sample,126,182,1,part of speech tagging,tsne,18704,46048,5
+LectureBank,one_sample,118,8,1,bootstrapping,harmonic functions,1693553,126894,117
+LectureBank,one_sample,157,188,1,k means,pagerank,51833,404938,24
+LectureBank,one_sample,198,12,1,finite state machines,event detection,99660,151429,139
+LectureBank,one_sample,56,77,1,paraphrasing,data structures,3040466,5599376,3004
+LectureBank,one_sample,173,145,1,dimensionality reduction,convolutional neural networks,469214,453750,8451
+LectureBank,one_sample,5,172,1,planning,gated recurrent units,191560842,8226,94
+LectureBank,one_sample,121,78,1,text similarity,informed search,24027,9899,0
+LectureBank,one_sample,195,155,1,word sense disambiguation,topic modeling,53280,197266,699
+LectureBank,one_sample,123,204,1,imagenet,adversarial search,108775,4335,27
+LectureBank,one_sample,25,45,1,transfer learning,transliteration,607634,1533284,775
+LectureBank,one_sample,118,65,1,bootstrapping,robotics,1693553,12427419,18054
+LectureBank,one_sample,160,202,1,lexicography,information extraction,234355,312274,1005
+LectureBank,one_sample,129,177,1,activation functions,markov chain monte carlo,289428,5152,3
+LectureBank,one_sample,72,85,1,recursive neural networks,hidden markov models,10535,15738,7
+LectureBank,one_sample,205,181,1,propositional logic,feature selection,269240,927109,382
+LectureBank,one_sample,80,89,1,feature learning,crawling the web,125883,31304,0
+LectureBank,one_sample,118,81,1,bootstrapping,conditional probability,1693553,725977,3527
+LectureBank,one_sample,25,195,1,transfer learning,word sense disambiguation,607634,53280,400
+LectureBank,one_sample,115,63,1,normalization,inference,8092640,17309877,463445
+LectureBank,one_sample,9,134,1,language identification,earley parsing,57570,3050,20
+LectureBank,one_sample,5,153,1,planning,information retrieval,191560842,932634,25984
+LectureBank,one_sample,72,221,1,recursive neural networks,singular value decomposition,10535,246230,15
+LectureBank,one_sample,105,107,1,stemming,radial basis function network,6488431,7025,0
+LectureBank,one_sample,190,174,1,word segmentation,clustering,75982,13584056,9606
+LectureBank,one_sample,205,190,1,propositional logic,word segmentation,269240,75982,77
+LectureBank,one_sample,137,0,1,ensemble learning,structured prediction,108300,45481,276
+LectureBank,one_sample,85,108,1,hidden markov models,random walks,15738,439091,77
+LectureBank,one_sample,17,81,1,neural turing machine,conditional probability,356,725977,0
+LectureBank,one_sample,15,93,1,automated essay scoring,gibbs sampling,7281,145032,26
+LectureBank,one_sample,157,163,1,k means,computation theory,51833,23396,1
+LectureBank,one_sample,166,163,1,edit distance,computation theory,255159,23396,13
+LectureBank,one_sample,120,201,1,capsule networks,grammar checker,14339,241596,1
+LectureBank,one_sample,15,2,1,automated essay scoring,syntax,7281,40385008,80
+LectureBank,one_sample,143,113,1,semi supervised learning,variational autoencoders,2489,30066,4
+LectureBank,one_sample,169,193,1,probabilistic context free grammars,linear algebra,736,1935531,0
+LectureBank,one_sample,72,83,1,recursive neural networks,decision trees,10535,800705,223
+LectureBank,one_sample,199,11,1,chomsky hierarchy,dialog systems,26864,39495,1
+LectureBank,one_sample,29,161,1,collaborative filtering,latent variable models,342071,35198,562
+LectureBank,one_sample,105,102,1,stemming,classification,6488431,48945760,210741
+LectureBank,one_sample,15,171,1,automated essay scoring,handwriting recognition,7281,314246,78
+LectureBank,one_sample,72,87,1,recursive neural networks,tokenization,10535,928545,86
+LectureBank,one_sample,125,49,1,search engine indexing,particle filter,32770,166798,0
+LectureBank,one_sample,105,12,1,stemming,event detection,6488431,151429,1500
+LectureBank,one_sample,80,168,1,feature learning,context free grammars,125883,20005,1
+LectureBank,one_sample,182,186,1,tsne,semantic similarity,46048,234770,144
+LectureBank,one_sample,118,2,1,bootstrapping,syntax,1693553,40385008,114154
+LectureBank,one_sample,221,84,1,singular value decomposition,problem solving and search,246230,243,0
+LectureBank,one_sample,105,168,1,stemming,context free grammars,6488431,20005,0
+LectureBank,one_sample,176,92,1,relation extraction,object detection,104128,980326,804
+LectureBank,one_sample,80,217,1,feature learning,knowledge representation,125883,381214,405
+LectureBank,one_sample,15,7,1,automated essay scoring,shallow parsing,7281,11649,0
+LectureBank,one_sample,15,100,1,automated essay scoring,tree adjoining grammar,7281,629,0
+LectureBank,one_sample,196,151,1,semantic role labeling,linear programming,21316,731284,584
+LectureBank,one_sample,216,77,1,linear regression,data structures,3289334,5599376,19050
+LectureBank,one_sample,182,44,1,tsne,domain adaptation,46048,200806,52
+LectureBank,one_sample,72,23,1,recursive neural networks,context sensitive grammar,10535,2673,0
+LectureBank,one_sample,198,107,1,finite state machines,radial basis function network,99660,7025,7
+LectureBank,one_sample,82,94,1,bayesian network,maximum likelihood estimation,244723,189898,2063
+LectureBank,one_sample,107,168,1,radial basis function network,context free grammars,7025,20005,0
+LectureBank,one_sample,72,69,1,recursive neural networks,social media analysis,10535,71893,12
+LectureBank,one_sample,205,183,1,propositional logic,language modeling,269240,174621,129
+LectureBank,one_sample,85,115,1,hidden markov models,normalization,15738,8092640,2353
+LectureBank,one_sample,143,206,1,semi supervised learning,natural language processing intro,2489,0,0
+LectureBank,one_sample,86,125,1,optimization,search engine indexing,39894424,32770,20250
+LectureBank,one_sample,179,170,1,first order logic,neural networks,114265,7633651,2049
+LectureBank,one_sample,80,74,1,feature learning,variational bayes models,125883,0,0
+LectureBank,one_sample,118,186,1,bootstrapping,semantic similarity,1693553,234770,2341
+LectureBank,one_sample,19,78,0,semantic parsing,informed search,54531,9899,20
+LectureBank,one_sample,203,4,0,linear discriminant analysis,sentiment analysis,103890,1249655,296
+LectureBank,one_sample,44,99,0,domain adaptation,bidirectional recurrent neural networks,200806,2430,66
+LectureBank,one_sample,28,165,0,lexical semantics,recommendation system,64994,276412,17
+LectureBank,one_sample,111,15,0,syntaxnet,automated essay scoring,3679,7281,0
+LectureBank,one_sample,66,17,0,reinforcement learning,neural turing machine,1721403,356,168
+LectureBank,one_sample,158,118,0,penn treebank,bootstrapping,2913,1693553,83
+LectureBank,one_sample,19,139,0,semantic parsing,latent dirichlet allocation,54531,5980,11
+LectureBank,one_sample,210,76,0,policy gradient methods,recursive neural network,15668,8299,0
+LectureBank,one_sample,153,73,0,information retrieval,probabilities,932634,14351360,29000
+LectureBank,one_sample,11,15,0,dialog systems,automated essay scoring,39495,7281,11
+LectureBank,one_sample,84,70,0,problem solving and search,perceptron,243,793344,0
+LectureBank,one_sample,120,25,0,capsule networks,transfer learning,14339,607634,1701
+LectureBank,one_sample,31,9,0,mathematical models,language identification,1812864,57570,4
+LectureBank,one_sample,123,38,0,imagenet,toolkits for information retrieval,108775,2,0
+LectureBank,one_sample,107,110,0,radial basis function network,constraint satisfaction,7025,130584,3
+LectureBank,one_sample,197,84,0,cross entropy,problem solving and search,185511,243,0
+LectureBank,one_sample,153,7,0,information retrieval,shallow parsing,932634,11649,917
+LectureBank,one_sample,90,169,0,speech recognition,probabilistic context free grammars,2919411,736,22
+LectureBank,one_sample,102,99,0,classification,bidirectional recurrent neural networks,48945760,2430,3829
+LectureBank,one_sample,173,220,0,dimensionality reduction,kullback leibler divergence,469214,366,1
+LectureBank,one_sample,74,56,0,variational bayes models,paraphrasing,0,3040466,0
+LectureBank,one_sample,162,12,0,text generation,event detection,141148,151429,296
+LectureBank,one_sample,115,219,0,normalization,entailment,8092640,527735,5562
+LectureBank,one_sample,171,33,0,handwriting recognition,bag of words model,314246,9118,70
+LectureBank,one_sample,126,178,0,part of speech tagging,phonetics,18704,1216126,392
+LectureBank,one_sample,117,180,0,text summarization,matrix factorization,82906,264071,647
+LectureBank,one_sample,94,83,0,maximum likelihood estimation,decision trees,189898,800705,1728
+LectureBank,one_sample,193,98,0,linear algebra,regularization,1935531,2675685,27899
+LectureBank,one_sample,83,103,0,decision trees,finite state transducers,800705,6492,141
+LectureBank,one_sample,158,15,0,penn treebank,automated essay scoring,2913,7281,0
+LectureBank,one_sample,170,210,0,neural networks,policy gradient methods,7633651,15668,7530
+LectureBank,one_sample,201,205,0,grammar checker,propositional logic,241596,269240,12
+LectureBank,one_sample,115,207,0,normalization,image retrieval,8092640,185024,16102
+LectureBank,one_sample,156,192,0,neural machine translation,the ibm models,94947,2,0
+LectureBank,one_sample,76,4,0,recursive neural network,sentiment analysis,8299,1249655,1601
+LectureBank,one_sample,103,80,0,finite state transducers,feature learning,6492,125883,14
+LectureBank,one_sample,156,57,0,neural machine translation,search,94947,459779554,19604
+LectureBank,one_sample,99,85,0,bidirectional recurrent neural networks,hidden markov models,2430,15738,7
+LectureBank,one_sample,113,42,0,variational autoencoders,prosody,30066,867965,81
+LectureBank,one_sample,82,101,0,bayesian network,robotic locomotion,244723,4647,0
+LectureBank,one_sample,164,33,0,bio text mining,bag of words model,189,9118,0
+LectureBank,one_sample,186,63,0,semantic similarity,inference,234770,17309877,19221
+LectureBank,one_sample,129,145,0,activation functions,convolutional neural networks,289428,453750,15979
+LectureBank,one_sample,32,39,0,generative adversarial networks,speech processing,104647,206487,427
+LectureBank,one_sample,205,73,0,propositional logic,probabilities,269240,14351360,19124
+LectureBank,one_sample,8,118,0,harmonic functions,bootstrapping,126894,1693553,117
+LectureBank,one_sample,20,24,0,statistical machine translation,genetic algorithms,62707,634894,238
+LectureBank,one_sample,11,163,0,dialog systems,computation theory,39495,23396,0
+LectureBank,one_sample,196,141,0,semantic role labeling,kernel function,21316,333945,97
+LectureBank,one_sample,181,12,0,feature selection,event detection,927109,151429,2950
+LectureBank,one_sample,171,126,0,handwriting recognition,part of speech tagging,314246,18704,39
+LectureBank,one_sample,75,72,0,monte carlo tree search,recursive neural networks,1522,10535,0
+LectureBank,one_sample,118,179,0,bootstrapping,first order logic,1693553,114265,310
+LectureBank,one_sample,68,208,0,learning,loss function,438475127,1550757,5215572
+LectureBank,one_sample,51,203,0,evaluation of information retrieval,linear discriminant analysis,1206,103890,0
+LectureBank,one_sample,4,193,0,sentiment analysis,linear algebra,1249655,1935531,2720
+LectureBank,one_sample,125,86,0,search engine indexing,optimization,32770,39894424,20250
+LectureBank,one_sample,117,196,0,text summarization,semantic role labeling,82906,21316,479
+LectureBank,one_sample,185,226,0,graphical models,belief propagation,209127,83835,15271
+LectureBank,one_sample,158,66,0,penn treebank,reinforcement learning,2913,1721403,87
+LectureBank,one_sample,176,80,0,relation extraction,feature learning,104128,125883,602
+LectureBank,one_sample,2,208,0,syntax,loss function,40385008,1550757,23978
+LectureBank,one_sample,162,188,0,text generation,pagerank,141148,404938,13
+LectureBank,one_sample,111,173,0,syntaxnet,dimensionality reduction,3679,469214,0
+LectureBank,one_sample,211,125,0,latent semantic indexing,search engine indexing,34254,32770,107
+LectureBank,one_sample,63,115,0,inference,normalization,17309877,8092640,463445
+LectureBank,one_sample,6,24,0,calculus,genetic algorithms,16890784,634894,12673
+LectureBank,one_sample,59,116,0,uncertainty,recurrent neural networks,51241514,243257,50126
+LectureBank,one_sample,36,116,0,entropy,recurrent neural networks,18464728,243257,6564
+LectureBank,one_sample,153,32,0,information retrieval,generative adversarial networks,932634,104647,542
+LectureBank,one_sample,158,59,0,penn treebank,uncertainty,2913,51241514,238
+LectureBank,one_sample,8,151,0,harmonic functions,linear programming,126894,731284,408
+LectureBank,one_sample,108,20,0,random walks,statistical machine translation,439091,62707,136
+LectureBank,one_sample,153,72,0,information retrieval,recursive neural networks,932634,10535,411
+MOOC,both,382,395,1,object,object-oriented programming,423785770,1200344,1157299
+MOOC,both,168,384,1,predicate logic,relational model,214766,416106,7968
+MOOC,both,395,31,0,object-oriented programming,computer science,1200344,14769521,191340
+MOOC,both,293,263,0,finite-state machine,theory of computation,43216,105274,1569
+MOOC,both,373,315,1,dynamic programming,hidden markov model,869242,15092,940
+MOOC,both,36,31,0,p versus np problem,computer science,114,14769521,203
+MOOC,both,121,101,1,signal processing,fast fourier transform,2781248,22295,4293
+MOOC,both,302,32,0,computer graphics,data,2023528,1415738747,1757087
+MOOC,both,293,31,0,finite-state machine,computer science,43216,14769521,6316
+MOOC,both,182,32,0,database,data,181219119,1415738747,623630708
+MOOC,both,395,48,1,object-oriented programming,software development,1200344,10945594,214702
+MOOC,both,368,31,0,formal verification,computer science,226372,14769521,30753
+MOOC,both,315,60,0,hidden markov model,tensor,15092,15821753,3492
+MOOC,both,384,66,1,relational model,relational database,416106,2240730,269205
+MOOC,both,31,239,0,computer science,graph theory,14769521,852867,188033
+MOOC,both,60,120,0,tensor,markov process,15821753,238053,9253
+MOOC,both,373,194,0,dynamic programming,recursion,869242,4857865,177231
+MOOC,both,187,92,0,mathematical optimization,linear algebra,79009,1935531,1964
+MOOC,both,31,279,1,computer science,interactivity,14769521,3363277,36691
+MOOC,both,208,302,1,geometry,computer graphics,38205266,2023528,375797
+MOOC,both,182,384,1,database,relational model,181219119,416106,785840
+MOOC,both,31,382,1,computer science,object,14769521,423785770,2415011
+MOOC,both,293,394,1,finite-state machine,pushdown automata,43216,30286,681
+MOOC,both,31,182,1,computer science,database,14769521,181219119,2169755
+MOOC,both,32,384,1,data,relational model,1415738747,416106,3706662
+MOOC,both,68,302,1,personal computer,computer graphics,4473142,2023528,63006
+MOOC,both,74,219,1,pattern recognition,computer vision,2327419,3416256,101555
+MOOC,both,182,66,1,database,relational database,181219119,2240730,12520610
+MOOC,both,208,219,1,geometry,computer vision,38205266,3416256,147202
+MOOC,both,32,277,1,data,inter-process communication,1415738747,123733,267647
+MOOC,both,302,285,1,computer graphics,computer animation,2023528,797306,134372
+MOOC,both,332,187,1,matrix,mathematical optimization,91096564,79009,18818
+MOOC,both,384,60,0,relational model,tensor,416106,15821753,4123
+MOOC,both,315,388,0,hidden markov model,public-key cryptography,15092,200397,0
+MOOC,both,263,293,1,theory of computation,finite-state machine,105274,43216,1569
+MOOC,both,187,3,1,mathematical optimization,economics,79009,76638731,12271
+MOOC,both,50,219,1,image processing,computer vision,3023994,3416256,407929
+MOOC,both,32,395,1,data,object-oriented programming,1415738747,1200344,1006080
+MOOC,both,92,187,1,linear algebra,mathematical optimization,1935531,79009,1964
+MOOC,both,219,187,0,computer vision,mathematical optimization,3416256,79009,1422
+MOOC,both,66,384,0,relational database,relational model,2240730,416106,269205
+MOOC,both,186,282,1,shared memory,cache coherence,1740234,65945,29462
+MOOC,both,139,282,0,graphical model,cache coherence,198770,65945,0
+MOOC,both,31,394,1,computer science,pushdown automata,14769521,30286,16029
+MOOC,both,31,71,1,computer science,sql,14769521,10117993,475000
+MOOC,both,32,302,1,data,computer graphics,1415738747,2023528,1757087
+MOOC,both,219,50,0,computer vision,image processing,3416256,3023994,407929
+MOOC,both,182,227,1,database,database normalization,181219119,41760,94312
+MOOC,both,382,182,1,object,database,423785770,181219119,47808244
+MOOC,both,239,31,1,graph theory,computer science,852867,14769521,188033
+MOOC,both,31,219,1,computer science,computer vision,14769521,3416256,630351
+MOOC,both,31,74,1,computer science,pattern recognition,14769521,2327419,270036
+MOOC,both,394,293,0,pushdown automata,finite-state machine,30286,43216,681
+MOOC,both,394,31,0,pushdown automata,computer science,30286,14769521,16029
+MOOC,both,346,315,0,recommender system,hidden markov model,185763,15092,47
+MOOC,both,32,139,1,data,graphical model,1415738747,198770,846594
+MOOC,both,296,338,1,array data structure,dynamic memory allocation,18288,138447,380
+MOOC,both,31,48,1,computer science,software development,14769521,10945594,961020
+MOOC,both,332,208,1,matrix,geometry,91096564,38205266,8835297
+MOOC,both,31,373,1,computer science,dynamic programming,14769521,869242,135377
+MOOC,both,31,263,1,computer science,theory of computation,14769521,105274,169399
+MOOC,both,240,55,0,monte carlo method,instruction set,10425,1475386,54
+MOOC,both,302,31,0,computer graphics,computer science,2023528,14769521,364277
+MOOC,both,332,207,1,matrix,linear system,91096564,763215,1373640
+MOOC,both,131,207,0,lock,linear system,158009944,763215,2346
+MOOC,both,48,395,0,software development,object-oriented programming,10945594,1200344,214702
+MOOC,both,335,394,1,automata theory,pushdown automata,91751,30286,3275
+MOOC,both,48,151,1,software development,software testing,10945594,1009146,524459
+MOOC,both,187,219,1,mathematical optimization,computer vision,79009,3416256,1422
+MOOC,both,48,31,0,software development,computer science,10945594,14769521,961020
+MOOC,both,302,68,0,computer graphics,personal computer,2023528,4473142,63006
+MOOC,both,31,302,1,computer science,computer graphics,14769521,2023528,364277
+MOOC,both,382,384,1,object,relational model,423785770,416106,154660
+MOOC,both,293,335,0,finite-state machine,automata theory,43216,91751,3618
+MOOC,both,315,121,0,hidden markov model,signal processing,15092,2781248,567
+MOOC,both,31,66,1,computer science,relational database,14769521,2240730,114986
+MOOC,both,395,32,0,object-oriented programming,data,1200344,1415738747,1006080
+MOOC,both,32,182,1,data,database,1415738747,181219119,623630708
+MOOC,both,31,395,1,computer science,object-oriented programming,14769521,1200344,191340
+MOOC,both,256,187,1,mathematical model,mathematical optimization,2736382,79009,6416
+MOOC,both,31,173,1,computer science,concurrency control,14769521,214500,6605
+MOOC,both,173,31,0,concurrency control,computer science,214500,14769521,6605
+MOOC,both,182,71,1,database,sql,181219119,10117993,36526027
+MOOC,both,263,394,1,theory of computation,pushdown automata,105274,30286,1481
+MOOC,both,31,368,1,computer science,formal verification,14769521,226372,30753
+MOOC,both,96,282,0,uncertainty,cache coherence,51241514,65945,0
+MOOC,both,142,282,0,randomization,cache coherence,2062639,65945,131
+MOOC,both,384,282,0,relational model,cache coherence,416106,65945,131
+MOOC,both,332,92,1,matrix,linear algebra,91096564,1935531,3147649
+MOOC,both,31,293,1,computer science,finite-state machine,14769521,43216,6316
+MOOC,both,335,293,1,automata theory,finite-state machine,91751,43216,3618
+MOOC,both,194,373,1,recursion,dynamic programming,4857865,869242,177231
+MOOC,both,31,36,1,computer science,p versus np problem,14769521,114,203
+MOOC,both,91,402,1,regular expression,compiler,3837483,28844053,442839
+MOOC,both,292,195,1,logic,formal language,127254568,631276,460814
+MOOC,both,112,105,0,concurrency,parallel computing,4271410,595634,46065
+MOOC,both,105,112,1,parallel computing,concurrency,595634,4271410,46065
+MOOC,both,195,292,0,formal language,logic,631276,127254568,460814
+MOOC,both,149,334,0,digital signature,reinforcement learning,1233786,1721403,100
+MOOC,both,88,308,0,stochastic process,continuous function,454665,726379,8862
+MOOC,both,292,272,0,logic,rendering,127254568,32505858,11917048
+MOOC,both,402,308,0,compiler,continuous function,28844053,726379,1356
+MOOC,both,362,28,1,turing machine,pspace,1061877,22412,213
+MOOC,both,124,272,0,ml,rendering,18077991,32505858,12591
+MOOC,both,147,34,0,correlation and dependence,expected value,3462,2342277,1400
+MOOC,both,89,228,1,analysis of algorithms,robotics,65954,12427419,2571
+MOOC,both,232,89,1,probability theory,analysis of algorithms,1091839,65954,1997
+MOOC,both,105,118,1,parallel computing,parallel algorithm,595634,100379,12318
+MOOC,both,308,88,1,continuous function,stochastic process,726379,454665,8862
+MOOC,both,177,324,1,regular language,lexical analysis,142919,113455,3197
+MOOC,both,133,51,0,theoretical computer science,memory management,256835,1841512,795
+MOOC,both,260,232,0,cryptography,probability theory,6981670,1091839,16171
+MOOC,both,228,89,0,robotics,analysis of algorithms,12427419,65954,2571
+MOOC,both,28,365,0,pspace,scientific visualization,22412,96267,0
+MOOC,both,133,11,1,theoretical computer science,coding theory,256835,138272,5331
+MOOC,both,213,133,0,model checking,theoretical computer science,253820,256835,2286
+MOOC,both,34,147,1,expected value,correlation and dependence,2342277,3462,1400
+MOOC,both,84,162,1,microprocessor,embedded system,3381355,564599,91969
+MOOC,both,209,178,0,routing,osi model,20245091,6452,13069
+MOOC,both,362,89,1,turing machine,analysis of algorithms,1061877,65954,3539
+MOOC,both,176,224,0,quantum computer,program optimization,2190783,30973,91
+MOOC,both,27,321,1,floating point,c,3947991,5965336467,186746
+MOOC,both,237,2,1,integer,inequality,37195506,40972223,1821418
+MOOC,both,362,107,0,turing machine,queue,1061877,35489398,9584
+MOOC,both,324,273,0,lexical analysis,hash table,113455,1400020,1047
+MOOC,both,321,124,0,c,ml,5965336467,18077991,28619986
+MOOC,both,303,89,1,introduction to algorithms,analysis of algorithms,11800,65954,749
+MOOC,both,134,232,1,algebra,probability theory,42171694,1091839,234575
+MOOC,both,11,133,0,coding theory,theoretical computer science,138272,256835,5331
+MOOC,both,117,260,1,computer security,cryptography,1798018,6981670,185092
+MOOC,both,105,14,1,parallel computing,vector processor,595634,29150,3352
+MOOC,both,232,88,1,probability theory,stochastic process,1091839,454665,32822
+MOOC,both,178,209,1,osi model,routing,6452,20245091,13069
+MOOC,both,91,324,1,regular expression,lexical analysis,3837483,113455,31747
+MOOC,both,402,90,1,compiler,java,28844053,110231927,28842235
+MOOC,both,89,42,0,analysis of algorithms,integral,65954,39832947,2896
+MOOC,both,232,260,1,probability theory,cryptography,1091839,6981670,16171
+MOOC,both,398,162,0,recursion,embedded system,4857865,564599,6703
+MOOC,both,402,91,0,compiler,regular expression,28844053,3837483,442839
+MOOC,both,179,177,0,context-free language,regular language,25649,142919,9097
+MOOC,both,133,176,1,theoretical computer science,quantum computer,256835,2190783,12182
+MOOC,both,328,38,0,mutual exclusion,data mining,214727,4105379,911
+MOOC,both,162,228,0,embedded system,robotics,564599,12427419,55194
+MOOC,both,210,226,0,context-free grammar,polymorphism,106480,5273364,1469
+MOOC,both,124,80,0,ml,deadlock,18077991,4606239,18132
+MOOC,both,33,79,1,computer network,packet switching,1823608,270257,57427
+MOOC,both,352,385,0,python,variable,95041036,125345757,11185325
+MOOC,both,359,138,1,markov chain,machine learning,1056013,26967640,80347
+MOOC,both,310,132,1,algorithm,approximation algorithm,103010971,128258,3858880
+MOOC,both,320,223,0,lisp,scope,8358148,80248645,112670
+MOOC,both,63,391,1,mathematics,mathematical proof,54173073,439344,812130
+MOOC,both,63,340,1,mathematics,spanning tree,54173073,579858,53111
+MOOC,both,132,310,0,approximation algorithm,algorithm,128258,103010971,3858880
+MOOC,both,33,376,0,computer network,data,1823608,1415738747,4578287
+MOOC,both,337,129,1,probability,statistical inference,83031811,400514,686435
+MOOC,both,63,343,1,mathematics,complexity,54173073,74777636,2097320
+MOOC,both,123,354,1,encryption,cryptographic hash function,33308168,131952,75402
+MOOC,both,337,138,1,probability,machine learning,83031811,26967640,6181824
+MOOC,both,129,248,1,statistical inference,hypothesis testing,400514,899446,46893
+MOOC,both,230,299,0,np,interpolation,37218799,6262657,1534042
+MOOC,both,360,87,0,combinational logic,pattern matching,75385,1555687,251
+MOOC,both,376,33,1,data,computer network,1415738747,1823608,4578287
+MOOC,both,129,138,1,statistical inference,machine learning,400514,26967640,95128
+MOOC,both,248,337,0,hypothesis testing,probability,899446,83031811,1193225
+MOOC,both,259,310,1,computability,algorithm,440868,103010971,453600
+MOOC,both,310,397,1,algorithm,computational complexity theory,103010971,56951,153631
+MOOC,both,294,376,0,fixed point,data,2880217,1415738747,1317640
+MOOC,both,259,132,0,computability,approximation algorithm,440868,128258,696
+MOOC,both,63,294,1,mathematics,fixed point,54173073,2880217,446351
+MOOC,both,83,12,1,computing,file system,64504794,10165792,732406
+MOOC,both,138,129,0,machine learning,statistical inference,26967640,400514,95128
+MOOC,both,230,247,0,np,3d computer graphics,37218799,8480,0
+MOOC,both,391,300,1,mathematical proof,automated theorem proving,439344,29056,2109
+MOOC,both,53,63,0,finite set,mathematics,1160152,54173073,355657
+MOOC,both,326,115,0,superscalar,denotational semantics,174032,73672,53
+MOOC,both,310,138,1,algorithm,machine learning,103010971,26967640,14641831
+MOOC,both,310,234,1,algorithm,genetic algorithm,103010971,909654,5567141
+MOOC,both,391,63,0,mathematical proof,mathematics,439344,54173073,812130
+MOOC,both,223,82,0,scope,atomicity,80248645,364503,41902
+MOOC,both,223,385,0,scope,variable,80248645,125345757,4560034
+MOOC,both,385,363,1,variable,imperative programming,125345757,231642,20520
+MOOC,both,230,83,0,np,computing,37218799,64504794,300410
+MOOC,both,310,351,1,algorithm,randomized algorithm,103010971,91415,1246100
+MOOC,both,363,352,1,imperative programming,python,231642,95041036,303680
+MOOC,both,337,271,1,probability,quantum mechanics,83031811,9431851,6059130
+MOOC,both,343,310,0,complexity,algorithm,74777636,103010971,30937988
+MOOC,both,310,343,1,algorithm,complexity,103010971,74777636,30937988
+MOOC,both,397,259,0,computational complexity theory,computability,56951,440868,10253
+MOOC,both,343,397,1,complexity,computational complexity theory,74777636,56951,87238
+MOOC,both,397,230,1,computational complexity theory,np,56951,37218799,45
+MOOC,both,310,259,0,algorithm,computability,103010971,440868,453600
+MOOC,both,214,299,1,numerical analysis,interpolation,630213,6262657,49940
+MOOC,both,351,310,0,randomized algorithm,algorithm,91415,103010971,1246100
+MOOC,both,396,326,1,computer architecture,superscalar,481968,174032,12702
+MOOC,both,63,397,1,mathematics,computational complexity theory,54173073,56951,83166
+MOOC,both,337,248,1,probability,hypothesis testing,83031811,899446,1193225
+MOOC,both,33,246,1,computer network,congestion control,1823608,387759,5720
+MOOC,both,385,352,1,variable,python,125345757,95041036,11185325
+MOOC,both,81,33,1,graph,computer network,172310264,1823608,109416
+MOOC,both,138,337,0,machine learning,probability,26967640,83031811,6181824
+MOOC,both,63,53,1,mathematics,finite set,54173073,1160152,355657
+MOOC,both,259,397,1,computability,computational complexity theory,440868,56951,10253
+MOOC,both,85,326,0,application software,superscalar,871103,174032,1895
+MOOC,both,248,129,0,hypothesis testing,statistical inference,899446,400514,46893
+MOOC,both,108,271,0,system call,quantum mechanics,1602825,9431851,129
+MOOC,both,397,310,0,computational complexity theory,algorithm,56951,103010971,153631
+MOOC,both,370,188,0,data analysis,type system,8809490,1680193,5182
+MOOC,both,397,351,1,computational complexity theory,randomized algorithm,56951,91415,948
+MOOC,both,63,337,1,mathematics,probability,54173073,83031811,14195543
+MOOC,both,138,359,0,machine learning,markov chain,26967640,1056013,80347
+MOOC,both,397,138,1,computational complexity theory,machine learning,56951,26967640,4596
+MOOC,both,300,391,0,automated theorem proving,mathematical proof,29056,439344,2109
+MOOC,both,83,197,1,computing,scheduling,64504794,20244308,2617241
+MOOC,both,310,247,1,algorithm,3d computer graphics,103010971,8480,1549
+MOOC,both,220,320,1,logic programming,lisp,320439,8358148,115751
+MOOC,both,197,123,0,scheduling,encryption,20244308,33308168,316395
+MOOC,both,83,310,1,computing,algorithm,64504794,103010971,18110842
+MOOC,both,52,21,0,graphics,web search engine,69027948,130929,10973
+MOOC,both,326,396,0,superscalar,computer architecture,174032,481968,12702
+MOOC,both,63,310,1,mathematics,algorithm,54173073,103010971,15717720
+MOOC,both,102,396,0,model of computation,computer architecture,129419,481968,1716
+MOOC,both,63,299,1,mathematics,interpolation,54173073,6262657,612242
+MOOC,both,310,129,0,algorithm,statistical inference,103010971,400514,188379
+MOOC,both,310,214,1,algorithm,numerical analysis,103010971,630213,346361
+MOOC,both,103,138,1,statistics,machine learning,96879384,26967640,3707677
+MOOC,both,63,103,1,mathematics,statistics,54173073,96879384,7945240
+MOOC,both,21,363,0,web search engine,imperative programming,130929,231642,119
+MOOC,both,138,103,0,machine learning,statistics,26967640,96879384,3707677
+MOOC,both,132,79,0,approximation algorithm,packet switching,128258,270257,25
+MOOC,both,345,310,0,software engineering,algorithm,3274896,103010971,637000
+MOOC,both,63,214,1,mathematics,numerical analysis,54173073,630213,664225
+MOOC,both,337,103,0,probability,statistics,83031811,96879384,27377197
+MOOC,both,397,102,1,computational complexity theory,model of computation,56951,129419,3571
+MOOC,both,310,78,1,algorithm,communications protocol,103010971,314374,42366
+MOOC,both,223,320,1,scope,lisp,80248645,8358148,112670
+MOOC,both,102,397,0,model of computation,computational complexity theory,129419,56951,3571
+MOOC,both,165,54,0,scientific modelling,motion planning,17975,181473,0
+MOOC,both,78,33,1,communications protocol,computer network,314374,1823608,23853
+MOOC,both,376,115,0,data,denotational semantics,1415738747,73672,3920
+MOOC,both,385,223,1,variable,scope,125345757,80248645,4560034
+MOOC,both,310,345,1,algorithm,software engineering,103010971,3274896,637000
+MOOC,both,79,81,0,packet switching,graph,270257,172310264,8483
+MOOC,both,197,83,0,scheduling,computing,20244308,64504794,2617241
+MOOC,both,63,81,1,mathematics,graph,54173073,172310264,50246640
+MOOC,both,310,21,1,algorithm,web search engine,103010971,130929,40110
+MOOC,both,397,63,0,computational complexity theory,mathematics,56951,54173073,83166
+MOOC,both,129,33,0,statistical inference,computer network,400514,1823608,264
+MOOC,both,13,337,0,wireless sensor network,probability,137094,83031811,20254
+MOOC,both,299,318,0,interpolation,linked list,6262657,1464607,6277
+MOOC,both,397,345,1,computational complexity theory,software engineering,56951,3274896,1463
+MOOC,both,8,287,1,computer programming,computational chemistry,2647639,204105,1481
+MOOC,both,8,274,1,computer programming,application programming interface,2647639,298666,3847
+MOOC,both,8,202,1,computer programming,assembly language,2647639,1503589,63610
+MOOC,both,353,202,0,microcode,assembly language,710171,1503589,37962
+MOOC,both,295,253,0,game theory,debugging,2681745,14353059,483
+MOOC,both,202,353,1,assembly language,microcode,1503589,710171,37962
+MOOC,both,336,358,0,shortest path problem,np-complete,42480,5929,1
+MOOC,both,8,44,1,computer programming,haskell,2647639,9042853,64152
+MOOC,both,202,70,0,assembly language,security,1503589,516214767,46486
+MOOC,both,169,389,0,abstract data type,distributed computing,87895,991483,536
+MOOC,both,241,86,1,partial differential equation,boundary value problem,273314,173839,8344
+MOOC,both,253,144,0,debugging,control flow,14353059,1050658,141213
+MOOC,both,330,189,1,polynomial,finite element method,14402241,357448,38255
+MOOC,both,350,257,0,parametric polymorphism,programming language,65439,13877526,23354
+MOOC,both,242,8,0,index,computer programming,166395507,2647639,50569
+MOOC,both,274,8,0,application programming interface,computer programming,298666,2647639,3847
+MOOC,both,145,5,0,machine translation,input/output,1415958,1548307,2578
+MOOC,both,160,119,0,stack,poisson distribution,119482102,554822,2076
+MOOC,both,257,153,1,programming language,query language,13877526,863091,210855
+MOOC,both,104,35,1,computational science,computational geometry,194001,140144,991
+MOOC,both,8,153,1,computer programming,query language,2647639,863091,4690
+MOOC,both,236,41,0,finite difference,malware,469820,23312088,0
+MOOC,both,358,336,1,np-complete,shortest path problem,5929,42480,1
+MOOC,both,253,8,0,debugging,computer programming,14353059,2647639,96860
+MOOC,both,185,236,0,social network,finite difference,9119829,469820,145
+MOOC,both,215,211,0,telecommunications network,randomness,155084,7805973,229
+MOOC,both,184,295,0,algorithm design,game theory,202938,2681745,6724
+MOOC,both,8,69,1,computer programming,automatic programming,2647639,34061,4370
+MOOC,both,8,242,1,computer programming,index,2647639,166395507,50569
+MOOC,both,8,136,1,computer programming,string,2647639,264104571,703754
+MOOC,both,86,236,1,boundary value problem,finite difference,173839,469820,11553
+MOOC,both,257,350,1,programming language,parametric polymorphism,13877526,65439,23354
+MOOC,both,8,257,1,computer programming,programming language,2647639,13877526,873593
+MOOC,both,202,8,0,assembly language,computer programming,1503589,2647639,63610
+MOOC,both,336,72,0,shortest path problem,information assurance,42480,111916,0
+MOOC,both,257,44,1,programming language,haskell,13877526,9042853,1938332
+MOOC,both,46,93,0,random graph,bioinformatics,245076,5775028,3012
+MOOC,both,330,222,1,polynomial,fourier analysis,14402241,342564,65225
+MOOC,both,8,167,1,computer programming,software design,2647639,1325756,32666
+MOOC,both,160,353,0,stack,microcode,119482102,710171,166459
+MOOC,both,145,183,0,machine translation,run time,1415958,3332484,1154
+MOOC,both,257,144,1,programming language,control flow,13877526,1050658,129079
+MOOC,both,109,16,0,3d modeling,expert system,92306,464586,16
+MOOC,both,257,201,1,programming language,lazy evaluation,13877526,278932,79105
+MOOC,both,35,184,0,computational geometry,algorithm design,140144,202938,2654
+MOOC,both,257,8,0,programming language,computer programming,13877526,2647639,873593
+MOOC,both,93,8,0,bioinformatics,computer programming,5775028,2647639,27652
+MOOC,both,128,113,0,message passing,hidden line removal,682767,6205,4
+MOOC,both,136,190,1,string,formal grammar,264104571,121215,469284
+MOOC,both,144,253,1,control flow,debugging,1050658,14353059,141213
+MOOC,both,257,167,1,programming language,software design,13877526,1325756,111458
+MOOC,both,8,389,1,computer programming,distributed computing,2647639,991483,4008
+MOOC,both,184,35,1,algorithm design,computational geometry,202938,140144,2654
+MOOC,both,201,202,0,lazy evaluation,assembly language,278932,1503589,1852
+MOOC,both,44,8,0,haskell,computer programming,9042853,2647639,64152
+MOOC,both,113,39,0,hidden line removal,multiplication,6205,13199012,317
+MOOC,both,47,184,0,database system,algorithm design,888983,202938,334
+MOOC,both,70,29,1,security,network security,516214767,1995641,11296616
+MOOC,both,330,236,1,polynomial,finite difference,14402241,469820,99747
+MOOC,both,8,93,1,computer programming,bioinformatics,2647639,5775028,27652
+MOOC,both,130,119,0,graphical user interface,poisson distribution,1156169,554822,250
+MOOC,both,222,330,0,fourier analysis,polynomial,342564,14402241,65225
+MOOC,both,8,253,1,computer programming,debugging,2647639,14353059,96860
+MOOC,both,104,8,1,computational science,computer programming,194001,2647639,2914
+MOOC,both,130,198,0,graphical user interface,relational algebra,1156169,142228,626
+MOOC,both,257,202,1,programming language,assembly language,13877526,1503589,820283
+MOOC,both,144,257,0,control flow,programming language,1050658,13877526,129079
+MOOC,both,16,193,0,expert system,number theory,464586,1498946,590
+MOOC,both,257,274,1,programming language,application programming interface,13877526,298666,70837
+MOOC,both,287,8,0,computational chemistry,computer programming,204105,2647639,1481
+MOOC,both,353,65,0,microcode,information theory,710171,1298512,2227
+MOOC,both,44,257,0,haskell,programming language,9042853,13877526,1938332
+MOOC,both,8,264,1,computer programming,system programming,2647639,158939,12045
+MOOC,both,254,204,1,syntax,semantics,40385008,14622115,7890500
+MOOC,both,235,268,1,data structure,artificial intelligence,5822968,20737492,71429
+MOOC,both,40,67,0,calculus,arithmetic,16890784,15433417,1931856
+MOOC,both,323,268,1,computer,artificial intelligence,468181425,20737492,37078029
+MOOC,both,374,323,0,web browser,computer,10356253,468181425,3619475
+MOOC,both,323,154,1,computer,javascript,468181425,17657966,3977834
+MOOC,both,269,268,1,reason,artificial intelligence,849012049,20737492,9843961
+MOOC,both,323,390,1,computer,central processing unit,468181425,439371,2565169
+MOOC,both,0,323,0,user interface design,computer,365748,468181425,425557
+MOOC,both,366,225,0,linear programming,message passing interface,731284,19899,34
+MOOC,both,381,262,1,computation,monad,24701525,4203556,101286
+MOOC,both,323,275,1,computer,web server,468181425,10030996,4791689
+MOOC,both,390,323,0,central processing unit,computer,439371,468181425,2565169
+MOOC,both,323,348,1,computer,high-level programming language,468181425,148420,366883
+MOOC,both,344,180,0,cpu cache,performance tuning,7804,432967,53
+MOOC,both,61,175,0,document classification,time complexity,90210,871157,535
+MOOC,both,323,374,1,computer,web browser,468181425,10356253,3619475
+MOOC,both,329,249,0,multi-core processor,very long instruction word,77902,5952,231
+MOOC,both,229,275,1,operating system,web server,33463110,10030996,1939862
+MOOC,both,262,26,0,monad,functional programming,4203556,2150379,400219
+MOOC,both,372,73,1,random variable,large deviations theory,2353572,4968,626
+MOOC,both,301,0,0,neural network,user interface design,8348529,365748,1465
+MOOC,both,73,372,0,large deviations theory,random variable,4968,2353572,626
+MOOC,both,366,268,0,linear programming,artificial intelligence,731284,20737492,17038
+MOOC,both,323,0,1,computer,user interface design,468181425,365748,425557
+MOOC,both,348,266,0,high-level programming language,estimation theory,148420,31363,20
+MOOC,both,268,349,1,artificial intelligence,speech recognition,20737492,2919411,833866
+MOOC,both,37,361,0,cloud computing,wavelet,6869709,2307062,2005
+MOOC,both,372,191,1,random variable,decision theory,2353572,441354,17145
+MOOC,both,304,229,0,discrete mathematics,operating system,243568,33463110,1071
+MOOC,both,204,140,1,semantics,lexical semantics,14622115,64994,221484
+MOOC,both,323,229,1,computer,operating system,468181425,33463110,40846698
+MOOC,both,323,331,1,computer,unix,468181425,16007482,19505202
+MOOC,both,390,344,1,central processing unit,cpu cache,439371,7804,60
+MOOC,both,323,143,1,computer,arithmetic logic unit,468181425,41537,145706
+MOOC,both,67,40,1,arithmetic,calculus,15433417,16890784,1931856
+MOOC,both,235,339,1,data structure,knowledge representation and reasoning,5822968,27269,638
+MOOC,both,390,329,1,central processing unit,multi-core processor,439371,77902,4866
+MOOC,both,229,331,1,operating system,unix,33463110,16007482,19678943
+MOOC,both,245,161,0,software framework,shading,176260,6306269,163
+MOOC,both,235,150,1,data structure,data warehouse,5822968,2228182,83380
+MOOC,both,235,243,1,data structure,parsing,5822968,11587563,473888
+MOOC,both,390,258,0,central processing unit,mobile device,439371,7321788,6539
+MOOC,both,235,18,0,data structure,query optimization,5822968,151344,7918
+MOOC,both,379,266,0,list of undecidable problems,estimation theory,576,31363,0
+MOOC,both,261,235,0,database design,data structure,710093,5822968,47792
+MOOC,both,323,258,1,computer,mobile device,468181425,7321788,1553127
+MOOC,both,26,262,1,functional programming,monad,2150379,4203556,400219
+MOOC,both,191,372,0,decision theory,random variable,441354,2353572,17145
+MOOC,both,67,323,1,arithmetic,computer,15433417,468181425,10063949
+MOOC,both,154,323,0,javascript,computer,17657966,468181425,3977834
+MOOC,both,268,301,1,artificial intelligence,neural network,20737492,8348529,2162898
+MOOC,both,148,161,0,recursively enumerable set,shading,9665,6306269,0
+MOOC,both,268,333,1,artificial intelligence,question answering,20737492,355783,47762
+MOOC,both,180,344,1,performance tuning,cpu cache,432967,7804,53
+MOOC,both,235,261,1,data structure,database design,5822968,710093,47792
+MOOC,both,323,344,1,computer,cpu cache,468181425,7804,2029
+MOOC,both,390,229,1,central processing unit,operating system,439371,33463110,181406
+MOOC,one_sample,292,310,1,logic,algorithm,127254568,103010971,34874835
+MOOC,one_sample,214,241,1,numerical analysis,partial differential equation,630213,273314,6992
+MOOC,one_sample,198,66,1,relational algebra,relational database,142228,2240730,57798
+MOOC,one_sample,310,260,1,algorithm,cryptography,103010971,6981670,4275510
+MOOC,one_sample,314,127,1,database management system,transaction processing,516343,553358,22559
+MOOC,one_sample,31,228,1,computer science,robotics,14769521,12427419,1550798
+MOOC,one_sample,277,225,1,inter-process communication,message passing interface,123733,19899,262
+MOOC,one_sample,302,405,1,computer graphics,motion capture,2023528,1130054,41821
+MOOC,one_sample,133,310,1,theoretical computer science,algorithm,256835,103010971,462486
+MOOC,one_sample,63,17,1,mathematics,recurrence relation,54173073,246210,53203
+MOOC,one_sample,243,402,1,parsing,compiler,11587563,28844053,3661211
+MOOC,one_sample,5,262,1,input/output,monad,1548307,4203556,14847
+MOOC,one_sample,310,371,1,algorithm,support vector machine,103010971,373181,889986
+MOOC,one_sample,186,105,1,shared memory,parallel computing,1740234,595634,61121
+MOOC,one_sample,117,29,1,computer security,network security,1798018,1995641,165076
+MOOC,one_sample,400,243,1,natural language,parsing,5837047,11587563,838571
+MOOC,one_sample,19,4,1,information security,firewall,2919390,17579181,384168
+MOOC,one_sample,31,392,1,computer science,symbol table,14769521,591441,6071
+MOOC,one_sample,172,78,1,communication,communications protocol,208414274,314374,205763
+MOOC,one_sample,8,62,1,computer programming,scripting language,2647639,2015364,29247
+MOOC,one_sample,323,85,1,computer,application software,468181425,871103,1977571
+MOOC,one_sample,31,320,1,computer science,lisp,14769521,8358148,942544
+MOOC,one_sample,310,218,1,algorithm,complexity class,103010971,117478,448751
+MOOC,one_sample,214,341,1,numerical analysis,ordinary differential equation,630213,179083,4219
+MOOC,one_sample,404,310,1,combinatorics,algorithm,1129960,103010971,824285
+MOOC,one_sample,138,315,1,machine learning,hidden markov model,26967640,15092,4638
+MOOC,one_sample,214,189,1,numerical analysis,finite element method,630213,357448,22994
+MOOC,one_sample,83,229,1,computing,operating system,64504794,33463110,12561544
+MOOC,one_sample,31,1,1,computer science,program analysis,14769521,135133,17692
+MOOC,one_sample,359,349,1,markov chain,speech recognition,1056013,2919411,6323
+MOOC,one_sample,257,124,1,programming language,ml,13877526,18077991,13198
+MOOC,one_sample,138,317,1,machine learning,natural language processing,26967640,2177971,2134206
+MOOC,one_sample,136,87,1,string,pattern matching,264104571,1555687,3605322
+MOOC,one_sample,303,351,1,introduction to algorithms,randomized algorithm,11800,91415,65
+MOOC,one_sample,328,389,1,mutual exclusion,distributed computing,214727,991483,5064
+MOOC,one_sample,229,51,1,operating system,memory management,33463110,1841512,597254
+MOOC,one_sample,362,217,1,turing machine,halting problem,1061877,313425,195487
+MOOC,one_sample,167,48,1,software design,software development,1325756,10945594,432526
+MOOC,one_sample,33,56,1,computer network,internet,1823608,417388595,3850360
+MOOC,one_sample,257,395,1,programming language,object-oriented programming,13877526,1200344,1084294
+MOOC,one_sample,81,185,1,graph,social network,172310264,9119829,1883133
+MOOC,one_sample,71,18,1,sql,query optimization,10117993,151344,15926
+MOOC,one_sample,257,71,1,programming language,sql,13877526,10117993,104300
+MOOC,one_sample,235,296,1,data structure,array data structure,5822968,18288,35672
+MOOC,one_sample,144,245,1,control flow,software framework,1050658,176260,2220
+MOOC,one_sample,229,316,1,operating system,virtual memory,33463110,1533515,797013
+MOOC,one_sample,310,302,1,algorithm,computer graphics,103010971,2023528,690298
+MOOC,one_sample,31,348,1,computer science,high-level programming language,14769521,148420,33875
+MOOC,one_sample,310,152,1,algorithm,geometric modeling,103010971,38643,60834
+MOOC,one_sample,323,272,1,computer,rendering,468181425,32505858,7453032
+MOOC,one_sample,129,139,1,statistical inference,graphical model,400514,198770,3802
+MOOC,one_sample,235,364,1,data structure,b-tree,5822968,316031,198173
+MOOC,one_sample,190,324,1,formal grammar,lexical analysis,121215,113455,2394
+MOOC,one_sample,239,89,1,graph theory,analysis of algorithms,852867,65954,4508
+MOOC,one_sample,89,93,1,analysis of algorithms,bioinformatics,65954,5775028,7547
+MOOC,one_sample,289,7,1,"best, worst and average case",amortized analysis,940,17192,105
+MOOC,one_sample,63,241,1,mathematics,partial differential equation,54173073,273314,136124
+MOOC,one_sample,160,59,1,stack,processor register,119482102,18920,22782
+MOOC,one_sample,304,81,1,discrete mathematics,graph,243568,172310264,601751
+MOOC,one_sample,184,15,1,algorithm design,divide and conquer algorithm,202938,20271,1145
+MOOC,one_sample,228,311,1,robotics,autonomous robot,12427419,218972,257819
+MOOC,one_sample,8,268,1,computer programming,artificial intelligence,2647639,20737492,176443
+MOOC,one_sample,268,219,1,artificial intelligence,computer vision,20737492,3416256,996909
+MOOC,one_sample,146,164,1,conditional probability,bayesian network,725977,244723,43987
+MOOC,one_sample,257,94,1,programming language,inheritance,13877526,25591510,276806
+MOOC,one_sample,232,139,1,probability theory,graphical model,1091839,198770,4005
+MOOC,one_sample,53,404,1,finite set,combinatorics,1160152,1129960,32157
+MOOC,one_sample,193,31,1,number theory,computer science,1498946,14769521,160985
+MOOC,one_sample,359,315,1,markov chain,hidden markov model,1056013,15092,1849
+MOOC,one_sample,292,339,1,logic,knowledge representation and reasoning,127254568,27269,56907
+MOOC,one_sample,63,373,1,mathematics,dynamic programming,54173073,869242,99302
+MOOC,one_sample,263,217,1,theory of computation,halting problem,105274,313425,5835
+MOOC,one_sample,63,341,1,mathematics,ordinary differential equation,54173073,179083,85819
+MOOC,one_sample,214,380,1,numerical analysis,least squares,630213,1515473,8568
+MOOC,one_sample,397,98,1,computational complexity theory,undecidable problem,56951,18815,881
+MOOC,one_sample,28,397,0,pspace,computational complexity theory,22412,56951,55
+MOOC,one_sample,272,302,0,rendering,computer graphics,32505858,2023528,776935
+MOOC,one_sample,156,332,0,gpu,matrix,1754792,91096564,206090
+MOOC,one_sample,152,92,0,geometric modeling,linear algebra,38643,1935531,1785
+MOOC,one_sample,260,193,0,cryptography,number theory,6981670,1498946,203400
+MOOC,one_sample,295,28,0,game theory,pspace,2681745,22412,8
+MOOC,one_sample,105,26,0,parallel computing,functional programming,595634,2150379,16814
+MOOC,one_sample,135,117,0,entropy,computer security,18464728,1798018,20113
+MOOC,one_sample,322,216,0,prediction,big data,45346806,10365867,568384
+MOOC,one_sample,219,22,0,computer vision,stochastic,3416256,9454734,28346
+MOOC,one_sample,392,31,0,symbol table,computer science,591441,14769521,6071
+MOOC,one_sample,401,181,0,thread,exponential family,143509917,92780,0
+MOOC,one_sample,99,260,0,cryptanalysis,cryptography,509366,6981670,702457
+MOOC,one_sample,161,34,0,shading,expected value,6306269,2342277,2606
+MOOC,one_sample,331,274,0,unix,application programming interface,16007482,298666,40991
+MOOC,one_sample,114,278,0,volume rendering,programming style,119172,301158,43
+MOOC,one_sample,153,356,0,query language,martingale,863091,1323267,119
+MOOC,one_sample,254,400,0,syntax,natural language,40385008,5837047,279008
+MOOC,one_sample,328,383,0,mutual exclusion,mechanical engineering,214727,1940726,45
+MOOC,one_sample,175,310,0,time complexity,algorithm,871157,103010971,4135440
+MOOC,one_sample,92,100,0,linear algebra,programmer,1935531,25114162,151938
+MOOC,one_sample,185,239,0,social network,graph theory,9119829,852867,24392
+MOOC,one_sample,287,31,0,computational chemistry,computer science,204105,14769521,32984
+MOOC,one_sample,221,272,0,ray tracing,rendering,778755,32505858,1133242
+MOOC,one_sample,1,222,0,program analysis,fourier analysis,135133,342564,83
+MOOC,one_sample,230,89,0,np,analysis of algorithms,37218799,65954,45
+MOOC,one_sample,6,337,0,computational learning theory,probability,23134,83031811,64556
+MOOC,one_sample,362,293,0,turing machine,finite-state machine,1061877,43216,9209
+MOOC,one_sample,13,289,0,wireless sensor network,"best, worst and average case",137094,940,0
+MOOC,one_sample,228,31,0,robotics,computer science,12427419,14769521,1550798
+MOOC,one_sample,83,133,0,computing,theoretical computer science,64504794,256835,92343
+MOOC,one_sample,45,391,0,mathematical induction,mathematical proof,163863,439344,6747
+MOOC,one_sample,81,304,0,graph,discrete mathematics,172310264,243568,601751
+MOOC,one_sample,250,361,0,higher-order function,wavelet,74466,2307062,271
+MOOC,one_sample,4,117,0,firewall,computer security,17579181,1798018,582053
+MOOC,one_sample,239,81,0,graph theory,graph,852867,172310264,6833436
+MOOC,one_sample,300,168,0,automated theorem proving,predicate logic,29056,214766,1299
+MOOC,one_sample,57,59,0,computer simulation,processor register,1302908,18920,0
+MOOC,one_sample,320,303,0,lisp,introduction to algorithms,8358148,11800,138
+MOOC,one_sample,193,294,0,number theory,fixed point,1498946,2880217,26301
+MOOC,one_sample,57,31,0,computer simulation,computer science,1302908,14769521,73134
+MOOC,one_sample,8,31,0,computer programming,computer science,2647639,14769521,1228908
+MOOC,one_sample,305,117,0,matlab,computer security,5129144,1798018,413
+MOOC,one_sample,64,58,0,feature extraction,nonlinear system,1049237,205803,837
+MOOC,one_sample,130,53,0,graphical user interface,finite set,1156169,1160152,1539
+MOOC,one_sample,318,41,0,linked list,malware,1464607,23312088,4190
+MOOC,one_sample,289,46,0,"best, worst and average case",random graph,940,245076,0
+MOOC,one_sample,310,217,0,algorithm,halting problem,103010971,313425,416047
+MOOC,one_sample,123,350,0,encryption,parametric polymorphism,33308168,65439,0
+MOOC,one_sample,397,304,0,computational complexity theory,discrete mathematics,56951,243568,1144
+MOOC,one_sample,397,122,0,computational complexity theory,computational problem,56951,127140,3578
+MOOC,one_sample,217,185,0,halting problem,social network,313425,9119829,102
+MOOC,one_sample,229,8,0,operating system,computer programming,33463110,2647639,241259
+MOOC,one_sample,137,400,0,part-of-speech tagging,natural language,57236,5837047,80434
+MOOC,one_sample,63,141,0,mathematics,foundations of mathematics,54173073,146653,893019
+MOOC,one_sample,86,220,0,boundary value problem,logic programming,173839,320439,34
+MOOC,one_sample,183,122,0,run time,computational problem,3332484,127140,4680
+MOOC,one_sample,38,268,0,data mining,artificial intelligence,4105379,20737492,533289
+MOOC,one_sample,178,33,0,osi model,computer network,6452,1823608,1281
+MOOC,one_sample,373,63,0,dynamic programming,mathematics,869242,54173073,99302
+MOOC,one_sample,225,234,0,message passing interface,genetic algorithm,19899,909654,390
+MOOC,one_sample,170,257,0,programming paradigm,programming language,291870,13877526,199495
+MOOC,one_sample,166,343,0,virtual reality,complexity,8474428,74777636,320564
+MOOC,one_sample,222,219,0,fourier analysis,computer vision,342564,3416256,1350
+MOOC,one_sample,154,403,0,javascript,profiling,17657966,12773806,166101
+MOOC,one_sample,35,181,0,computational geometry,exponential family,140144,92780,48
+MOOC,one_sample,273,235,0,hash table,data structure,1400020,5822968,644103
+MOOC,one_sample,385,8,0,variable,computer programming,125345757,2647639,143685
+MOOC,one_sample,202,31,0,assembly language,computer science,1503589,14769521,175981
+MOOC,one_sample,395,257,0,object-oriented programming,programming language,1200344,13877526,1084294
+MOOC,one_sample,182,235,0,database,data structure,181219119,5822968,5599929
+MOOC,one_sample,145,273,0,machine translation,hash table,1415958,1400020,265
+MOOC,one_sample,404,134,0,combinatorics,algebra,1129960,42171694,879389
+MOOC,one_sample,18,320,0,query optimization,lisp,151344,8358148,1516
+MOOC,one_sample,261,395,0,database design,object-oriented programming,710093,1200344,9749
+University_Course,both,3,58,1,discrete mathematics,computational complexity theory,243568,56951,1144
+University_Course,both,198,378,1,introduction to algorithms,string searching algorithm,11800,4154,6
+University_Course,both,55,232,0,stochastic process,continuous function,454665,726379,8862
+University_Course,both,218,58,1,polynomial,computational complexity theory,14402241,56951,25671
+University_Course,both,277,402,1,reason,artificial intelligence,849012049,20737492,9843961
+University_Course,both,36,279,0,computer network,data,1823608,1415738747,4578287
+University_Course,both,150,385,1,operating system,virtual memory,33463110,1533515,797013
+University_Course,both,58,186,0,computational complexity theory,computational problem,56951,127140,3578
+University_Course,both,74,206,0,support vector machine,semantics of programming languages,373181,15405,2
+University_Course,both,211,30,0,lisp,computer multitasking,8358148,3917,104
+University_Course,both,311,396,0,inheritance,pipeline,25591510,38827650,32155
+University_Course,both,186,387,0,computational problem,genetic algorithm,127140,909654,1015
+University_Course,both,36,275,1,computer network,routing,1823608,20245091,308422
+University_Course,both,335,130,0,analysis of algorithms,computation,65954,24701525,20901
+University_Course,both,58,380,1,computational complexity theory,software engineering,56951,3274896,1463
+University_Course,both,3,32,1,discrete mathematics,public-key cryptography,243568,200397,362
+University_Course,both,60,243,1,abstract data type,polymorphism,87895,5273364,10360
+University_Course,both,279,36,1,data,computer network,1415738747,1823608,4578287
+University_Course,both,193,251,0,array data structure,automated planning and scheduling,18288,2285,0
+University_Course,both,75,402,1,computational science,artificial intelligence,194001,20737492,16077
+University_Course,both,198,120,1,introduction to algorithms,approximation algorithm,11800,128258,30
+University_Course,both,395,150,0,file system,operating system,10165792,33463110,3625861
+University_Course,both,58,402,1,computational complexity theory,artificial intelligence,56951,20737492,2714
+University_Course,both,232,55,1,continuous function,stochastic process,726379,454665,8862
+University_Course,both,55,31,0,stochastic process,randomization,454665,2062639,2167
+University_Course,both,199,369,1,partial differential equation,boundary value problem,273314,173839,8344
+University_Course,both,181,374,1,time complexity,parallel computing,871157,595634,5929
+University_Course,both,315,251,0,inference,automated planning and scheduling,17309877,2285,678
+University_Course,both,378,232,0,string searching algorithm,continuous function,4154,726379,4
+University_Course,both,36,62,1,computer network,osi model,1823608,6452,1281
+University_Course,both,402,251,1,artificial intelligence,automated planning and scheduling,20737492,2285,4636
+University_Course,both,3,150,0,discrete mathematics,operating system,243568,33463110,1071
+University_Course,both,193,211,0,array data structure,lisp,18288,8358148,867
+University_Course,both,367,309,0,relational model,tensor,416106,15821753,4123
+University_Course,both,31,134,0,randomization,combinatorics,2062639,1129960,4933
+University_Course,both,62,36,0,osi model,computer network,6452,1823608,1281
+University_Course,both,262,389,0,entropy,symmetric multiprocessing,18464728,39634,181
+University_Course,both,186,388,0,computational problem,traffic analysis,127140,311581,36
+University_Course,both,186,58,1,computational problem,computational complexity theory,127140,56951,3578
+University_Course,both,367,167,1,relational model,relational database management system,416106,145099,12570
+University_Course,both,378,19,0,string searching algorithm,regular expression,4154,3837483,246
+University_Course,both,167,17,0,relational database management system,statistical hypothesis testing,145099,53014,2
+University_Course,both,150,238,1,operating system,web server,33463110,10030996,1939862
+University_Course,both,150,395,1,operating system,file system,33463110,10165792,3625861
+University_Course,both,130,335,1,computation,analysis of algorithms,24701525,65954,20901
+University_Course,both,19,378,1,regular expression,string searching algorithm,3837483,4154,246
+University_Course,both,186,396,0,computational problem,pipeline,127140,38827650,1658
+University_Course,both,275,62,0,routing,osi model,20245091,6452,13069
+University_Course,both,402,58,0,artificial intelligence,computational complexity theory,20737492,56951,2714
+University_Course,both,323,55,0,recommender system,stochastic process,185763,454665,273
+University_Course,both,163,136,0,html,computational chemistry,16788886,204105,49845
+University_Course,both,62,275,1,osi model,routing,6452,20245091,13069
+University_Course,both,134,335,1,combinatorics,analysis of algorithms,1129960,65954,7710
+University_Course,both,75,335,1,computational science,analysis of algorithms,194001,65954,325
+University_Course,both,335,145,1,analysis of algorithms,formal methods,65954,304578,1641
+University_Course,both,150,55,0,operating system,stochastic process,33463110,454665,0
+University_Course,both,58,181,1,computational complexity theory,time complexity,56951,871157,4498
+University_Course,both,383,198,0,modular programming,introduction to algorithms,61759,11800,6
+University_Course,both,198,335,1,introduction to algorithms,analysis of algorithms,11800,65954,749
+University_Course,both,388,323,0,traffic analysis,recommender system,311581,185763,39
+University_Course,both,186,32,0,computational problem,public-key cryptography,127140,200397,661
+University_Course,both,32,37,0,public-key cryptography,microprocessor,200397,3381355,1854
+University_Course,both,150,68,1,operating system,unix,33463110,16007482,19678943
+University_Course,both,58,3,0,computational complexity theory,discrete mathematics,56951,243568,1144
+University_Course,both,31,55,1,randomization,stochastic process,2062639,454665,2167
+University_Course,both,58,335,1,computational complexity theory,analysis of algorithms,56951,65954,3013
+University_Course,both,211,198,0,lisp,introduction to algorithms,8358148,11800,138
+University_Course,both,185,367,1,data type,relational model,5402326,416106,44774
+University_Course,both,281,223,0,volume rendering,programming style,119172,301158,43
+University_Course,both,38,50,1,arithmetic,computer,15433417,468181425,10063949
+University_Course,both,255,249,1,expected value,martingale,2342277,1323267,106895
+University_Course,both,250,255,0,random walk,expected value,1488413,2342277,59254
+University_Course,both,255,250,1,expected value,random walk,2342277,1488413,59254
+University_Course,both,14,23,0,message passing interface,synchronization,19899,8996189,1665
+University_Course,both,146,162,0,data mining,algorithm,4105379,103010971,3159893
+University_Course,both,366,116,0,microcode,assembly language,710171,1503589,37962
+University_Course,both,366,50,0,microcode,computer,710171,468181425,352460
+University_Course,both,332,132,1,natural language,part-of-speech tagging,5837047,57236,80434
+University_Course,both,50,217,1,computer,scripting language,468181425,2015364,3637707
+University_Course,both,321,80,1,mechanical engineering,robotics,1940726,12427419,300178
+University_Course,both,121,239,1,algebra,calculus,42171694,16890784,9926897
+University_Course,both,162,119,1,algorithm,distributed algorithms,103010971,88104,429200
+University_Course,both,217,50,0,scripting language,computer,2015364,468181425,3637707
+University_Course,both,308,51,1,turing machine,np,1061877,37218799,1722
+University_Course,both,126,285,0,database normalization,finite difference,41760,469820,12
+University_Course,both,156,285,0,social network,finite difference,9119829,469820,145
+University_Course,both,249,88,0,martingale,markov chain,1323267,1056013,31102
+University_Course,both,162,76,1,algorithm,feature extraction,103010971,1049237,1712352
+University_Course,both,50,212,1,computer,arithmetic logic unit,468181425,41537,145706
+University_Course,both,332,225,1,natural language,machine translation,5837047,1415958,625222
+University_Course,both,255,341,0,expected value,sql,2342277,10117993,321
+University_Course,both,88,249,1,markov chain,martingale,1056013,1323267,31102
+University_Course,both,23,14,1,synchronization,message passing interface,8996189,19899,1665
+University_Course,both,205,91,0,monad,computer security,4203556,1798018,419
+University_Course,both,255,11,1,expected value,correlation and dependence,2342277,3462,1400
+University_Course,both,80,321,0,robotics,mechanical engineering,12427419,1940726,300178
+University_Course,both,15,177,1,probability,prediction,83031811,45346806,25466907
+University_Course,both,399,208,0,software design,peer-to-peer,1325756,4782191,5578
+University_Course,both,51,308,0,np,turing machine,37218799,1061877,1722
+University_Course,both,363,124,1,matrix,geometry,91096564,38205266,8835297
+University_Course,both,116,366,1,assembly language,microcode,1503589,710171,37962
+University_Course,both,88,255,0,markov chain,expected value,1056013,2342277,38767
+University_Course,both,225,322,0,machine translation,run time,1415958,3332484,1154
+University_Course,both,146,20,0,data mining,data,4105379,1415738747,43211511
+University_Course,both,50,125,1,computer,internet protocol suite,468181425,32512,12374
+University_Course,both,50,366,1,computer,microcode,468181425,710171,352460
+University_Course,both,116,50,0,assembly language,computer,1503589,468181425,4094411
+University_Course,both,50,334,1,computer,mobile device,468181425,7321788,1553127
+University_Course,both,162,146,1,algorithm,data mining,103010971,4105379,3159893
+University_Course,both,239,38,0,calculus,arithmetic,16890784,15433417,1931856
+University_Course,both,255,88,1,expected value,markov chain,2342277,1056013,38767
+University_Course,both,88,250,1,markov chain,random walk,1056013,1488413,231635
+University_Course,both,227,322,0,object,run time,423785770,3332484,938171
+University_Course,both,162,90,1,algorithm,3d computer graphics,103010971,8480,1549
+University_Course,both,162,194,1,algorithm,fast fourier transform,103010971,22295,68721
+University_Course,both,162,217,0,algorithm,scripting language,103010971,2015364,93001
+University_Course,both,50,116,1,computer,assembly language,468181425,1503589,4094411
+University_Course,both,162,404,1,algorithm,recurrence relation,103010971,246210,265294
+University_Course,both,231,28,1,telecommunications network,internet,155084,417388595,120290
+University_Course,both,161,116,0,lazy evaluation,assembly language,278932,1503589,1852
+University_Course,both,285,328,0,finite difference,web service,469820,3552859,765
+University_Course,both,50,91,1,computer,computer security,468181425,1798018,3641023
+University_Course,both,162,225,1,algorithm,machine translation,103010971,1415958,565000
+University_Course,both,205,342,0,monad,functional programming,4203556,2150379,400219
+University_Course,both,223,117,0,programming style,vulnerability,301158,26418257,3328
+University_Course,both,38,239,1,arithmetic,calculus,15433417,16890784,1931856
+University_Course,both,38,121,1,arithmetic,algebra,15433417,42171694,5504530
+University_Course,both,273,308,1,theory of computation,turing machine,105274,1061877,28237
+University_Course,both,342,205,1,functional programming,monad,2150379,4203556,400219
+University_Course,both,175,123,1,interactivity,human-computer interaction,3363277,371822,14939
+University_Course,both,20,146,1,data,data mining,1415738747,4105379,43211511
+University_Course,both,124,111,1,geometry,visualization,38205266,18962289,1199455
+University_Course,both,20,11,1,data,correlation and dependence,1415738747,3462,0
+University_Course,both,212,328,0,arithmetic logic unit,web service,41537,3552859,0
+University_Course,both,132,332,0,part-of-speech tagging,natural language,57236,5837047,80434
+University_Course,both,94,194,0,linked list,fast fourier transform,1464607,22295,13
+University_Course,both,51,90,0,np,3d computer graphics,37218799,8480,0
+University_Course,both,175,308,0,interactivity,turing machine,3363277,1061877,3556
+University_Course,both,11,255,0,correlation and dependence,expected value,3462,2342277,1400
+University_Course,both,292,24,1,numerical analysis,iterative method,630213,184956,4463
+University_Course,both,347,364,0,graph,hidden line removal,172310264,6205,10116
+University_Course,both,355,53,0,markov process,conditional probability,238053,725977,16199
+University_Course,both,180,169,0,poisson distribution,central processing unit,554822,439371,59
+University_Course,both,196,85,0,amortized analysis,estimation theory,17192,31363,0
+University_Course,both,247,343,0,recursion,embedded system,4857865,564599,6703
+University_Course,both,59,364,0,message passing,hidden line removal,682767,6205,4
+University_Course,both,353,246,0,denotational semantics,distributed computing,73672,991483,493
+University_Course,both,259,292,0,ordinary differential equation,numerical analysis,179083,630213,4219
+University_Course,both,187,326,0,system call,quantum mechanics,1602825,9431851,129
+University_Course,both,365,313,0,hash table,geometric modeling,1400020,38643,43
+University_Course,both,21,13,0,scheduling,computing,20244308,64504794,2617241
+University_Course,both,13,57,0,computing,ml,64504794,18077991,86058
+University_Course,both,54,386,1,string,formal grammar,264104571,121215,469284
+University_Course,both,258,237,1,algorithm design,database,202938,181219119,14831
+University_Course,both,83,299,1,robot,autonomous robot,94483057,218972,1513795
+University_Course,both,229,148,0,data analysis,type system,8809490,1680193,5182
+University_Course,both,12,63,0,python,variable,95041036,125345757,11185325
+University_Course,both,24,292,0,iterative method,numerical analysis,184956,630213,4463
+University_Course,both,246,128,0,distributed computing,mutual exclusion,991483,214727,5064
+University_Course,both,169,87,1,central processing unit,multi-core processor,439371,77902,4866
+University_Course,both,82,358,0,authentication,information security,32513974,2919390,438526
+University_Course,both,358,102,1,information security,firewall,2919390,17579181,384168
+University_Course,both,79,63,0,scope,variable,80248645,125345757,4560034
+University_Course,both,358,310,1,information security,cryptography,2919390,6981670,238389
+University_Course,both,398,259,1,nonlinear system,ordinary differential equation,205803,179083,2519
+University_Course,both,63,79,1,variable,scope,125345757,80248645,4560034
+University_Course,both,351,401,1,computability,regular language,440868,142919,2872
+University_Course,both,82,368,1,authentication,malware,32513974,23312088,1949456
+University_Course,both,294,360,0,exponential family,design of experiments,92780,127641,205
+University_Course,both,54,355,0,string,markov process,264104571,238053,2550
+University_Course,both,63,12,1,variable,python,125345757,95041036,11185325
+University_Course,both,401,351,0,regular language,computability,142919,440868,2872
+University_Course,both,358,368,1,information security,malware,2919390,23312088,696091
+University_Course,both,122,360,0,application software,design of experiments,871103,127641,203
+University_Course,both,52,245,1,integer,mathematical optimization,37195506,79009,2233
+University_Course,both,107,292,0,round-off error,numerical analysis,51235,630213,3267
+University_Course,both,352,24,0,randomized algorithm,iterative method,91415,184956,141
+University_Course,both,292,107,1,numerical analysis,round-off error,630213,51235,3267
+University_Course,both,358,82,1,information security,authentication,2919390,32513974,438526
+University_Course,both,24,54,0,iterative method,string,184956,264104571,38680
+University_Course,both,82,310,1,authentication,cryptography,32513974,6981670,1641408
+University_Course,both,57,222,0,ml,deadlock,18077991,4606239,18132
+University_Course,both,343,233,0,embedded system,recursion,564599,4857865,6703
+University_Course,both,292,259,1,numerical analysis,ordinary differential equation,630213,179083,4219
+University_Course,both,128,246,1,mutual exclusion,distributed computing,214727,991483,5064
+University_Course,both,291,292,1,eigenvalues and eigenvectors,numerical analysis,157859,630213,2094
+University_Course,both,53,352,1,conditional probability,randomized algorithm,725977,91415,808
+University_Course,both,53,355,1,conditional probability,markov process,725977,238053,16199
+University_Course,both,13,21,1,computing,scheduling,64504794,20244308,2617241
+University_Course,both,237,78,1,database,database system,181219119,888983,4226979
+University_Course,both,78,258,0,database system,algorithm design,888983,202938,334
+University_Course,both,272,229,1,problem solving,data analysis,9649384,8809490,92571
+University_Course,both,122,114,0,application software,complexity class,871103,117478,196
+University_Course,both,33,59,0,design pattern,message passing,1155825,682767,5948
+University_Course,both,47,271,0,graphics,probability theory,69027948,1091839,26508
+University_Course,both,191,240,0,computer science,flow network,14769521,49545,1113
+University_Course,both,210,191,0,lexical analysis,computer science,113455,14769521,17320
+University_Course,both,170,103,1,computer programming,object-oriented programming,2647639,1200344,78905
+University_Course,both,191,270,1,computer science,concurrency,14769521,4271410,144423
+University_Course,both,170,182,1,computer programming,c,2647639,5965336467,885117
+University_Course,both,131,103,0,software development,object-oriented programming,10945594,1200344,214702
+University_Course,both,235,256,0,computer vision,stochastic,3416256,9454734,28346
+University_Course,both,159,191,0,pushdown automaton,computer science,21186,14769521,7421
+University_Course,both,10,159,1,finite-state machine,pushdown automaton,43216,21186,777
+University_Course,both,170,8,1,computer programming,concurrency control,2647639,214500,1226
+University_Course,both,158,170,0,machine learning,computer programming,26967640,2647639,119444
+University_Course,both,318,191,1,number theory,computer science,1498946,14769521,160985
+University_Course,both,103,131,1,object-oriented programming,software development,1200344,10945594,214702
+University_Course,both,191,159,1,computer science,pushdown automaton,14769521,21186,7421
+University_Course,both,191,345,1,computer science,logic programming,14769521,320439,74936
+University_Course,both,93,381,0,superscalar,computer architecture,174032,481968,12702
+University_Course,both,271,158,1,probability theory,machine learning,1091839,26967640,121339
+University_Course,both,170,44,1,computer programming,query language,2647639,863091,4690
+University_Course,both,170,337,1,computer programming,software framework,2647639,176260,4722
+University_Course,both,271,256,1,probability theory,stochastic,1091839,9454734,294162
+University_Course,both,271,201,1,probability theory,information theory,1091839,1298512,54429
+University_Course,both,170,131,1,computer programming,software development,2647639,10945594,135147
+University_Course,both,254,221,0,javascript,profiling,17657966,12773806,166101
+University_Course,both,131,191,0,software development,computer science,10945594,14769521,961020
+University_Course,both,39,381,0,semidefinite programming,computer architecture,66008,481968,33
+University_Course,both,381,191,0,computer architecture,computer science,481968,14769521,280918
+University_Course,both,201,271,0,information theory,probability theory,1298512,1091839,54429
+University_Course,both,359,158,0,graphical model,machine learning,198770,26967640,59420
+University_Course,both,191,49,1,computer science,compiler,14769521,28844053,803466
+University_Course,both,16,372,1,mathematical model,game theory,2736382,2681745,38289
+University_Course,both,254,170,0,javascript,computer programming,17657966,2647639,143909
+University_Course,both,103,350,1,object-oriented programming,java,1200344,110231927,2739928
+University_Course,both,191,158,1,computer science,machine learning,14769521,26967640,4582299
+University_Course,both,210,10,0,lexical analysis,finite-state machine,113455,43216,470
+University_Course,both,155,183,0,automated theorem proving,"best, worst and average case",29056,940,0
+University_Course,both,191,381,1,computer science,computer architecture,14769521,481968,280918
+University_Course,both,101,166,0,garbage collection,multiplication,2475510,13199012,12174
+University_Course,both,49,381,0,compiler,computer architecture,28844053,481968,271428
+University_Course,both,170,254,1,computer programming,javascript,2647639,17657966,143909
+University_Course,both,72,215,0,dynamic memory allocation,interpolation,138447,6262657,1268
+University_Course,both,182,195,0,c,digital electronics,5965336467,201522,37166
+University_Course,both,184,39,1,linear programming,semidefinite programming,731284,66008,9633
+University_Course,both,191,143,1,computer science,computer graphics,14769521,2023528,364277
+University_Course,both,41,191,0,abstraction,computer science,15163586,14769521,527290
+University_Course,both,354,7,1,mathematical proof,mathematical induction,439344,163863,6747
+University_Course,both,276,191,0,formal language,computer science,631276,14769521,61028
+University_Course,both,170,112,1,computer programming,haskell,2647639,9042853,64152
+University_Course,both,170,345,1,computer programming,logic programming,2647639,320439,10297
+University_Course,both,191,41,1,computer science,abstraction,14769521,15163586,527290
+University_Course,both,235,170,0,computer vision,computer programming,3416256,2647639,8197
+University_Course,both,316,359,0,higher-order function,graphical model,74466,198770,9
+University_Course,both,103,170,0,object-oriented programming,computer programming,1200344,2647639,78905
+University_Course,both,170,350,1,computer programming,java,2647639,110231927,1929893
+University_Course,both,49,350,1,compiler,java,28844053,110231927,28842235
+University_Course,both,143,29,1,computer graphics,rendering,2023528,32505858,776935
+University_Course,both,191,325,1,computer science,relational database,14769521,2240730,114986
+University_Course,both,159,10,0,pushdown automaton,finite-state machine,21186,43216,777
+University_Course,both,191,276,1,computer science,formal language,14769521,631276,61028
+University_Course,both,271,372,1,probability theory,game theory,1091839,2681745,58921
+University_Course,both,191,183,1,computer science,"best, worst and average case",14769521,940,162
+University_Course,both,103,191,0,object-oriented programming,computer science,1200344,14769521,191340
+University_Course,both,143,191,0,computer graphics,computer science,2023528,14769521,364277
+University_Course,both,170,164,1,computer programming,system programming,2647639,158939,12045
+University_Course,both,270,191,0,concurrency,computer science,4271410,14769521,144423
+University_Course,both,191,210,1,computer science,lexical analysis,14769521,113455,17320
+University_Course,both,170,41,1,computer programming,abstraction,2647639,15163586,28805
+University_Course,both,191,101,1,computer science,garbage collection,14769521,2475510,17131
+University_Course,both,210,215,0,lexical analysis,interpolation,113455,6262657,314
+University_Course,both,182,103,0,c,object-oriented programming,5965336467,1200344,31979
+University_Course,both,170,235,1,computer programming,computer vision,2647639,3416256,8197
+University_Course,both,191,103,1,computer science,object-oriented programming,14769521,1200344,191340
+University_Course,both,170,325,1,computer programming,relational database,2647639,2240730,23898
+University_Course,both,7,354,0,mathematical induction,mathematical proof,163863,439344,6747
+University_Course,both,8,191,0,concurrency control,computer science,214500,14769521,6605
+University_Course,both,39,184,0,semidefinite programming,linear programming,66008,731284,9633
+University_Course,both,214,152,0,concurrent computing,motion planning,13269,181473,8
+University_Course,both,10,210,1,finite-state machine,lexical analysis,43216,113455,470
+University_Course,both,46,170,0,bioinformatics,computer programming,5775028,2647639,27652
+University_Course,both,7,155,1,mathematical induction,automated theorem proving,163863,29056,280
+University_Course,both,108,235,0,fourier analysis,computer vision,342564,3416256,1350
+University_Course,both,170,200,1,computer programming,user interface,2647639,11971558,47654
+University_Course,both,155,354,0,automated theorem proving,mathematical proof,29056,439344,2109
+University_Course,both,318,356,0,number theory,fixed point,1498946,2880217,26301
+University_Course,both,191,235,1,computer science,computer vision,14769521,3416256,630351
+University_Course,both,271,359,1,probability theory,graphical model,1091839,198770,4005
+University_Course,both,170,221,1,computer programming,profiling,2647639,12773806,9701
+University_Course,both,191,131,1,computer science,software development,14769521,10945594,961020
+University_Course,both,29,143,0,rendering,computer graphics,32505858,2023528,776935
+University_Course,both,170,191,0,computer programming,computer science,2647639,14769521,1228908
+University_Course,both,354,155,1,mathematical proof,automated theorem proving,439344,29056,2109
+University_Course,both,191,10,1,computer science,finite-state machine,14769521,43216,6316
+University_Course,both,191,336,1,computer science,parallel algorithm,14769521,100379,4108
+University_Course,both,170,49,1,computer programming,compiler,2647639,28844053,136948
+University_Course,both,170,158,1,computer programming,machine learning,2647639,26967640,119444
+University_Course,both,183,191,0,"best, worst and average case",computer science,940,14769521,162
+University_Course,both,112,170,0,haskell,computer programming,9042853,2647639,64152
+University_Course,both,47,143,1,graphics,computer graphics,69027948,2023528,5050385
+University_Course,both,103,182,1,object-oriented programming,c,1200344,5965336467,31979
+University_Course,both,158,359,1,machine learning,graphical model,26967640,198770,59420
+University_Course,both,381,49,1,computer architecture,compiler,481968,28844053,271428
+University_Course,both,101,191,0,garbage collection,computer science,2475510,14769521,17131
+University_Course,both,95,103,0,graph coloring,object-oriented programming,78980,1200344,463
+University_Course,both,372,241,0,game theory,pspace,2681745,22412,8
+University_Course,both,170,46,1,computer programming,bioinformatics,2647639,5775028,27652
+University_Course,both,381,93,1,computer architecture,superscalar,481968,174032,12702
+University_Course,both,345,191,0,logic programming,computer science,320439,14769521,74936
+University_Course,both,274,330,0,pattern matching,memory management,1555687,1841512,10027
+University_Course,both,359,271,0,graphical model,probability theory,198770,1091839,4005
+University_Course,both,325,170,0,relational database,computer programming,2240730,2647639,23898
+University_Course,both,10,191,0,finite-state machine,computer science,43216,14769521,6316
+University_Course,both,318,276,0,number theory,formal language,1498946,631276,9485
+University_Course,both,390,254,1,world wide web,javascript,1985663,17657966,37530
+University_Course,both,170,143,1,computer programming,computer graphics,2647639,2023528,35440
+University_Course,both,191,8,1,computer science,concurrency control,14769521,214500,6605
+University_Course,both,191,170,1,computer science,computer programming,14769521,2647639,1228908
+University_Course,both,67,339,0,programming language,data structure,13877526,5822968,438744
+University_Course,both,242,228,1,theoretical computer science,coding theory,256835,138272,5331
+University_Course,both,73,1,1,mathematics,graph theory,54173073,852867,1402839
+University_Course,both,144,109,1,encryption,cryptographic hash function,33308168,131952,75402
+University_Course,both,67,99,1,programming language,parsing,13877526,11587563,477659
+University_Course,both,1,73,0,graph theory,mathematics,852867,54173073,1402839
+University_Course,both,344,289,1,foundations of mathematics,logic,146653,127254568,367225
+University_Course,both,67,18,1,programming language,control flow,13877526,1050658,129079
+University_Course,both,109,297,0,cryptographic hash function,question answering,131952,355783,1
+University_Course,both,149,252,0,sufficient statistic,random variable,60974,2353572,16614
+University_Course,both,18,67,0,control flow,programming language,1050658,13877526,129079
+University_Course,both,73,224,1,mathematics,complexity,54173073,74777636,2097320
+University_Course,both,40,216,1,signal processing,wavelet,2781248,2307062,324715
+University_Course,both,216,40,0,wavelet,signal processing,2307062,2781248,324715
+University_Course,both,339,147,0,data structure,query optimization,5822968,151344,7918
+University_Course,both,174,67,0,imperative programming,programming language,231642,13877526,250789
+University_Course,both,289,344,0,logic,foundations of mathematics,127254568,146653,367225
+University_Course,both,252,171,1,random variable,bayesian network,2353572,244723,18023
+University_Course,both,261,174,0,web search engine,imperative programming,130929,231642,119
+University_Course,both,179,73,0,dynamic programming,mathematics,869242,54173073,99302
+University_Course,both,339,67,1,data structure,programming language,5822968,13877526,438744
+University_Course,both,252,43,0,random variable,differential equation,2353572,2607849,41920
+University_Course,both,204,151,0,statistical inference,expert system,400514,464586,500
+University_Course,both,307,43,0,np-completeness,differential equation,894,2607849,32
+University_Course,both,73,139,1,mathematics,knowledge representation and reasoning,54173073,27269,3139
+University_Course,both,339,99,1,data structure,parsing,5822968,11587563,473888
+University_Course,both,73,220,1,mathematics,cryptanalysis,54173073,509366,137086
+University_Course,both,190,362,0,graphical user interface,relational algebra,1156169,142228,626
+University_Course,both,406,329,1,integral,calculus of variations,39832947,136282,62743
+University_Course,both,142,394,1,natural language processing,sentiment analysis,2177971,1249655,374046
+University_Course,both,142,1,0,natural language processing,graph theory,2177971,852867,5984
+University_Course,both,197,234,1,computational geometry,ray tracing,140144,778755,2487
+University_Course,both,9,35,0,computer simulation,speech recognition,1302908,2919411,1742
+University_Course,both,151,297,1,expert system,question answering,464586,355783,1301
+University_Course,both,0,307,0,digital signature,np-completeness,1233786,894,0
+University_Course,both,139,73,0,knowledge representation and reasoning,mathematics,27269,54173073,3139
+University_Course,both,61,375,0,stack,model checking,119482102,253820,26226
+University_Course,both,73,406,1,mathematics,integral,54173073,39832947,2727927
+University_Course,both,382,147,1,index,query optimization,166395507,151344,422695
+University_Course,both,339,118,1,data structure,database design,5822968,710093,47792
+University_Course,both,204,149,1,statistical inference,sufficient statistic,400514,60974,2763
+University_Course,both,18,22,1,control flow,debugging,1050658,14353059,141213
+University_Course,both,344,73,1,foundations of mathematics,mathematics,146653,54173073,893019
+University_Course,both,252,329,0,random variable,calculus of variations,2353572,136282,1623
+University_Course,both,339,139,1,data structure,knowledge representation and reasoning,5822968,27269,638
+University_Course,both,329,406,0,calculus of variations,integral,136282,39832947,62743
+University_Course,both,73,242,1,mathematics,theoretical computer science,54173073,256835,345665
+University_Course,both,18,174,1,control flow,imperative programming,1050658,231642,18882
+University_Course,both,73,179,1,mathematics,dynamic programming,54173073,869242,99302
+University_Course,both,0,267,0,digital signature,reinforcement learning,1233786,1721403,100
+University_Course,both,113,40,0,hidden markov model,signal processing,15092,2781248,567
+University_Course,both,149,204,0,sufficient statistic,statistical inference,60974,400514,2763
+University_Course,both,73,197,1,mathematics,computational geometry,54173073,140144,119782
+University_Course,both,73,344,0,mathematics,foundations of mathematics,54173073,146653,893019
+University_Course,both,139,289,0,knowledge representation and reasoning,logic,27269,127254568,56907
+University_Course,both,140,253,1,shared memory,cache coherence,1740234,65945,29462
+University_Course,both,118,339,0,database design,data structure,710093,5822968,47792
+University_Course,both,289,139,1,logic,knowledge representation and reasoning,127254568,27269,56907
+University_Course,both,179,113,1,dynamic programming,hidden markov model,869242,15092,940
+University_Course,both,400,394,1,document classification,sentiment analysis,90210,1249655,9339
+University_Course,both,373,6,0,context-free grammar,undecidable problem,106480,18815,455
+University_Course,both,228,242,0,coding theory,theoretical computer science,138272,256835,5331
+University_Course,both,67,174,1,programming language,imperative programming,13877526,231642,250789
+University_Course,both,1,142,1,graph theory,natural language processing,852867,2177971,5984
+University_Course,both,252,149,1,random variable,sufficient statistic,2353572,60974,16614
+University_Course,both,22,18,0,debugging,control flow,14353059,1050658,141213
+University_Course,both,382,269,0,index,statistics,166395507,96879384,6524391
+University_Course,both,174,168,0,imperative programming,instruction set,231642,1475386,1865
+University_Course,both,9,1,0,computer simulation,graph theory,1302908,852867,1817
+University_Course,both,344,265,1,foundations of mathematics,predicate logic,146653,214766,5250
+University_Course,both,147,382,0,query optimization,index,151344,166395507,422695
+University_Course,both,394,400,0,sentiment analysis,document classification,1249655,90210,9339
+University_Course,both,220,147,0,cryptanalysis,query optimization,509366,151344,151
+University_Course,both,298,333,0,pagerank,image analysis,404938,1279205,116
+University_Course,both,73,269,1,mathematics,statistics,54173073,96879384,7945240
+University_Course,both,375,242,0,model checking,theoretical computer science,253820,256835,2286
+University_Course,both,252,204,1,random variable,statistical inference,2353572,400514,25010
+University_Course,one_sample,73,218,1,mathematics,polynomial,54173073,14402241,5309885
+University_Course,one_sample,402,113,1,artificial intelligence,hidden markov model,20737492,15092,451
+University_Course,one_sample,218,259,1,polynomial,ordinary differential equation,14402241,179083,62066
+University_Course,one_sample,218,292,1,polynomial,numerical analysis,14402241,630213,101579
+University_Course,one_sample,193,72,1,array data structure,dynamic memory allocation,18288,138447,380
+University_Course,one_sample,252,55,1,random variable,stochastic process,2353572,454665,137332
+University_Course,one_sample,63,174,1,variable,imperative programming,125345757,231642,20520
+University_Course,one_sample,10,308,1,finite-state machine,turing machine,43216,1061877,9209
+University_Course,one_sample,49,153,1,compiler,perl,28844053,33189235,5890612
+University_Course,one_sample,237,146,1,database,data mining,181219119,4105379,1181971
+University_Course,one_sample,73,3,1,mathematics,discrete mathematics,54173073,243568,1547351
+University_Course,one_sample,271,300,1,probability theory,random graph,1091839,245076,9421
+University_Course,one_sample,224,58,1,complexity,computational complexity theory,74777636,56951,87238
+University_Course,one_sample,204,158,1,statistical inference,machine learning,400514,26967640,95128
+University_Course,one_sample,191,340,1,computer science,automatic programming,14769521,34061,9257
+University_Course,one_sample,162,307,1,algorithm,np-completeness,103010971,894,860
+University_Course,one_sample,289,276,1,logic,formal language,127254568,631276,460814
+University_Course,one_sample,110,143,1,image,computer graphics,482789015,2023528,3730492
+University_Course,one_sample,282,91,1,security,computer security,516214767,1798018,6069846
+University_Course,one_sample,50,8,1,computer,concurrency control,468181425,214500,98734
+University_Course,one_sample,370,292,1,floating point,numerical analysis,3947991,630213,24200
+University_Course,one_sample,198,179,1,introduction to algorithms,dynamic programming,11800,869242,1126
+University_Course,one_sample,275,28,1,routing,internet,20245091,417388595,24439167
+University_Course,one_sample,58,246,1,computational complexity theory,distributed computing,56951,991483,839
+University_Course,one_sample,232,329,1,continuous function,calculus of variations,726379,136282,4146
+University_Course,one_sample,342,211,1,functional programming,lisp,2150379,8358148,1555979
+University_Course,one_sample,58,307,1,computational complexity theory,np-completeness,56951,894,46
+University_Course,one_sample,88,113,1,markov chain,hidden markov model,1056013,15092,1849
+University_Course,one_sample,36,208,1,computer network,peer-to-peer,1823608,4782191,36525
+University_Course,one_sample,191,66,1,computer science,p versus np problem,14769521,114,203
+University_Course,one_sample,191,146,1,computer science,data mining,14769521,4105379,601787
+University_Course,one_sample,20,204,1,data,statistical inference,1415738747,400514,1090340
+University_Course,one_sample,54,274,1,string,pattern matching,264104571,1555687,3605322
+University_Course,one_sample,367,325,1,relational model,relational database,416106,2240730,269205
+University_Course,one_sample,135,245,1,linear algebra,mathematical optimization,1935531,79009,1964
+University_Course,one_sample,15,113,1,probability,hidden markov model,83031811,15092,7682
+University_Course,one_sample,91,69,1,computer security,network security,1798018,1995641,165076
+University_Course,one_sample,162,233,1,algorithm,recursion,103010971,4857865,3694992
+University_Course,one_sample,67,103,1,programming language,object-oriented programming,13877526,1200344,1084294
+University_Course,one_sample,36,125,1,computer network,internet protocol suite,1823608,32512,9294
+University_Course,one_sample,319,90,1,image processing,3d computer graphics,3023994,8480,120
+University_Course,one_sample,20,149,1,data,sufficient statistic,1415738747,60974,96578
+University_Course,one_sample,15,86,1,probability,pattern recognition,83031811,2327419,485901
+University_Course,one_sample,50,190,1,computer,graphical user interface,468181425,1156169,2375569
+University_Course,one_sample,92,15,1,uncertainty,probability,51241514,83031811,11551618
+University_Course,one_sample,325,118,1,relational database,database design,2240730,710093,150106
+University_Course,one_sample,191,71,1,computer science,database management system,14769521,516343,26415
+University_Course,one_sample,271,294,1,probability theory,exponential family,1091839,92780,2823
+University_Course,one_sample,20,103,1,data,object-oriented programming,1415738747,1200344,1006080
+University_Course,one_sample,252,245,1,random variable,mathematical optimization,2353572,79009,930
+University_Course,one_sample,18,233,1,control flow,recursion,1050658,4857865,57930
+University_Course,one_sample,292,199,1,numerical analysis,partial differential equation,630213,273314,6992
+University_Course,one_sample,204,17,1,statistical inference,statistical hypothesis testing,400514,53014,4434
+University_Course,one_sample,162,26,1,algorithm,communications protocol,103010971,314374,42366
+University_Course,one_sample,50,343,1,computer,embedded system,468181425,564599,1424497
+University_Course,one_sample,191,36,1,computer science,computer network,14769521,1823608,123249
+University_Course,one_sample,73,309,1,mathematics,tensor,54173073,15821753,1666487
+University_Course,one_sample,143,348,1,computer graphics,scientific visualization,2023528,96267,29861
+University_Course,one_sample,288,150,1,input/output,operating system,1548307,33463110,198270
+University_Course,one_sample,121,271,1,algebra,probability theory,42171694,1091839,234575
+University_Course,one_sample,191,357,1,computer science,cluster analysis,14769521,766747,46818
+University_Course,one_sample,258,179,1,algorithm design,dynamic programming,202938,869242,14437
+University_Course,one_sample,191,91,1,computer science,computer security,14769521,1798018,215380
+University_Course,one_sample,15,55,1,probability,stochastic process,83031811,454665,853911
+University_Course,one_sample,73,347,1,mathematics,graph,54173073,172310264,50246640
+University_Course,one_sample,339,402,1,data structure,artificial intelligence,5822968,20737492,71429
+University_Course,one_sample,1,191,1,graph theory,computer science,852867,14769521,188033
+University_Course,one_sample,130,13,1,computation,computing,24701525,64504794,6896272
+University_Course,one_sample,29,281,1,rendering,volume rendering,32505858,119172,456688
+University_Course,one_sample,378,219,1,string searching algorithm,suffix tree,4154,84130,268
+University_Course,one_sample,162,136,1,algorithm,computational chemistry,103010971,204105,28323
+University_Course,one_sample,162,310,1,algorithm,cryptography,103010971,6981670,4275510
+University_Course,one_sample,358,220,1,information security,cryptanalysis,2919390,509366,18982
+University_Course,one_sample,35,80,1,speech recognition,robotics,2919411,12427419,121411
+University_Course,one_sample,50,380,1,computer,software engineering,468181425,3274896,5616610
+University_Course,one_sample,34,155,0,list of undecidable problems,automated theorem proving,576,29056,0
+University_Course,one_sample,182,13,0,c,computing,5965336467,64504794,4063468
+University_Course,one_sample,136,191,0,computational chemistry,computer science,204105,14769521,32984
+University_Course,one_sample,184,162,0,linear programming,algorithm,731284,103010971,1636928
+University_Course,one_sample,373,243,0,context-free grammar,polymorphism,106480,5273364,1469
+University_Course,one_sample,213,31,0,syntax,randomization,40385008,2062639,27066
+University_Course,one_sample,76,398,0,feature extraction,nonlinear system,1049237,205803,837
+University_Course,one_sample,79,346,0,scope,semantics,80248645,14622115,1473446
+University_Course,one_sample,342,247,0,functional programming,recursion,2150379,4857865,420455
+University_Course,one_sample,133,383,0,programming paradigm,modular programming,291870,61759,3198
+University_Course,one_sample,287,168,0,monte carlo method,instruction set,10425,1475386,54
+University_Course,one_sample,382,325,0,index,relational database,166395507,2240730,1268978
+University_Course,one_sample,211,79,0,lisp,scope,8358148,80248645,112670
+University_Course,one_sample,96,143,0,programmer,computer graphics,25114162,2023528,126706
+University_Course,one_sample,251,13,0,automated planning and scheduling,computing,2285,64504794,0
+University_Course,one_sample,342,131,0,functional programming,software development,2150379,10945594,86583
+University_Course,one_sample,188,158,0,sparse matrix,machine learning,363038,26967640,90911
+University_Course,one_sample,179,162,0,dynamic programming,algorithm,869242,103010971,4283818
+University_Course,one_sample,110,381,0,image,computer architecture,482789015,481968,85685
+University_Course,one_sample,57,153,0,ml,perl,18077991,33189235,11510
+University_Course,one_sample,197,50,0,computational geometry,computer,140144,468181425,208691
+University_Course,one_sample,10,289,0,finite-state machine,logic,43216,127254568,199175
+University_Course,one_sample,128,273,0,mutual exclusion,theory of computation,214727,105274,201
+University_Course,one_sample,70,151,0,3d modeling,expert system,92306,464586,16
+University_Course,one_sample,347,182,0,graph,c,172310264,5965336467,101939467
+University_Course,one_sample,169,50,0,central processing unit,computer,439371,468181425,2565169
+University_Course,one_sample,143,20,0,computer graphics,data,2023528,1415738747,1757087
+University_Course,one_sample,292,370,0,numerical analysis,floating point,630213,3947991,24200
+University_Course,one_sample,304,191,0,big data,computer science,10365867,14769521,707501
+University_Course,one_sample,28,275,0,internet,routing,417388595,20245091,24439167
+University_Course,one_sample,80,353,0,robotics,denotational semantics,12427419,73672,444
+University_Course,one_sample,406,272,0,integral,problem solving,39832947,9649384,252815
+University_Course,one_sample,403,266,0,shortest path problem,information assurance,42480,111916,0
+University_Course,one_sample,58,242,0,computational complexity theory,theoretical computer science,56951,256835,8589
+University_Course,one_sample,374,342,0,parallel computing,functional programming,595634,2150379,16814
+University_Course,one_sample,129,73,0,kernel,mathematics,47088901,54173073,1621318
+University_Course,one_sample,148,67,0,type system,programming language,1680193,13877526,502131
+University_Course,one_sample,331,366,0,interaction design,microcode,569337,710171,26
+University_Course,one_sample,308,10,0,turing machine,finite-state machine,1061877,43216,9209
+University_Course,one_sample,252,123,0,random variable,human-computer interaction,2353572,371822,249
+University_Course,one_sample,224,162,0,complexity,algorithm,74777636,103010971,30937988
+University_Course,one_sample,206,67,0,semantics of programming languages,programming language,15405,13877526,4714
+University_Course,one_sample,352,252,0,randomized algorithm,random variable,91415,2353572,9329
+University_Course,one_sample,350,31,0,java,randomization,110231927,2062639,91839
+University_Course,one_sample,52,71,0,integer,database management system,37195506,516343,16702
+University_Course,one_sample,403,224,0,shortest path problem,complexity,42480,74777636,10324
+University_Course,one_sample,359,253,0,graphical model,cache coherence,198770,65945,0
+University_Course,one_sample,63,170,0,variable,computer programming,125345757,2647639,143685
+University_Course,one_sample,158,15,0,machine learning,probability,26967640,83031811,6181824
+University_Course,one_sample,57,29,0,ml,rendering,18077991,32505858,12591
+University_Course,one_sample,117,7,0,vulnerability,mathematical induction,26418257,163863,0
+University_Course,one_sample,225,288,0,machine translation,input/output,1415958,1548307,2578
+University_Course,one_sample,164,50,0,system programming,computer,158939,468181425,333897
+University_Course,one_sample,6,121,0,undecidable problem,algebra,18815,42171694,1420
+University_Course,one_sample,236,170,0,transaction processing,computer programming,553358,2647639,1728
+University_Course,one_sample,178,6,0,vector processor,undecidable problem,29150,18815,0
+University_Course,one_sample,192,347,0,packet switching,graph,270257,172310264,8483
+University_Course,one_sample,235,245,0,computer vision,mathematical optimization,3416256,79009,1422
+University_Course,one_sample,51,203,0,np,propositional calculus,37218799,84633,0
+University_Course,one_sample,292,278,0,numerical analysis,approximation,630213,18767055,196618
+University_Course,one_sample,83,239,0,robot,calculus,94483057,16890784,1009988
+University_Course,one_sample,341,275,0,sql,routing,10117993,20245091,58015
+University_Course,one_sample,51,5,0,np,queue,37218799,35489398,40273
+University_Course,one_sample,236,158,0,transaction processing,machine learning,553358,26967640,36368
+University_Course,one_sample,48,50,0,user interface design,computer,365748,468181425,425557
+University_Course,one_sample,284,252,0,decision theory,random variable,441354,2353572,17145
+University_Course,one_sample,80,402,0,robotics,artificial intelligence,12427419,20737492,3907380
+University_Course,one_sample,305,162,0,program optimization,algorithm,30973,103010971,20084
+University_Course,one_sample,403,1,0,shortest path problem,graph theory,42480,852867,7315
+University_Course,one_sample,6,345,0,undecidable problem,logic programming,18815,320439,133
+University_Course,one_sample,29,304,0,rendering,big data,32505858,10365867,46776
+University_Course,one_sample,58,73,0,computational complexity theory,mathematics,56951,54173073,83166
+University_Course,one_sample,311,67,0,inheritance,programming language,25591510,13877526,276806
+University_Course,one_sample,303,200,0,very long instruction word,user interface,5952,11971558,294
+University_Course,one_sample,118,325,0,database design,relational database,710093,2240730,150106
+LectureBank_fixed,lbfix_both,2,158,1,syntax,penn treebank,40385008,2913,575
+LectureBank_fixed,lbfix_both,2,200,1,syntax,dependency syntax,40385008,5327,5384
+LectureBank_fixed,lbfix_both,2,212,1,syntax,shift-reduce parsing,40385008,2991,1378
+LectureBank_fixed,lbfix_both,6,37,1,calculus,question answering,16890784,355783,2664
+LectureBank_fixed,lbfix_both,6,223,1,calculus,variable elimination,16890784,21728,770
+LectureBank_fixed,lbfix_both,6,240,1,calculus,principal component analysis,16890784,686210,3498
+LectureBank_fixed,lbfix_both,25,53,1,transfer learning,one-shot learning,607634,29185,4438
+LectureBank_fixed,lbfix_both,27,176,1,named entity recognition,relation extraction,134612,104128,15936
+LectureBank_fixed,lbfix_both,36,35,1,entropy,convolutional neural network,18464728,499067,12554
+LectureBank_fixed,lbfix_both,36,61,1,entropy,information theory,18464728,1298512,1880124
+LectureBank_fixed,lbfix_both,36,76,1,entropy,recursive neural network,18464728,8299,251
+LectureBank_fixed,lbfix_both,36,99,1,entropy,bidirectional recurrent neural networks,18464728,2430,0
+LectureBank_fixed,lbfix_both,36,197,1,entropy,cross entropy,18464728,185511,327369
+LectureBank_fixed,lbfix_both,61,20,1,information theory,statistical machine translation,1298512,62707,1306
+LectureBank_fixed,lbfix_both,61,53,1,information theory,one-shot learning,1298512,29185,189
+LectureBank_fixed,lbfix_both,61,95,1,information theory,random forest,1298512,706474,1767
+LectureBank_fixed,lbfix_both,80,25,1,feature learning,transfer learning,125883,607634,11188
+LectureBank_fixed,lbfix_both,80,53,1,feature learning,one-shot learning,125883,29185,411
+LectureBank_fixed,lbfix_both,94,20,1,maximum likelihood estimation,statistical machine translation,189898,62707,256
+LectureBank_fixed,lbfix_both,102,4,1,classification,sentiment analysis,48945760,1249655,785141
+LectureBank_fixed,lbfix_both,102,95,1,classification,random forest,48945760,706474,1232157
+LectureBank_fixed,lbfix_both,121,71,1,text similarity,sentence simplification,24027,4075,2
+LectureBank_fixed,lbfix_both,121,153,1,text similarity,information retrieval,24027,932634,3779
+LectureBank_fixed,lbfix_both,153,51,1,information retrieval,evaluation of information retrieval,932634,1206,2168
+LectureBank_fixed,lbfix_both,158,212,1,penn treebank,shift-reduce parsing,2913,2991,9
+LectureBank_fixed,lbfix_both,167,71,1,preprocessing,sentence simplification,2384036,4075,169
+LectureBank_fixed,lbfix_both,174,146,1,clustering,spectral clustering,13584056,121746,1151028
+LectureBank_fixed,lbfix_both,197,35,1,cross entropy,convolutional neural network,185511,499067,8240
+LectureBank_fixed,lbfix_both,197,76,1,cross entropy,recursive neural network,185511,8299,78
+LectureBank_fixed,lbfix_both,197,99,1,cross entropy,bidirectional recurrent neural networks,185511,2430,28
+LectureBank_fixed,lbfix_both,199,158,1,chomsky hierarchy,penn treebank,26864,2913,0
+LectureBank_fixed,lbfix_both,199,212,1,chomsky hierarchy,shift-reduce parsing,26864,2991,21
+LectureBank_fixed,lbfix_both,208,35,1,loss function,convolutional neural network,1550757,499067,65397
+LectureBank_fixed,lbfix_both,208,51,1,loss function,evaluation of information retrieval,1550757,1206,0
+LectureBank_fixed,lbfix_both,208,102,1,loss function,classification,1550757,48945760,1622080
+LectureBank_fixed,lbfix_both,208,145,1,loss function,convolutional neural networks,1550757,453750,39962
+LectureBank_fixed,lbfix_both,208,197,1,loss function,cross entropy,1550757,185511,155789
+LectureBank_fixed,lbfix_both,224,239,1,message passing,"restricted boltzmann machine, deep belief networks",682767,0,0
+LectureBank_fixed,lbfix_both,208,137,0,loss function,ensemble learning,1550757,108300,9556
+LectureBank_fixed,lbfix_both,199,71,0,chomsky hierarchy,sentence simplification,26864,4075,0
+LectureBank_fixed,lbfix_both,76,194,0,recursive neural network,autonomous cars,8299,905572,6
+LectureBank_fixed,lbfix_both,197,20,0,cross entropy,statistical machine translation,185511,62707,100
+LectureBank_fixed,lbfix_both,123,27,0,imagenet,named entity recognition,108775,134612,106
+LectureBank_fixed,lbfix_both,138,36,0,word embedding,entropy,225637,18464728,8615
+LectureBank_fixed,lbfix_both,71,42,0,sentence simplification,prosody,4075,867965,3
+LectureBank_fixed,lbfix_both,61,174,0,information theory,clustering,1298512,13584056,66974
+LectureBank_fixed,lbfix_both,146,197,0,spectral clustering,cross entropy,121746,185511,447
+LectureBank_fixed,lbfix_both,94,205,0,maximum likelihood estimation,propositional logic,189898,269240,24
+LectureBank_fixed,lbfix_both,117,167,0,text summarization,preprocessing,82906,2384036,7570
+LectureBank_fixed,lbfix_both,123,53,0,imagenet,one-shot learning,108775,29185,275
+LectureBank_fixed,lbfix_both,208,42,0,loss function,prosody,1550757,867965,4900
+LectureBank_fixed,lbfix_both,36,123,0,entropy,imagenet,18464728,108775,899
+LectureBank_fixed,lbfix_both,138,27,0,word embedding,named entity recognition,225637,134612,7516
+LectureBank_fixed,lbfix_both,99,138,0,bidirectional recurrent neural networks,word embedding,2430,225637,233
+LectureBank_fixed,lbfix_both,208,146,0,loss function,spectral clustering,1550757,121746,3868
+LectureBank_fixed,lbfix_both,205,25,0,propositional logic,transfer learning,269240,607634,110
+LectureBank_fixed,lbfix_both,199,205,0,chomsky hierarchy,propositional logic,26864,269240,240
+LectureBank_fixed,lbfix_both,240,6,0,principal component analysis,calculus,686210,16890784,3498
+LectureBank_fixed,lbfix_both,197,208,0,cross entropy,loss function,185511,1550757,155789
+LectureBank_fixed,lbfix_both,95,117,0,random forest,text summarization,706474,82906,222
+LectureBank_fixed,lbfix_both,80,123,0,feature learning,imagenet,125883,108775,1227
+LectureBank_fixed,lbfix_both,20,61,0,statistical machine translation,information theory,62707,1298512,1306
+LectureBank_fixed,lbfix_both,146,174,0,spectral clustering,clustering,121746,13584056,1151028
+LectureBank_fixed,lbfix_both,137,53,0,ensemble learning,one-shot learning,108300,29185,89
+LectureBank_fixed,lbfix_both,27,95,0,named entity recognition,random forest,134612,706474,892
+LectureBank_fixed,lbfix_both,20,212,0,statistical machine translation,shift-reduce parsing,62707,2991,19
+LectureBank_fixed,lbfix_both,36,71,0,entropy,sentence simplification,18464728,4075,0
+LectureBank_fixed,lbfix_both,94,71,0,maximum likelihood estimation,sentence simplification,189898,4075,12
+LectureBank_fixed,lbfix_both,176,197,0,relation extraction,cross entropy,104128,185511,898
+LectureBank_fixed,lbfix_both,208,138,0,loss function,word embedding,1550757,225637,26005
+LectureBank_fixed,lbfix_both,137,25,0,ensemble learning,transfer learning,108300,607634,6803
+LectureBank_fixed,lbfix_both,137,35,0,ensemble learning,convolutional neural network,108300,499067,5135
+LectureBank_fixed,lbfix_both,75,237,1,monte carlo tree search,alphago,1522,31272,99
+LectureBank_fixed,lbfix_both,81,63,1,conditional probability,inference,725977,17309877,222518
+LectureBank_fixed,lbfix_both,81,75,1,conditional probability,monte carlo tree search,725977,1522,0
+LectureBank_fixed,lbfix_both,81,90,1,conditional probability,speech recognition,725977,2919411,5920
+LectureBank_fixed,lbfix_both,81,139,1,conditional probability,latent dirichlet allocation,725977,5980,35
+LectureBank_fixed,lbfix_both,81,190,1,conditional probability,word segmentation,725977,75982,2622
+LectureBank_fixed,lbfix_both,81,192,1,conditional probability,the ibm models,725977,2,0
+LectureBank_fixed,lbfix_both,81,210,1,conditional probability,policy gradient methods,725977,15668,285
+LectureBank_fixed,lbfix_both,81,211,1,conditional probability,latent semantic indexing,725977,34254,202
+LectureBank_fixed,lbfix_both,86,107,1,optimization,radial basis function network,39894424,7025,2134
+LectureBank_fixed,lbfix_both,86,242,1,optimization,canonical correlation analysis,39894424,45345,18467
+LectureBank_fixed,lbfix_both,106,100,1,context free grammar,tree adjoining grammar,35548,629,19
+LectureBank_fixed,lbfix_both,106,134,1,context free grammar,earley parsing,35548,3050,108
+LectureBank_fixed,lbfix_both,144,100,1,parsing,tree adjoining grammar,11587563,629,1169
+LectureBank_fixed,lbfix_both,144,134,1,parsing,earley parsing,11587563,3050,27551
+LectureBank_fixed,lbfix_both,161,139,1,latent variable models,latent dirichlet allocation,35198,5980,114
+LectureBank_fixed,lbfix_both,180,29,1,matrix factorization,collaborative filtering,264071,342071,41814
+LectureBank_fixed,lbfix_both,192,156,1,the ibm models,neural machine translation,2,94947,0
+LectureBank_fixed,lbfix_both,193,29,1,linear algebra,collaborative filtering,1935531,342071,4668
+LectureBank_fixed,lbfix_both,193,44,1,linear algebra,domain adaptation,1935531,200806,104
+LectureBank_fixed,lbfix_both,193,86,1,linear algebra,optimization,1935531,39894424,388782
+LectureBank_fixed,lbfix_both,193,90,1,linear algebra,speech recognition,1935531,2919411,2305
+LectureBank_fixed,lbfix_both,193,98,1,linear algebra,regularization,1935531,2675685,27899
+LectureBank_fixed,lbfix_both,193,107,1,linear algebra,radial basis function network,1935531,7025,12
+LectureBank_fixed,lbfix_both,193,120,1,linear algebra,capsule networks,1935531,14339,66
+LectureBank_fixed,lbfix_both,193,136,1,linear algebra,reading comprehension,1935531,2168122,6777
+LectureBank_fixed,lbfix_both,193,139,1,linear algebra,latent dirichlet allocation,1935531,5980,589
+LectureBank_fixed,lbfix_both,193,156,1,linear algebra,neural machine translation,1935531,94947,140
+LectureBank_fixed,lbfix_both,193,161,1,linear algebra,latent variable models,1935531,35198,1517
+LectureBank_fixed,lbfix_both,193,180,1,linear algebra,matrix factorization,1935531,264071,13374
+LectureBank_fixed,lbfix_both,193,182,1,linear algebra,tsne,1935531,46048,123
+LectureBank_fixed,lbfix_both,193,192,1,linear algebra,the ibm models,1935531,2,0
+LectureBank_fixed,lbfix_both,193,210,1,linear algebra,policy gradient methods,1935531,15668,68
+LectureBank_fixed,lbfix_both,193,221,1,linear algebra,singular value decomposition,1935531,246230,39240
+LectureBank_fixed,lbfix_both,193,232,1,linear algebra,markov chains,1935531,379756,16052
+LectureBank_fixed,lbfix_both,193,235,1,linear algebra,mixture models,1935531,148986,1400
+LectureBank_fixed,lbfix_both,193,242,1,linear algebra,canonical correlation analysis,1935531,45345,599
+LectureBank_fixed,lbfix_both,206,15,1,natural language processing intro,automated essay scoring,0,7281,0
+LectureBank_fixed,lbfix_both,206,22,1,natural language processing intro,parts of speech,0,992684,0
+LectureBank_fixed,lbfix_both,206,29,1,natural language processing intro,collaborative filtering,0,342071,0
+LectureBank_fixed,lbfix_both,206,45,1,natural language processing intro,transliteration,0,1533284,0
+LectureBank_fixed,lbfix_both,206,100,1,natural language processing intro,tree adjoining grammar,0,629,0
+LectureBank_fixed,lbfix_both,206,105,1,natural language processing intro,stemming,0,6488431,0
+LectureBank_fixed,lbfix_both,206,106,1,natural language processing intro,context free grammar,0,35548,0
+LectureBank_fixed,lbfix_both,206,134,1,natural language processing intro,earley parsing,0,3050,0
+LectureBank_fixed,lbfix_both,206,136,1,natural language processing intro,reading comprehension,0,2168122,0
+LectureBank_fixed,lbfix_both,206,144,1,natural language processing intro,parsing,0,11587563,0
+LectureBank_fixed,lbfix_both,206,147,1,natural language processing intro,regular expressions,0,2958952,0
+LectureBank_fixed,lbfix_both,206,162,1,natural language processing intro,text generation,0,141148,0
+LectureBank_fixed,lbfix_both,206,164,1,natural language processing intro,bio text mining,0,189,0
+LectureBank_fixed,lbfix_both,206,190,1,natural language processing intro,word segmentation,0,75982,0
+LectureBank_fixed,lbfix_both,206,209,1,natural language processing intro,kernels,0,8116101,0
+LectureBank_fixed,lbfix_both,207,92,1,image retrieval,object detection,185024,980326,14153
+LectureBank_fixed,lbfix_both,221,182,1,singular value decomposition,tsne,246230,46048,51
+LectureBank_fixed,lbfix_both,232,139,1,markov chains,latent dirichlet allocation,379756,5980,32
+LectureBank_fixed,lbfix_both,241,75,1,sampling,monte carlo tree search,32827962,1522,0
+LectureBank_fixed,lbfix_both,207,134,0,image retrieval,earley parsing,185024,3050,0
+LectureBank_fixed,lbfix_both,63,182,0,inference,tsne,17309877,46048,356
+LectureBank_fixed,lbfix_both,134,210,0,earley parsing,policy gradient methods,3050,15668,0
+LectureBank_fixed,lbfix_both,192,164,0,the ibm models,bio text mining,2,189,0
+LectureBank_fixed,lbfix_both,15,43,0,automated essay scoring,bagging,7281,1859822,10
+LectureBank_fixed,lbfix_both,221,106,0,singular value decomposition,context free grammar,246230,35548,8
+LectureBank_fixed,lbfix_both,15,90,0,automated essay scoring,speech recognition,7281,2919411,185
+LectureBank_fixed,lbfix_both,164,120,0,bio text mining,capsule networks,189,14339,0
+LectureBank_fixed,lbfix_both,90,139,0,speech recognition,latent dirichlet allocation,2919411,5980,62
+LectureBank_fixed,lbfix_both,29,193,0,collaborative filtering,linear algebra,342071,1935531,4668
+LectureBank_fixed,lbfix_both,192,15,0,the ibm models,automated essay scoring,2,7281,0
+LectureBank_fixed,lbfix_both,211,45,0,latent semantic indexing,transliteration,34254,1533284,15
+LectureBank_fixed,lbfix_both,156,139,0,neural machine translation,latent dirichlet allocation,94947,5980,37
+LectureBank_fixed,lbfix_both,90,180,0,speech recognition,matrix factorization,2919411,264071,3497
+LectureBank_fixed,lbfix_both,100,190,0,tree adjoining grammar,word segmentation,629,75982,3
+LectureBank_fixed,lbfix_both,100,29,0,tree adjoining grammar,collaborative filtering,629,342071,0
+LectureBank_fixed,lbfix_both,44,164,0,domain adaptation,bio text mining,200806,189,0
+LectureBank_fixed,lbfix_both,192,45,0,the ibm models,transliteration,2,1533284,0
+LectureBank_fixed,lbfix_both,92,75,0,object detection,monte carlo tree search,980326,1522,28
+LectureBank_fixed,lbfix_both,98,180,0,regularization,matrix factorization,2675685,264071,71836
+LectureBank_fixed,lbfix_both,164,156,0,bio text mining,neural machine translation,189,94947,0
+LectureBank_fixed,lbfix_both,182,192,0,tsne,the ibm models,46048,2,0
+LectureBank_fixed,lbfix_both,190,82,0,word segmentation,bayesian network,75982,244723,136
+LectureBank_fixed,lbfix_both,134,100,0,earley parsing,tree adjoining grammar,3050,629,0
+LectureBank_fixed,lbfix_both,210,63,0,policy gradient methods,inference,15668,17309877,1942
+LectureBank_fixed,lbfix_both,156,44,0,neural machine translation,domain adaptation,94947,200806,3284
+LectureBank_fixed,lbfix_both,210,15,0,policy gradient methods,automated essay scoring,15668,7281,0
+LectureBank_fixed,lbfix_both,90,190,0,speech recognition,word segmentation,2919411,75982,3075
+LectureBank_fixed,lbfix_both,192,182,0,the ibm models,tsne,2,46048,0
+LectureBank_fixed,lbfix_both,190,193,0,word segmentation,linear algebra,75982,1935531,107
+LectureBank_fixed,lbfix_both,29,134,0,collaborative filtering,earley parsing,342071,3050,0
+LectureBank_fixed,lbfix_both,63,164,0,inference,bio text mining,17309877,189,0
+LectureBank_fixed,lbfix_both,139,221,0,latent dirichlet allocation,singular value decomposition,5980,246230,100
+LectureBank_fixed,lbfix_both,75,210,0,monte carlo tree search,policy gradient methods,1522,15668,4
+LectureBank_fixed,lbfix_both,90,221,0,speech recognition,singular value decomposition,2919411,246230,1762
+LectureBank_fixed,lbfix_both,75,45,0,monte carlo tree search,transliteration,1522,1533284,0
+LectureBank_fixed,lbfix_both,90,136,0,speech recognition,reading comprehension,2919411,2168122,9646
+LectureBank_fixed,lbfix_both,44,211,0,domain adaptation,latent semantic indexing,200806,34254,26
+LectureBank_fixed,lbfix_both,139,120,0,latent dirichlet allocation,capsule networks,5980,14339,3
+LectureBank_fixed,lbfix_both,45,190,0,transliteration,word segmentation,1533284,75982,2303
+LectureBank_fixed,lbfix_both,100,180,0,tree adjoining grammar,matrix factorization,629,264071,0
+LectureBank_fixed,lbfix_both,29,92,0,collaborative filtering,object detection,342071,980326,1115
+LectureBank_fixed,lbfix_both,134,164,0,earley parsing,bio text mining,3050,189,0
+LectureBank_fixed,lbfix_both,180,221,0,matrix factorization,singular value decomposition,264071,246230,14209
+LectureBank_fixed,lbfix_both,5,65,1,planning,robotics,191560842,12427419,2877003
+LectureBank_fixed,lbfix_both,5,110,1,planning,constraint satisfaction,191560842,130584,89929
+LectureBank_fixed,lbfix_both,14,65,1,a* search,robotics,43033,12427419,497
+LectureBank_fixed,lbfix_both,14,78,1,a* search,informed search,43033,9899,1740
+LectureBank_fixed,lbfix_both,57,14,1,search,a* search,459779554,43033,32376
+LectureBank_fixed,lbfix_both,57,65,1,search,robotics,459779554,12427419,330499
+LectureBank_fixed,lbfix_both,57,78,1,search,informed search,459779554,9899,36506
+LectureBank_fixed,lbfix_both,65,101,1,robotics,robotic locomotion,12427419,4647,5804
+LectureBank_fixed,lbfix_both,73,52,1,probabilities,structured sparsity,14351360,12755,385
+LectureBank_fixed,lbfix_both,73,57,1,probabilities,search,14351360,459779554,786411
+LectureBank_fixed,lbfix_both,73,65,1,probabilities,robotics,14351360,12427419,33335
+LectureBank_fixed,lbfix_both,73,116,1,probabilities,recurrent neural networks,14351360,243257,13683
+LectureBank_fixed,lbfix_both,73,119,1,probabilities,bayes theorem,14351360,107896,155296
+LectureBank_fixed,lbfix_both,73,173,1,probabilities,dimensionality reduction,14351360,469214,29393
+LectureBank_fixed,lbfix_both,73,186,1,probabilities,semantic similarity,14351360,234770,16253
+LectureBank_fixed,lbfix_both,73,225,1,probabilities,state space models,14351360,19498,2733
+LectureBank_fixed,lbfix_both,73,228,1,probabilities,dirichlet processes,14351360,9242,3257
+LectureBank_fixed,lbfix_both,73,233,1,probabilities,unsupervised learning,14351360,688183,38775
+LectureBank_fixed,lbfix_both,73,234,1,probabilities,meta-learning,14351360,194692,8663
+LectureBank_fixed,lbfix_both,73,245,1,probabilities,naive bayes,14351360,30019,8798
+LectureBank_fixed,lbfix_both,109,150,1,dual decomposition,expert systems,13534,488522,12
+LectureBank_fixed,lbfix_both,109,159,1,dual decomposition,citation networks,13534,28585,12
+LectureBank_fixed,lbfix_both,109,185,1,dual decomposition,graphical models,13534,209127,1059
+LectureBank_fixed,lbfix_both,114,150,1,knowledge graph,expert systems,402250,488522,1311
+LectureBank_fixed,lbfix_both,119,49,1,bayes theorem,particle filter,107896,166798,426
+LectureBank_fixed,lbfix_both,119,50,1,bayes theorem,combinatory categorial grammar,107896,1803,0
+LectureBank_fixed,lbfix_both,119,159,1,bayes theorem,citation networks,107896,28585,1
+LectureBank_fixed,lbfix_both,119,177,1,bayes theorem,markov chain monte carlo,107896,5152,17
+LectureBank_fixed,lbfix_both,119,185,1,bayes theorem,graphical models,107896,209127,785
+LectureBank_fixed,lbfix_both,119,187,1,bayes theorem,noisy channel model,107896,4072,197
+LectureBank_fixed,lbfix_both,119,196,1,bayes theorem,semantic role labeling,107896,21316,19
+LectureBank_fixed,lbfix_both,119,218,1,bayes theorem,expectation maximization algorithm,107896,11969,61
+LectureBank_fixed,lbfix_both,119,245,1,bayes theorem,naive bayes,107896,30019,1728
+LectureBank_fixed,lbfix_both,126,50,1,part of speech tagging,combinatory categorial grammar,18704,1803,2
+LectureBank_fixed,lbfix_both,127,126,1,n-gram models,part of speech tagging,18502,18704,126
+LectureBank_fixed,lbfix_both,127,184,1,n-gram models,text mining,18502,631557,705
+LectureBank_fixed,lbfix_both,177,49,1,markov chain monte carlo,particle filter,5152,166798,58
+LectureBank_fixed,lbfix_both,179,91,1,first order logic,predicate logic,114265,214766,7465
+LectureBank_fixed,lbfix_both,185,150,1,graphical models,expert systems,209127,488522,2925
+LectureBank_fixed,lbfix_both,185,159,1,graphical models,citation networks,209127,28585,90
+LectureBank_fixed,lbfix_both,186,184,1,semantic similarity,text mining,234770,631557,7831
+LectureBank_fixed,lbfix_both,233,32,1,unsupervised learning,generative adversarial networks,688183,104647,9061
+LectureBank_fixed,lbfix_both,149,185,0,data structures and algorithms,graphical models,167959,209127,378
+LectureBank_fixed,lbfix_both,127,189,0,n-gram models,query expansion,18502,62607,28
+LectureBank_fixed,lbfix_both,119,150,0,bayes theorem,expert systems,107896,488522,280
+LectureBank_fixed,lbfix_both,159,49,0,citation networks,particle filter,28585,166798,0
+LectureBank_fixed,lbfix_both,97,187,0,beam search,noisy channel model,107784,4072,358
+LectureBank_fixed,lbfix_both,109,218,0,dual decomposition,expectation maximization algorithm,13534,11969,5
+LectureBank_fixed,lbfix_both,189,96,0,query expansion,wordnet,62607,337392,1635
+LectureBank_fixed,lbfix_both,50,96,0,combinatory categorial grammar,wordnet,1803,337392,10
+LectureBank_fixed,lbfix_both,109,173,0,dual decomposition,dimensionality reduction,13534,469214,36
+LectureBank_fixed,lbfix_both,177,127,0,markov chain monte carlo,n-gram models,5152,18502,0
+LectureBank_fixed,lbfix_both,177,149,0,markov chain monte carlo,data structures and algorithms,5152,167959,155
+LectureBank_fixed,lbfix_both,149,114,0,data structures and algorithms,knowledge graph,167959,402250,42
+LectureBank_fixed,lbfix_both,32,150,0,generative adversarial networks,expert systems,104647,488522,377
+LectureBank_fixed,lbfix_both,110,184,0,constraint satisfaction,text mining,130584,631557,217
+LectureBank_fixed,lbfix_both,159,50,0,citation networks,combinatory categorial grammar,28585,1803,0
+LectureBank_fixed,lbfix_both,114,109,0,knowledge graph,dual decomposition,402250,13534,12
+LectureBank_fixed,lbfix_both,185,127,0,graphical models,n-gram models,209127,18502,140
+LectureBank_fixed,lbfix_both,150,220,0,expert systems,kullback leibler divergence,488522,366,9
+LectureBank_fixed,lbfix_both,97,50,0,beam search,combinatory categorial grammar,107784,1803,6
+LectureBank_fixed,lbfix_both,218,184,0,expectation maximization algorithm,text mining,11969,631557,20
+LectureBank_fixed,lbfix_both,114,189,0,knowledge graph,query expansion,402250,62607,1450
+LectureBank_fixed,lbfix_both,97,196,0,beam search,semantic role labeling,107784,21316,252
+LectureBank_fixed,lbfix_both,189,218,0,query expansion,expectation maximization algorithm,62607,11969,1
+LectureBank_fixed,lbfix_both,7,13,1,shallow parsing,cky parsing,11649,10,0
+LectureBank_fixed,lbfix_both,18,85,1,graph theory,hidden markov models,852867,15738,177
+LectureBank_fixed,lbfix_both,34,64,1,gradient descent,long short term memory networks,1117885,1016,122
+LectureBank_fixed,lbfix_both,34,113,1,gradient descent,variational autoencoders,1117885,30066,3411
+LectureBank_fixed,lbfix_both,34,172,1,gradient descent,gated recurrent units,1117885,8226,754
+LectureBank_fixed,lbfix_both,74,154,1,variational bayes models,monte carlo methods,0,16970,0
+LectureBank_fixed,lbfix_both,85,93,1,hidden markov models,gibbs sampling,15738,145032,147
+LectureBank_fixed,lbfix_both,85,175,1,hidden markov models,speech synthesis,15738,371690,295
+LectureBank_fixed,lbfix_both,85,201,1,hidden markov models,grammar checker,15738,241596,0
+LectureBank_fixed,lbfix_both,93,155,1,gibbs sampling,topic modeling,145032,197266,6579
+LectureBank_fixed,lbfix_both,104,171,1,computer vision,handwriting recognition,3416256,314246,8517
+LectureBank_fixed,lbfix_both,104,244,1,computer vision,resnet,3416256,275306,19798
+LectureBank_fixed,lbfix_both,129,17,1,activation functions,neural turing machine,289428,356,28
+LectureBank_fixed,lbfix_both,129,34,1,activation functions,gradient descent,289428,1117885,64728
+LectureBank_fixed,lbfix_both,129,64,1,activation functions,long short term memory networks,289428,1016,17
+LectureBank_fixed,lbfix_both,129,113,1,activation functions,variational autoencoders,289428,30066,747
+LectureBank_fixed,lbfix_both,129,172,1,activation functions,gated recurrent units,289428,8226,496
+LectureBank_fixed,lbfix_both,143,13,1,semi supervised learning,cky parsing,2489,10,0
+LectureBank_fixed,lbfix_both,143,213,1,semi supervised learning,first-order logic,2489,325516,0
+LectureBank_fixed,lbfix_both,183,11,1,language modeling,dialog systems,174621,39495,1797
+LectureBank_fixed,lbfix_both,202,89,1,information extraction,crawling the web,312274,31304,165
+LectureBank_fixed,lbfix_both,222,85,1,markov random fields,hidden markov models,25146,15738,39
+LectureBank_fixed,lbfix_both,8,215,0,harmonic functions,support vector machines,126894,303977,192
+LectureBank_fixed,lbfix_both,135,104,0,newton method,computer vision,79707,3416256,215
+LectureBank_fixed,lbfix_both,74,112,0,variational bayes models,k-nn,0,9366,0
+LectureBank_fixed,lbfix_both,183,201,0,language modeling,grammar checker,174621,241596,132
+LectureBank_fixed,lbfix_both,201,213,0,grammar checker,first-order logic,241596,325516,15
+LectureBank_fixed,lbfix_both,64,157,0,long short term memory networks,k means,1016,51833,7
+LectureBank_fixed,lbfix_both,160,89,0,lexicography,crawling the web,234355,31304,1
+LectureBank_fixed,lbfix_both,172,135,0,gated recurrent units,newton method,8226,79707,0
+LectureBank_fixed,lbfix_both,141,104,0,kernel function,computer vision,333945,3416256,3693
+LectureBank_fixed,lbfix_both,93,183,0,gibbs sampling,language modeling,145032,174621,685
+LectureBank_fixed,lbfix_both,155,135,0,topic modeling,newton method,197266,79707,22
+LectureBank_fixed,lbfix_both,21,1,0,greedy algorithms,spectral methods,65432,67762,132
+LectureBank_fixed,lbfix_both,215,213,0,support vector machines,first-order logic,303977,325516,321
+LectureBank_fixed,lbfix_both,141,112,0,kernel function,k-nn,333945,9366,236
+LectureBank_fixed,lbfix_both,74,17,0,variational bayes models,neural turing machine,0,356,0
+LectureBank_fixed,lbfix_both,215,141,0,support vector machines,kernel function,303977,333945,16892
+LectureBank_fixed,lbfix_both,104,18,0,computer vision,graph theory,3416256,852867,7123
+LectureBank_fixed,lbfix_both,17,56,0,neural turing machine,paraphrasing,356,3040466,0
+LectureBank_fixed,lbfix_both,64,56,0,long short term memory networks,paraphrasing,1016,3040466,1
+LectureBank_fixed,lbfix_both,104,93,0,computer vision,gibbs sampling,3416256,145032,593
+LectureBank_fixed,lbfix_both,165,112,0,recommendation system,k-nn,276412,9366,68
+LectureBank_fixed,lbfix_both,11,21,0,dialog systems,greedy algorithms,39495,65432,3
+LectureBank_fixed,lbfix_both,175,113,0,speech synthesis,variational autoencoders,371690,30066,318
+LectureBank_fixed,lbfix_both,17,175,0,neural turing machine,speech synthesis,356,371690,0
+LectureBank_fixed,lbfix_both,85,7,0,hidden markov models,shallow parsing,15738,11649,15
+LectureBank_fixed,lbfix_both,172,151,0,gated recurrent units,linear programming,8226,731284,0
+LectureBank_fixed,lbfix_both,56,1,0,paraphrasing,spectral methods,3040466,67762,3
+LectureBank_fixed,lbfix_both,202,165,0,information extraction,recommendation system,312274,276412,1266
+LectureBank_fixed,lbfix_both,7,56,0,shallow parsing,paraphrasing,11649,3040466,320
+LectureBank_fixed,lbfix_both,74,11,0,variational bayes models,dialog systems,0,39495,0
+LectureBank_fixed,lbfix_both,148,21,0,logistic regression,greedy algorithms,3257724,65432,360
+LectureBank_fixed,lbfix_both,160,18,0,lexicography,graph theory,234355,852867,220
+LectureBank_fixed,lbfix_both,157,215,0,k means,support vector machines,51833,303977,393
+LectureBank_fixed,lbfix_both,215,151,0,support vector machines,linear programming,303977,731284,2588
+LectureBank_fixed,lbfix_both,89,160,0,crawling the web,lexicography,31304,234355,1
+LectureBank_fixed,lbfix_both,160,165,0,lexicography,recommendation system,234355,276412,1
+LectureBank_fixed,lbfix_both,165,195,0,recommendation system,word sense disambiguation,276412,53280,149
+LectureBank_fixed,lbfix_both,142,112,0,log-linear models,k-nn,22857,9366,1
+LectureBank_fixed,lbfix_both,129,183,0,activation functions,language modeling,289428,174621,2319
+LectureBank_fixed,lbfix_both,195,18,0,word sense disambiguation,graph theory,53280,852867,109
+LectureBank_fixed,lbfix_both,188,183,0,pagerank,language modeling,404938,174621,111
+LectureBank_fixed,lbfix_both,160,104,0,lexicography,computer vision,234355,3416256,94
+LectureBank_fixed,lbfix_both,183,112,0,language modeling,k-nn,174621,9366,1
+LectureBank_fixed,lbfix_both,8,155,0,harmonic functions,topic modeling,126894,197266,0
+LectureBank_fixed,lbfix_both,3,41,1,markov decision processes,q learning,54470,24900,350
+LectureBank_fixed,lbfix_both,10,66,1,semi-supervised learning,reinforcement learning,176682,1721403,29378
+LectureBank_fixed,lbfix_both,10,79,1,semi-supervised learning,seq2seq,176682,92195,669
+LectureBank_fixed,lbfix_both,10,170,1,semi-supervised learning,neural networks,176682,7633651,73441
+LectureBank_fixed,lbfix_both,16,0,1,matrix multiplication,structured prediction,709849,45481,118
+LectureBank_fixed,lbfix_both,16,3,1,matrix multiplication,markov decision processes,709849,54470,83
+LectureBank_fixed,lbfix_both,16,12,1,matrix multiplication,event detection,709849,151429,102
+LectureBank_fixed,lbfix_both,16,26,1,matrix multiplication,structured learning,709849,124114,56
+LectureBank_fixed,lbfix_both,16,41,1,matrix multiplication,q learning,709849,24900,21
+LectureBank_fixed,lbfix_both,16,58,1,matrix multiplication,multi-modal learning,709849,9443,0
+LectureBank_fixed,lbfix_both,16,79,1,matrix multiplication,seq2seq,709849,92195,648
+LectureBank_fixed,lbfix_both,16,115,1,matrix multiplication,normalization,709849,8092640,38186
+LectureBank_fixed,lbfix_both,16,122,1,matrix multiplication,backpropagation,709849,585259,13734
+LectureBank_fixed,lbfix_both,16,133,1,matrix multiplication,highway networks,709849,20737,49
+LectureBank_fixed,lbfix_both,16,191,1,matrix multiplication,dynamic programming,709849,869242,14592
+LectureBank_fixed,lbfix_both,16,216,1,matrix multiplication,linear regression,709849,3289334,11118
+LectureBank_fixed,lbfix_both,26,128,1,structured learning,search engines,124114,17433423,519
+LectureBank_fixed,lbfix_both,26,168,1,structured learning,context free grammars,124114,20005,3
+LectureBank_fixed,lbfix_both,28,12,1,lexical semantics,event detection,64994,151429,76
+LectureBank_fixed,lbfix_both,28,168,1,lexical semantics,context free grammars,64994,20005,24
+LectureBank_fixed,lbfix_both,38,125,1,toolkits for information retrieval,search engine indexing,2,32770,0
+LectureBank_fixed,lbfix_both,38,128,1,toolkits for information retrieval,search engines,2,17433423,0
+LectureBank_fixed,lbfix_both,66,41,1,reinforcement learning,q learning,1721403,24900,25598
+LectureBank_fixed,lbfix_both,79,130,1,seq2seq,machine translation,92195,1415958,25218
+LectureBank_fixed,lbfix_both,88,10,1,generative and discriminative models,semi-supervised learning,3114,176682,233
+LectureBank_fixed,lbfix_both,122,79,1,backpropagation,seq2seq,585259,92195,1465
+LectureBank_fixed,lbfix_both,122,133,1,backpropagation,highway networks,585259,20737,405
+LectureBank_fixed,lbfix_both,122,238,1,backpropagation,autoencoders,585259,262408,31159
+LectureBank_fixed,lbfix_both,128,125,1,search engines,search engine indexing,17433423,32770,72548
+LectureBank_fixed,lbfix_both,170,238,1,neural networks,autoencoders,7633651,262408,252920
+LectureBank_fixed,lbfix_both,62,24,0,multi-task learning,genetic algorithms,116418,634894,341
+LectureBank_fixed,lbfix_both,23,66,0,context sensitive grammar,reinforcement learning,2673,1721403,19
+LectureBank_fixed,lbfix_both,87,60,0,tokenization,chat bots,928545,251908,347
+LectureBank_fixed,lbfix_both,87,115,0,tokenization,normalization,928545,8092640,90399
+LectureBank_fixed,lbfix_both,12,48,0,event detection,facial recognition systems,151429,114463,22
+LectureBank_fixed,lbfix_both,58,217,0,multi-modal learning,knowledge representation,9443,381214,16
+LectureBank_fixed,lbfix_both,83,115,0,decision trees,normalization,800705,8092640,39180
+LectureBank_fixed,lbfix_both,133,62,0,highway networks,multi-task learning,20737,116418,51
+LectureBank_fixed,lbfix_both,66,24,0,reinforcement learning,genetic algorithms,1721403,634894,32530
+LectureBank_fixed,lbfix_both,169,24,0,probabilistic context free grammars,genetic algorithms,736,634894,3
+LectureBank_fixed,lbfix_both,62,108,0,multi-task learning,random walks,116418,439091,343
+LectureBank_fixed,lbfix_both,48,125,0,facial recognition systems,search engine indexing,114463,32770,0
+LectureBank_fixed,lbfix_both,219,133,0,entailment,highway networks,527735,20737,29
+LectureBank_fixed,lbfix_both,12,16,0,event detection,matrix multiplication,151429,709849,102
+LectureBank_fixed,lbfix_both,133,60,0,highway networks,chat bots,20737,251908,0
+LectureBank_fixed,lbfix_both,169,30,0,probabilistic context free grammars,bias-variance,736,52447,0
+LectureBank_fixed,lbfix_both,125,219,0,search engine indexing,entailment,32770,527735,4
+LectureBank_fixed,lbfix_both,178,60,0,phonetics,chat bots,1216126,251908,73
+LectureBank_fixed,lbfix_both,58,108,0,multi-modal learning,random walks,9443,439091,26
+LectureBank_fixed,lbfix_both,48,166,0,facial recognition systems,edit distance,114463,255159,1
+LectureBank_fixed,lbfix_both,133,108,0,highway networks,random walks,20737,439091,20
+LectureBank_fixed,lbfix_both,115,0,0,normalization,structured prediction,8092640,45481,1807
+LectureBank_fixed,lbfix_both,169,133,0,probabilistic context free grammars,highway networks,736,20737,0
+LectureBank_fixed,lbfix_both,217,66,0,knowledge representation,reinforcement learning,381214,1721403,10574
+LectureBank_fixed,lbfix_both,83,79,0,decision trees,seq2seq,800705,92195,181
+LectureBank_fixed,lbfix_both,178,41,0,phonetics,q learning,1216126,24900,26
+LectureBank_fixed,lbfix_both,216,217,0,linear regression,knowledge representation,3289334,381214,960
+LectureBank_fixed,lbfix_both,87,0,0,tokenization,structured prediction,928545,45481,132
+LectureBank_fixed,lbfix_both,178,169,0,phonetics,probabilistic context free grammars,1216126,736,1
+LectureBank_fixed,lbfix_both,166,12,0,edit distance,event detection,255159,151429,138
+LectureBank_fixed,lbfix_both,115,19,0,normalization,semantic parsing,8092640,54531,1297
+LectureBank_fixed,lbfix_both,125,12,0,search engine indexing,event detection,32770,151429,0
+LectureBank_fixed,lbfix_both,24,219,0,genetic algorithms,entailment,634894,527735,364
+LectureBank_fixed,lbfix_both,3,58,0,markov decision processes,multi-modal learning,54470,9443,4
+LectureBank_fixed,lbfix_both,62,216,0,multi-task learning,linear regression,116418,3289334,4834
+LectureBank_fixed,lbfix_both,216,87,0,linear regression,tokenization,3289334,928545,1511
+LectureBank_fixed,lbfix_both,79,48,0,seq2seq,facial recognition systems,92195,114463,1
+LectureBank_fixed,lbfix_both,133,83,0,highway networks,decision trees,20737,800705,47
+LectureBank_fixed,lbfix_both,0,122,0,structured prediction,backpropagation,45481,585259,946
+LectureBank_fixed,lbfix_both,24,166,0,genetic algorithms,edit distance,634894,255159,544
+LectureBank_fixed,lbfix_matched_both,2,158,1,syntax,penn treebank,40385008,2913,575
+LectureBank_fixed,lbfix_matched_both,2,200,1,syntax,dependency syntax,40385008,5327,5384
+LectureBank_fixed,lbfix_matched_both,2,212,1,syntax,shift-reduce parsing,40385008,2991,1378
+LectureBank_fixed,lbfix_matched_both,6,37,1,calculus,question answering,16890784,355783,2664
+LectureBank_fixed,lbfix_matched_both,6,223,1,calculus,variable elimination,16890784,21728,770
+LectureBank_fixed,lbfix_matched_both,6,240,1,calculus,principal component analysis,16890784,686210,3498
+LectureBank_fixed,lbfix_matched_both,25,53,1,transfer learning,one-shot learning,607634,29185,4438
+LectureBank_fixed,lbfix_matched_both,27,176,1,named entity recognition,relation extraction,134612,104128,15936
+LectureBank_fixed,lbfix_matched_both,36,35,1,entropy,convolutional neural network,18464728,499067,12554
+LectureBank_fixed,lbfix_matched_both,36,61,1,entropy,information theory,18464728,1298512,1880124
+LectureBank_fixed,lbfix_matched_both,36,76,1,entropy,recursive neural network,18464728,8299,251
+LectureBank_fixed,lbfix_matched_both,36,99,1,entropy,bidirectional recurrent neural networks,18464728,2430,0
+LectureBank_fixed,lbfix_matched_both,36,197,1,entropy,cross entropy,18464728,185511,327369
+LectureBank_fixed,lbfix_matched_both,61,20,1,information theory,statistical machine translation,1298512,62707,1306
+LectureBank_fixed,lbfix_matched_both,61,53,1,information theory,one-shot learning,1298512,29185,189
+LectureBank_fixed,lbfix_matched_both,61,95,1,information theory,random forest,1298512,706474,1767
+LectureBank_fixed,lbfix_matched_both,80,25,1,feature learning,transfer learning,125883,607634,11188
+LectureBank_fixed,lbfix_matched_both,80,53,1,feature learning,one-shot learning,125883,29185,411
+LectureBank_fixed,lbfix_matched_both,94,20,1,maximum likelihood estimation,statistical machine translation,189898,62707,256
+LectureBank_fixed,lbfix_matched_both,102,4,1,classification,sentiment analysis,48945760,1249655,785141
+LectureBank_fixed,lbfix_matched_both,102,95,1,classification,random forest,48945760,706474,1232157
+LectureBank_fixed,lbfix_matched_both,121,71,1,text similarity,sentence simplification,24027,4075,2
+LectureBank_fixed,lbfix_matched_both,121,153,1,text similarity,information retrieval,24027,932634,3779
+LectureBank_fixed,lbfix_matched_both,153,51,1,information retrieval,evaluation of information retrieval,932634,1206,2168
+LectureBank_fixed,lbfix_matched_both,158,212,1,penn treebank,shift-reduce parsing,2913,2991,9
+LectureBank_fixed,lbfix_matched_both,167,71,1,preprocessing,sentence simplification,2384036,4075,169
+LectureBank_fixed,lbfix_matched_both,174,146,1,clustering,spectral clustering,13584056,121746,1151028
+LectureBank_fixed,lbfix_matched_both,197,35,1,cross entropy,convolutional neural network,185511,499067,8240
+LectureBank_fixed,lbfix_matched_both,197,76,1,cross entropy,recursive neural network,185511,8299,78
+LectureBank_fixed,lbfix_matched_both,197,99,1,cross entropy,bidirectional recurrent neural networks,185511,2430,28
+LectureBank_fixed,lbfix_matched_both,199,158,1,chomsky hierarchy,penn treebank,26864,2913,0
+LectureBank_fixed,lbfix_matched_both,199,212,1,chomsky hierarchy,shift-reduce parsing,26864,2991,21
+LectureBank_fixed,lbfix_matched_both,208,35,1,loss function,convolutional neural network,1550757,499067,65397
+LectureBank_fixed,lbfix_matched_both,208,51,1,loss function,evaluation of information retrieval,1550757,1206,0
+LectureBank_fixed,lbfix_matched_both,208,102,1,loss function,classification,1550757,48945760,1622080
+LectureBank_fixed,lbfix_matched_both,208,145,1,loss function,convolutional neural networks,1550757,453750,39962
+LectureBank_fixed,lbfix_matched_both,208,197,1,loss function,cross entropy,1550757,185511,155789
+LectureBank_fixed,lbfix_matched_both,224,239,1,message passing,"restricted boltzmann machine, deep belief networks",682767,0,0
+LectureBank_fixed,lbfix_matched_both,145,208,0,convolutional neural networks,loss function,453750,1550757,39962
+LectureBank_fixed,lbfix_matched_both,223,6,0,variable elimination,calculus,21728,16890784,770
+LectureBank_fixed,lbfix_matched_both,4,102,0,sentiment analysis,classification,1249655,48945760,785141
+LectureBank_fixed,lbfix_matched_both,35,36,0,convolutional neural network,entropy,499067,18464728,12554
+LectureBank_fixed,lbfix_matched_both,102,208,0,classification,loss function,48945760,1550757,1622080
+LectureBank_fixed,lbfix_matched_both,53,80,0,one-shot learning,feature learning,29185,125883,411
+LectureBank_fixed,lbfix_matched_both,20,61,0,statistical machine translation,information theory,62707,1298512,1306
+LectureBank_fixed,lbfix_matched_both,153,121,0,information retrieval,text similarity,932634,24027,3779
+LectureBank_fixed,lbfix_matched_both,35,208,0,convolutional neural network,loss function,499067,1550757,65397
+LectureBank_fixed,lbfix_matched_both,212,199,0,shift-reduce parsing,chomsky hierarchy,2991,26864,21
+LectureBank_fixed,lbfix_matched_both,95,102,0,random forest,classification,706474,48945760,1232157
+LectureBank_fixed,lbfix_matched_both,53,25,0,one-shot learning,transfer learning,29185,607634,4438
+LectureBank_fixed,lbfix_matched_both,146,174,0,spectral clustering,clustering,121746,13584056,1151028
+LectureBank_fixed,lbfix_matched_both,51,153,0,evaluation of information retrieval,information retrieval,1206,932634,2168
+LectureBank_fixed,lbfix_matched_both,53,61,0,one-shot learning,information theory,29185,1298512,189
+LectureBank_fixed,lbfix_matched_both,51,208,0,evaluation of information retrieval,loss function,1206,1550757,0
+LectureBank_fixed,lbfix_matched_both,239,224,0,"restricted boltzmann machine, deep belief networks",message passing,0,682767,0
+LectureBank_fixed,lbfix_matched_both,71,167,0,sentence simplification,preprocessing,4075,2384036,169
+LectureBank_fixed,lbfix_matched_both,197,208,0,cross entropy,loss function,185511,1550757,155789
+LectureBank_fixed,lbfix_matched_both,71,121,0,sentence simplification,text similarity,4075,24027,2
+LectureBank_fixed,lbfix_matched_both,200,2,0,dependency syntax,syntax,5327,40385008,5384
+LectureBank_fixed,lbfix_matched_both,208,42,0,loss function,prosody,1550757,867965,4900
+LectureBank_fixed,lbfix_matched_both,123,53,0,imagenet,one-shot learning,108775,29185,275
+LectureBank_fixed,lbfix_matched_both,208,138,0,loss function,word embedding,1550757,225637,26005
+LectureBank_fixed,lbfix_matched_both,199,71,0,chomsky hierarchy,sentence simplification,26864,4075,0
+LectureBank_fixed,lbfix_matched_both,199,205,0,chomsky hierarchy,propositional logic,26864,269240,240
+LectureBank_fixed,lbfix_matched_both,76,194,0,recursive neural network,autonomous cars,8299,905572,6
+LectureBank_fixed,lbfix_matched_both,137,25,0,ensemble learning,transfer learning,108300,607634,6803
+LectureBank_fixed,lbfix_matched_both,99,138,0,bidirectional recurrent neural networks,word embedding,2430,225637,233
+LectureBank_fixed,lbfix_matched_both,137,35,0,ensemble learning,convolutional neural network,108300,499067,5135
+LectureBank_fixed,lbfix_matched_both,205,25,0,propositional logic,transfer learning,269240,607634,110
+LectureBank_fixed,lbfix_matched_both,61,174,0,information theory,clustering,1298512,13584056,66974
+LectureBank_fixed,lbfix_matched_both,208,137,0,loss function,ensemble learning,1550757,108300,9556
+LectureBank_fixed,lbfix_matched_both,36,123,0,entropy,imagenet,18464728,108775,899
+LectureBank_fixed,lbfix_matched_both,75,237,1,monte carlo tree search,alphago,1522,31272,99
+LectureBank_fixed,lbfix_matched_both,81,63,1,conditional probability,inference,725977,17309877,222518
+LectureBank_fixed,lbfix_matched_both,81,75,1,conditional probability,monte carlo tree search,725977,1522,0
+LectureBank_fixed,lbfix_matched_both,81,90,1,conditional probability,speech recognition,725977,2919411,5920
+LectureBank_fixed,lbfix_matched_both,81,139,1,conditional probability,latent dirichlet allocation,725977,5980,35
+LectureBank_fixed,lbfix_matched_both,81,190,1,conditional probability,word segmentation,725977,75982,2622
+LectureBank_fixed,lbfix_matched_both,81,192,1,conditional probability,the ibm models,725977,2,0
+LectureBank_fixed,lbfix_matched_both,81,210,1,conditional probability,policy gradient methods,725977,15668,285
+LectureBank_fixed,lbfix_matched_both,81,211,1,conditional probability,latent semantic indexing,725977,34254,202
+LectureBank_fixed,lbfix_matched_both,86,107,1,optimization,radial basis function network,39894424,7025,2134
+LectureBank_fixed,lbfix_matched_both,86,242,1,optimization,canonical correlation analysis,39894424,45345,18467
+LectureBank_fixed,lbfix_matched_both,106,100,1,context free grammar,tree adjoining grammar,35548,629,19
+LectureBank_fixed,lbfix_matched_both,106,134,1,context free grammar,earley parsing,35548,3050,108
+LectureBank_fixed,lbfix_matched_both,144,100,1,parsing,tree adjoining grammar,11587563,629,1169
+LectureBank_fixed,lbfix_matched_both,144,134,1,parsing,earley parsing,11587563,3050,27551
+LectureBank_fixed,lbfix_matched_both,161,139,1,latent variable models,latent dirichlet allocation,35198,5980,114
+LectureBank_fixed,lbfix_matched_both,180,29,1,matrix factorization,collaborative filtering,264071,342071,41814
+LectureBank_fixed,lbfix_matched_both,192,156,1,the ibm models,neural machine translation,2,94947,0
+LectureBank_fixed,lbfix_matched_both,193,29,1,linear algebra,collaborative filtering,1935531,342071,4668
+LectureBank_fixed,lbfix_matched_both,193,44,1,linear algebra,domain adaptation,1935531,200806,104
+LectureBank_fixed,lbfix_matched_both,193,86,1,linear algebra,optimization,1935531,39894424,388782
+LectureBank_fixed,lbfix_matched_both,193,90,1,linear algebra,speech recognition,1935531,2919411,2305
+LectureBank_fixed,lbfix_matched_both,193,98,1,linear algebra,regularization,1935531,2675685,27899
+LectureBank_fixed,lbfix_matched_both,193,107,1,linear algebra,radial basis function network,1935531,7025,12
+LectureBank_fixed,lbfix_matched_both,193,120,1,linear algebra,capsule networks,1935531,14339,66
+LectureBank_fixed,lbfix_matched_both,193,136,1,linear algebra,reading comprehension,1935531,2168122,6777
+LectureBank_fixed,lbfix_matched_both,193,139,1,linear algebra,latent dirichlet allocation,1935531,5980,589
+LectureBank_fixed,lbfix_matched_both,193,156,1,linear algebra,neural machine translation,1935531,94947,140
+LectureBank_fixed,lbfix_matched_both,193,161,1,linear algebra,latent variable models,1935531,35198,1517
+LectureBank_fixed,lbfix_matched_both,193,180,1,linear algebra,matrix factorization,1935531,264071,13374
+LectureBank_fixed,lbfix_matched_both,193,182,1,linear algebra,tsne,1935531,46048,123
+LectureBank_fixed,lbfix_matched_both,193,192,1,linear algebra,the ibm models,1935531,2,0
+LectureBank_fixed,lbfix_matched_both,193,210,1,linear algebra,policy gradient methods,1935531,15668,68
+LectureBank_fixed,lbfix_matched_both,193,221,1,linear algebra,singular value decomposition,1935531,246230,39240
+LectureBank_fixed,lbfix_matched_both,193,232,1,linear algebra,markov chains,1935531,379756,16052
+LectureBank_fixed,lbfix_matched_both,193,235,1,linear algebra,mixture models,1935531,148986,1400
+LectureBank_fixed,lbfix_matched_both,193,242,1,linear algebra,canonical correlation analysis,1935531,45345,599
+LectureBank_fixed,lbfix_matched_both,206,15,1,natural language processing intro,automated essay scoring,0,7281,0
+LectureBank_fixed,lbfix_matched_both,206,22,1,natural language processing intro,parts of speech,0,992684,0
+LectureBank_fixed,lbfix_matched_both,206,29,1,natural language processing intro,collaborative filtering,0,342071,0
+LectureBank_fixed,lbfix_matched_both,206,45,1,natural language processing intro,transliteration,0,1533284,0
+LectureBank_fixed,lbfix_matched_both,206,100,1,natural language processing intro,tree adjoining grammar,0,629,0
+LectureBank_fixed,lbfix_matched_both,206,105,1,natural language processing intro,stemming,0,6488431,0
+LectureBank_fixed,lbfix_matched_both,206,106,1,natural language processing intro,context free grammar,0,35548,0
+LectureBank_fixed,lbfix_matched_both,206,134,1,natural language processing intro,earley parsing,0,3050,0
+LectureBank_fixed,lbfix_matched_both,206,136,1,natural language processing intro,reading comprehension,0,2168122,0
+LectureBank_fixed,lbfix_matched_both,206,144,1,natural language processing intro,parsing,0,11587563,0
+LectureBank_fixed,lbfix_matched_both,206,147,1,natural language processing intro,regular expressions,0,2958952,0
+LectureBank_fixed,lbfix_matched_both,206,162,1,natural language processing intro,text generation,0,141148,0
+LectureBank_fixed,lbfix_matched_both,206,164,1,natural language processing intro,bio text mining,0,189,0
+LectureBank_fixed,lbfix_matched_both,206,190,1,natural language processing intro,word segmentation,0,75982,0
+LectureBank_fixed,lbfix_matched_both,206,209,1,natural language processing intro,kernels,0,8116101,0
+LectureBank_fixed,lbfix_matched_both,207,92,1,image retrieval,object detection,185024,980326,14153
+LectureBank_fixed,lbfix_matched_both,221,182,1,singular value decomposition,tsne,246230,46048,51
+LectureBank_fixed,lbfix_matched_both,232,139,1,markov chains,latent dirichlet allocation,379756,5980,32
+LectureBank_fixed,lbfix_matched_both,241,75,1,sampling,monte carlo tree search,32827962,1522,0
+LectureBank_fixed,lbfix_matched_both,45,206,0,transliteration,natural language processing intro,1533284,0,0
+LectureBank_fixed,lbfix_matched_both,100,206,0,tree adjoining grammar,natural language processing intro,629,0,0
+LectureBank_fixed,lbfix_matched_both,134,206,0,earley parsing,natural language processing intro,3050,0,0
+LectureBank_fixed,lbfix_matched_both,162,206,0,text generation,natural language processing intro,141148,0,0
+LectureBank_fixed,lbfix_matched_both,29,206,0,collaborative filtering,natural language processing intro,342071,0,0
+LectureBank_fixed,lbfix_matched_both,242,193,0,canonical correlation analysis,linear algebra,45345,1935531,599
+LectureBank_fixed,lbfix_matched_both,139,161,0,latent dirichlet allocation,latent variable models,5980,35198,114
+LectureBank_fixed,lbfix_matched_both,192,81,0,the ibm models,conditional probability,2,725977,0
+LectureBank_fixed,lbfix_matched_both,92,207,0,object detection,image retrieval,980326,185024,14153
+LectureBank_fixed,lbfix_matched_both,190,206,0,word segmentation,natural language processing intro,75982,0,0
+LectureBank_fixed,lbfix_matched_both,98,193,0,regularization,linear algebra,2675685,1935531,27899
+LectureBank_fixed,lbfix_matched_both,90,193,0,speech recognition,linear algebra,2919411,1935531,2305
+LectureBank_fixed,lbfix_matched_both,211,81,0,latent semantic indexing,conditional probability,34254,725977,202
+LectureBank_fixed,lbfix_matched_both,235,193,0,mixture models,linear algebra,148986,1935531,1400
+LectureBank_fixed,lbfix_matched_both,232,193,0,markov chains,linear algebra,379756,1935531,16052
+LectureBank_fixed,lbfix_matched_both,139,232,0,latent dirichlet allocation,markov chains,5980,379756,32
+LectureBank_fixed,lbfix_matched_both,75,241,0,monte carlo tree search,sampling,1522,32827962,0
+LectureBank_fixed,lbfix_matched_both,209,206,0,kernels,natural language processing intro,8116101,0,0
+LectureBank_fixed,lbfix_matched_both,190,81,0,word segmentation,conditional probability,75982,725977,2622
+LectureBank_fixed,lbfix_matched_both,44,193,0,domain adaptation,linear algebra,200806,1935531,104
+LectureBank_fixed,lbfix_matched_both,210,193,0,policy gradient methods,linear algebra,15668,1935531,68
+LectureBank_fixed,lbfix_matched_both,22,206,0,parts of speech,natural language processing intro,992684,0,0
+LectureBank_fixed,lbfix_matched_both,182,193,0,tsne,linear algebra,46048,1935531,123
+LectureBank_fixed,lbfix_matched_both,15,206,0,automated essay scoring,natural language processing intro,7281,0,0
+LectureBank_fixed,lbfix_matched_both,182,221,0,tsne,singular value decomposition,46048,246230,51
+LectureBank_fixed,lbfix_matched_both,237,75,0,alphago,monte carlo tree search,31272,1522,99
+LectureBank_fixed,lbfix_matched_both,100,106,0,tree adjoining grammar,context free grammar,629,35548,19
+LectureBank_fixed,lbfix_matched_both,63,81,0,inference,conditional probability,17309877,725977,222518
+LectureBank_fixed,lbfix_matched_both,164,120,0,bio text mining,capsule networks,189,14339,0
+LectureBank_fixed,lbfix_matched_both,139,221,0,latent dirichlet allocation,singular value decomposition,5980,246230,100
+LectureBank_fixed,lbfix_matched_both,207,134,0,image retrieval,earley parsing,185024,3050,0
+LectureBank_fixed,lbfix_matched_both,63,164,0,inference,bio text mining,17309877,189,0
+LectureBank_fixed,lbfix_matched_both,156,44,0,neural machine translation,domain adaptation,94947,200806,3284
+LectureBank_fixed,lbfix_matched_both,190,193,0,word segmentation,linear algebra,75982,1935531,107
+LectureBank_fixed,lbfix_matched_both,29,193,0,collaborative filtering,linear algebra,342071,1935531,4668
+LectureBank_fixed,lbfix_matched_both,210,15,0,policy gradient methods,automated essay scoring,15668,7281,0
+LectureBank_fixed,lbfix_matched_both,100,190,0,tree adjoining grammar,word segmentation,629,75982,3
+LectureBank_fixed,lbfix_matched_both,134,100,0,earley parsing,tree adjoining grammar,3050,629,0
+LectureBank_fixed,lbfix_matched_both,75,210,0,monte carlo tree search,policy gradient methods,1522,15668,4
+LectureBank_fixed,lbfix_matched_both,100,29,0,tree adjoining grammar,collaborative filtering,629,342071,0
+LectureBank_fixed,lbfix_matched_both,15,90,0,automated essay scoring,speech recognition,7281,2919411,185
+LectureBank_fixed,lbfix_matched_both,29,134,0,collaborative filtering,earley parsing,342071,3050,0
+LectureBank_fixed,lbfix_matched_both,139,120,0,latent dirichlet allocation,capsule networks,5980,14339,3
+LectureBank_fixed,lbfix_matched_both,134,164,0,earley parsing,bio text mining,3050,189,0
+LectureBank_fixed,lbfix_matched_both,63,182,0,inference,tsne,17309877,46048,356
+LectureBank_fixed,lbfix_matched_both,44,164,0,domain adaptation,bio text mining,200806,189,0
+LectureBank_fixed,lbfix_matched_both,90,190,0,speech recognition,word segmentation,2919411,75982,3075
+LectureBank_fixed,lbfix_matched_both,90,221,0,speech recognition,singular value decomposition,2919411,246230,1762
+LectureBank_fixed,lbfix_matched_both,134,210,0,earley parsing,policy gradient methods,3050,15668,0
+LectureBank_fixed,lbfix_matched_both,100,180,0,tree adjoining grammar,matrix factorization,629,264071,0
+LectureBank_fixed,lbfix_matched_both,192,182,0,the ibm models,tsne,2,46048,0
+LectureBank_fixed,lbfix_matched_both,211,45,0,latent semantic indexing,transliteration,34254,1533284,15
+LectureBank_fixed,lbfix_matched_both,5,65,1,planning,robotics,191560842,12427419,2877003
+LectureBank_fixed,lbfix_matched_both,5,110,1,planning,constraint satisfaction,191560842,130584,89929
+LectureBank_fixed,lbfix_matched_both,14,65,1,a* search,robotics,43033,12427419,497
+LectureBank_fixed,lbfix_matched_both,14,78,1,a* search,informed search,43033,9899,1740
+LectureBank_fixed,lbfix_matched_both,57,14,1,search,a* search,459779554,43033,32376
+LectureBank_fixed,lbfix_matched_both,57,65,1,search,robotics,459779554,12427419,330499
+LectureBank_fixed,lbfix_matched_both,57,78,1,search,informed search,459779554,9899,36506
+LectureBank_fixed,lbfix_matched_both,65,101,1,robotics,robotic locomotion,12427419,4647,5804
+LectureBank_fixed,lbfix_matched_both,73,52,1,probabilities,structured sparsity,14351360,12755,385
+LectureBank_fixed,lbfix_matched_both,73,57,1,probabilities,search,14351360,459779554,786411
+LectureBank_fixed,lbfix_matched_both,73,65,1,probabilities,robotics,14351360,12427419,33335
+LectureBank_fixed,lbfix_matched_both,73,116,1,probabilities,recurrent neural networks,14351360,243257,13683
+LectureBank_fixed,lbfix_matched_both,73,119,1,probabilities,bayes theorem,14351360,107896,155296
+LectureBank_fixed,lbfix_matched_both,73,173,1,probabilities,dimensionality reduction,14351360,469214,29393
+LectureBank_fixed,lbfix_matched_both,73,186,1,probabilities,semantic similarity,14351360,234770,16253
+LectureBank_fixed,lbfix_matched_both,73,225,1,probabilities,state space models,14351360,19498,2733
+LectureBank_fixed,lbfix_matched_both,73,228,1,probabilities,dirichlet processes,14351360,9242,3257
+LectureBank_fixed,lbfix_matched_both,73,233,1,probabilities,unsupervised learning,14351360,688183,38775
+LectureBank_fixed,lbfix_matched_both,73,234,1,probabilities,meta-learning,14351360,194692,8663
+LectureBank_fixed,lbfix_matched_both,73,245,1,probabilities,naive bayes,14351360,30019,8798
+LectureBank_fixed,lbfix_matched_both,109,150,1,dual decomposition,expert systems,13534,488522,12
+LectureBank_fixed,lbfix_matched_both,109,159,1,dual decomposition,citation networks,13534,28585,12
+LectureBank_fixed,lbfix_matched_both,109,185,1,dual decomposition,graphical models,13534,209127,1059
+LectureBank_fixed,lbfix_matched_both,114,150,1,knowledge graph,expert systems,402250,488522,1311
+LectureBank_fixed,lbfix_matched_both,119,49,1,bayes theorem,particle filter,107896,166798,426
+LectureBank_fixed,lbfix_matched_both,119,50,1,bayes theorem,combinatory categorial grammar,107896,1803,0
+LectureBank_fixed,lbfix_matched_both,119,159,1,bayes theorem,citation networks,107896,28585,1
+LectureBank_fixed,lbfix_matched_both,119,177,1,bayes theorem,markov chain monte carlo,107896,5152,17
+LectureBank_fixed,lbfix_matched_both,119,185,1,bayes theorem,graphical models,107896,209127,785
+LectureBank_fixed,lbfix_matched_both,119,187,1,bayes theorem,noisy channel model,107896,4072,197
+LectureBank_fixed,lbfix_matched_both,119,196,1,bayes theorem,semantic role labeling,107896,21316,19
+LectureBank_fixed,lbfix_matched_both,119,218,1,bayes theorem,expectation maximization algorithm,107896,11969,61
+LectureBank_fixed,lbfix_matched_both,119,245,1,bayes theorem,naive bayes,107896,30019,1728
+LectureBank_fixed,lbfix_matched_both,126,50,1,part of speech tagging,combinatory categorial grammar,18704,1803,2
+LectureBank_fixed,lbfix_matched_both,127,126,1,n-gram models,part of speech tagging,18502,18704,126
+LectureBank_fixed,lbfix_matched_both,127,184,1,n-gram models,text mining,18502,631557,705
+LectureBank_fixed,lbfix_matched_both,177,49,1,markov chain monte carlo,particle filter,5152,166798,58
+LectureBank_fixed,lbfix_matched_both,179,91,1,first order logic,predicate logic,114265,214766,7465
+LectureBank_fixed,lbfix_matched_both,185,150,1,graphical models,expert systems,209127,488522,2925
+LectureBank_fixed,lbfix_matched_both,185,159,1,graphical models,citation networks,209127,28585,90
+LectureBank_fixed,lbfix_matched_both,186,184,1,semantic similarity,text mining,234770,631557,7831
+LectureBank_fixed,lbfix_matched_both,233,32,1,unsupervised learning,generative adversarial networks,688183,104647,9061
+LectureBank_fixed,lbfix_matched_both,52,73,0,structured sparsity,probabilities,12755,14351360,385
+LectureBank_fixed,lbfix_matched_both,65,57,0,robotics,search,12427419,459779554,330499
+LectureBank_fixed,lbfix_matched_both,50,119,0,combinatory categorial grammar,bayes theorem,1803,107896,0
+LectureBank_fixed,lbfix_matched_both,116,73,0,recurrent neural networks,probabilities,243257,14351360,13683
+LectureBank_fixed,lbfix_matched_both,245,119,0,naive bayes,bayes theorem,30019,107896,1728
+LectureBank_fixed,lbfix_matched_both,65,14,0,robotics,a* search,12427419,43033,497
+LectureBank_fixed,lbfix_matched_both,126,127,0,part of speech tagging,n-gram models,18704,18502,126
+LectureBank_fixed,lbfix_matched_both,187,119,0,noisy channel model,bayes theorem,4072,107896,197
+LectureBank_fixed,lbfix_matched_both,186,73,0,semantic similarity,probabilities,234770,14351360,16253
+LectureBank_fixed,lbfix_matched_both,65,5,0,robotics,planning,12427419,191560842,2877003
+LectureBank_fixed,lbfix_matched_both,150,185,0,expert systems,graphical models,488522,209127,2925
+LectureBank_fixed,lbfix_matched_both,185,119,0,graphical models,bayes theorem,209127,107896,785
+LectureBank_fixed,lbfix_matched_both,159,185,0,citation networks,graphical models,28585,209127,90
+LectureBank_fixed,lbfix_matched_both,101,65,0,robotic locomotion,robotics,4647,12427419,5804
+LectureBank_fixed,lbfix_matched_both,159,109,0,citation networks,dual decomposition,28585,13534,12
+LectureBank_fixed,lbfix_matched_both,184,127,0,text mining,n-gram models,631557,18502,705
+LectureBank_fixed,lbfix_matched_both,173,73,0,dimensionality reduction,probabilities,469214,14351360,29393
+LectureBank_fixed,lbfix_matched_both,78,14,0,informed search,a* search,9899,43033,1740
+LectureBank_fixed,lbfix_matched_both,57,73,0,search,probabilities,459779554,14351360,786411
+LectureBank_fixed,lbfix_matched_both,91,179,0,predicate logic,first order logic,214766,114265,7465
+LectureBank_fixed,lbfix_matched_both,225,73,0,state space models,probabilities,19498,14351360,2733
+LectureBank_fixed,lbfix_matched_both,49,177,0,particle filter,markov chain monte carlo,166798,5152,58
+LectureBank_fixed,lbfix_matched_both,65,73,0,robotics,probabilities,12427419,14351360,33335
+LectureBank_fixed,lbfix_matched_both,32,233,0,generative adversarial networks,unsupervised learning,104647,688183,9061
+LectureBank_fixed,lbfix_matched_both,234,73,0,meta-learning,probabilities,194692,14351360,8663
+LectureBank_fixed,lbfix_matched_both,14,57,0,a* search,search,43033,459779554,32376
+LectureBank_fixed,lbfix_matched_both,119,150,0,bayes theorem,expert systems,107896,488522,280
+LectureBank_fixed,lbfix_matched_both,109,218,0,dual decomposition,expectation maximization algorithm,13534,11969,5
+LectureBank_fixed,lbfix_matched_both,127,189,0,n-gram models,query expansion,18502,62607,28
+LectureBank_fixed,lbfix_matched_both,50,96,0,combinatory categorial grammar,wordnet,1803,337392,10
+LectureBank_fixed,lbfix_matched_both,32,150,0,generative adversarial networks,expert systems,104647,488522,377
+LectureBank_fixed,lbfix_matched_both,97,196,0,beam search,semantic role labeling,107784,21316,252
+LectureBank_fixed,lbfix_matched_both,189,218,0,query expansion,expectation maximization algorithm,62607,11969,1
+LectureBank_fixed,lbfix_matched_both,109,173,0,dual decomposition,dimensionality reduction,13534,469214,36
+LectureBank_fixed,lbfix_matched_both,218,184,0,expectation maximization algorithm,text mining,11969,631557,20
+LectureBank_fixed,lbfix_matched_both,114,189,0,knowledge graph,query expansion,402250,62607,1450
+LectureBank_fixed,lbfix_matched_both,149,114,0,data structures and algorithms,knowledge graph,167959,402250,42
+LectureBank_fixed,lbfix_matched_both,97,187,0,beam search,noisy channel model,107784,4072,358
+LectureBank_fixed,lbfix_matched_both,7,13,1,shallow parsing,cky parsing,11649,10,0
+LectureBank_fixed,lbfix_matched_both,18,85,1,graph theory,hidden markov models,852867,15738,177
+LectureBank_fixed,lbfix_matched_both,34,64,1,gradient descent,long short term memory networks,1117885,1016,122
+LectureBank_fixed,lbfix_matched_both,34,113,1,gradient descent,variational autoencoders,1117885,30066,3411
+LectureBank_fixed,lbfix_matched_both,34,172,1,gradient descent,gated recurrent units,1117885,8226,754
+LectureBank_fixed,lbfix_matched_both,74,154,1,variational bayes models,monte carlo methods,0,16970,0
+LectureBank_fixed,lbfix_matched_both,85,93,1,hidden markov models,gibbs sampling,15738,145032,147
+LectureBank_fixed,lbfix_matched_both,85,175,1,hidden markov models,speech synthesis,15738,371690,295
+LectureBank_fixed,lbfix_matched_both,85,201,1,hidden markov models,grammar checker,15738,241596,0
+LectureBank_fixed,lbfix_matched_both,93,155,1,gibbs sampling,topic modeling,145032,197266,6579
+LectureBank_fixed,lbfix_matched_both,104,171,1,computer vision,handwriting recognition,3416256,314246,8517
+LectureBank_fixed,lbfix_matched_both,104,244,1,computer vision,resnet,3416256,275306,19798
+LectureBank_fixed,lbfix_matched_both,129,17,1,activation functions,neural turing machine,289428,356,28
+LectureBank_fixed,lbfix_matched_both,129,34,1,activation functions,gradient descent,289428,1117885,64728
+LectureBank_fixed,lbfix_matched_both,129,64,1,activation functions,long short term memory networks,289428,1016,17
+LectureBank_fixed,lbfix_matched_both,129,113,1,activation functions,variational autoencoders,289428,30066,747
+LectureBank_fixed,lbfix_matched_both,129,172,1,activation functions,gated recurrent units,289428,8226,496
+LectureBank_fixed,lbfix_matched_both,143,13,1,semi supervised learning,cky parsing,2489,10,0
+LectureBank_fixed,lbfix_matched_both,143,213,1,semi supervised learning,first-order logic,2489,325516,0
+LectureBank_fixed,lbfix_matched_both,183,11,1,language modeling,dialog systems,174621,39495,1797
+LectureBank_fixed,lbfix_matched_both,202,89,1,information extraction,crawling the web,312274,31304,165
+LectureBank_fixed,lbfix_matched_both,222,85,1,markov random fields,hidden markov models,25146,15738,39
+LectureBank_fixed,lbfix_matched_both,154,74,0,monte carlo methods,variational bayes models,16970,0,0
+LectureBank_fixed,lbfix_matched_both,13,143,0,cky parsing,semi supervised learning,10,2489,0
+LectureBank_fixed,lbfix_matched_both,155,93,0,topic modeling,gibbs sampling,197266,145032,6579
+LectureBank_fixed,lbfix_matched_both,85,222,0,hidden markov models,markov random fields,15738,25146,39
+LectureBank_fixed,lbfix_matched_both,34,129,0,gradient descent,activation functions,1117885,289428,64728
+LectureBank_fixed,lbfix_matched_both,201,85,0,grammar checker,hidden markov models,241596,15738,0
+LectureBank_fixed,lbfix_matched_both,64,34,0,long short term memory networks,gradient descent,1016,1117885,122
+LectureBank_fixed,lbfix_matched_both,171,104,0,handwriting recognition,computer vision,314246,3416256,8517
+LectureBank_fixed,lbfix_matched_both,64,129,0,long short term memory networks,activation functions,1016,289428,17
+LectureBank_fixed,lbfix_matched_both,89,202,0,crawling the web,information extraction,31304,312274,165
+LectureBank_fixed,lbfix_matched_both,244,104,0,resnet,computer vision,275306,3416256,19798
+LectureBank_fixed,lbfix_matched_both,85,18,0,hidden markov models,graph theory,15738,852867,177
+LectureBank_fixed,lbfix_matched_both,13,7,0,cky parsing,shallow parsing,10,11649,0
+LectureBank_fixed,lbfix_matched_both,129,183,0,activation functions,language modeling,289428,174621,2319
+LectureBank_fixed,lbfix_matched_both,104,18,0,computer vision,graph theory,3416256,852867,7123
+LectureBank_fixed,lbfix_matched_both,160,18,0,lexicography,graph theory,234355,852867,220
+LectureBank_fixed,lbfix_matched_both,17,175,0,neural turing machine,speech synthesis,356,371690,0
+LectureBank_fixed,lbfix_matched_both,175,113,0,speech synthesis,variational autoencoders,371690,30066,318
+LectureBank_fixed,lbfix_matched_both,165,112,0,recommendation system,k-nn,276412,9366,68
+LectureBank_fixed,lbfix_matched_both,202,165,0,information extraction,recommendation system,312274,276412,1266
+LectureBank_fixed,lbfix_matched_both,183,201,0,language modeling,grammar checker,174621,241596,132
+LectureBank_fixed,lbfix_matched_both,141,112,0,kernel function,k-nn,333945,9366,236
+LectureBank_fixed,lbfix_matched_both,8,155,0,harmonic functions,topic modeling,126894,197266,0
+LectureBank_fixed,lbfix_matched_both,11,21,0,dialog systems,greedy algorithms,39495,65432,3
+LectureBank_fixed,lbfix_matched_both,7,56,0,shallow parsing,paraphrasing,11649,3040466,320
+LectureBank_fixed,lbfix_matched_both,201,213,0,grammar checker,first-order logic,241596,325516,15
+LectureBank_fixed,lbfix_matched_both,21,1,0,greedy algorithms,spectral methods,65432,67762,132
+LectureBank_fixed,lbfix_matched_both,160,104,0,lexicography,computer vision,234355,3416256,94
+LectureBank_fixed,lbfix_matched_both,74,11,0,variational bayes models,dialog systems,0,39495,0
+LectureBank_fixed,lbfix_matched_both,93,183,0,gibbs sampling,language modeling,145032,174621,685
+LectureBank_fixed,lbfix_matched_both,215,151,0,support vector machines,linear programming,303977,731284,2588
+LectureBank_fixed,lbfix_matched_both,148,21,0,logistic regression,greedy algorithms,3257724,65432,360
+LectureBank_fixed,lbfix_matched_both,3,41,1,markov decision processes,q learning,54470,24900,350
+LectureBank_fixed,lbfix_matched_both,10,66,1,semi-supervised learning,reinforcement learning,176682,1721403,29378
+LectureBank_fixed,lbfix_matched_both,10,79,1,semi-supervised learning,seq2seq,176682,92195,669
+LectureBank_fixed,lbfix_matched_both,10,170,1,semi-supervised learning,neural networks,176682,7633651,73441
+LectureBank_fixed,lbfix_matched_both,16,0,1,matrix multiplication,structured prediction,709849,45481,118
+LectureBank_fixed,lbfix_matched_both,16,3,1,matrix multiplication,markov decision processes,709849,54470,83
+LectureBank_fixed,lbfix_matched_both,16,12,1,matrix multiplication,event detection,709849,151429,102
+LectureBank_fixed,lbfix_matched_both,16,26,1,matrix multiplication,structured learning,709849,124114,56
+LectureBank_fixed,lbfix_matched_both,16,41,1,matrix multiplication,q learning,709849,24900,21
+LectureBank_fixed,lbfix_matched_both,16,58,1,matrix multiplication,multi-modal learning,709849,9443,0
+LectureBank_fixed,lbfix_matched_both,16,79,1,matrix multiplication,seq2seq,709849,92195,648
+LectureBank_fixed,lbfix_matched_both,16,115,1,matrix multiplication,normalization,709849,8092640,38186
+LectureBank_fixed,lbfix_matched_both,16,122,1,matrix multiplication,backpropagation,709849,585259,13734
+LectureBank_fixed,lbfix_matched_both,16,133,1,matrix multiplication,highway networks,709849,20737,49
+LectureBank_fixed,lbfix_matched_both,16,191,1,matrix multiplication,dynamic programming,709849,869242,14592
+LectureBank_fixed,lbfix_matched_both,16,216,1,matrix multiplication,linear regression,709849,3289334,11118
+LectureBank_fixed,lbfix_matched_both,26,128,1,structured learning,search engines,124114,17433423,519
+LectureBank_fixed,lbfix_matched_both,26,168,1,structured learning,context free grammars,124114,20005,3
+LectureBank_fixed,lbfix_matched_both,28,12,1,lexical semantics,event detection,64994,151429,76
+LectureBank_fixed,lbfix_matched_both,28,168,1,lexical semantics,context free grammars,64994,20005,24
+LectureBank_fixed,lbfix_matched_both,38,125,1,toolkits for information retrieval,search engine indexing,2,32770,0
+LectureBank_fixed,lbfix_matched_both,38,128,1,toolkits for information retrieval,search engines,2,17433423,0
+LectureBank_fixed,lbfix_matched_both,66,41,1,reinforcement learning,q learning,1721403,24900,25598
+LectureBank_fixed,lbfix_matched_both,79,130,1,seq2seq,machine translation,92195,1415958,25218
+LectureBank_fixed,lbfix_matched_both,88,10,1,generative and discriminative models,semi-supervised learning,3114,176682,233
+LectureBank_fixed,lbfix_matched_both,122,79,1,backpropagation,seq2seq,585259,92195,1465
+LectureBank_fixed,lbfix_matched_both,122,133,1,backpropagation,highway networks,585259,20737,405
+LectureBank_fixed,lbfix_matched_both,122,238,1,backpropagation,autoencoders,585259,262408,31159
+LectureBank_fixed,lbfix_matched_both,128,125,1,search engines,search engine indexing,17433423,32770,72548
+LectureBank_fixed,lbfix_matched_both,170,238,1,neural networks,autoencoders,7633651,262408,252920
+LectureBank_fixed,lbfix_matched_both,128,26,0,search engines,structured learning,17433423,124114,519
+LectureBank_fixed,lbfix_matched_both,168,26,0,context free grammars,structured learning,20005,124114,3
+LectureBank_fixed,lbfix_matched_both,168,28,0,context free grammars,lexical semantics,20005,64994,24
+LectureBank_fixed,lbfix_matched_both,125,38,0,search engine indexing,toolkits for information retrieval,32770,2,0
+LectureBank_fixed,lbfix_matched_both,58,16,0,multi-modal learning,matrix multiplication,9443,709849,0
+LectureBank_fixed,lbfix_matched_both,128,38,0,search engines,toolkits for information retrieval,17433423,2,0
+LectureBank_fixed,lbfix_matched_both,0,16,0,structured prediction,matrix multiplication,45481,709849,118
+LectureBank_fixed,lbfix_matched_both,133,16,0,highway networks,matrix multiplication,20737,709849,49
+LectureBank_fixed,lbfix_matched_both,238,170,0,autoencoders,neural networks,262408,7633651,252920
+LectureBank_fixed,lbfix_matched_both,41,3,0,q learning,markov decision processes,24900,54470,350
+LectureBank_fixed,lbfix_matched_both,0,122,0,structured prediction,backpropagation,45481,585259,946
+LectureBank_fixed,lbfix_matched_both,125,12,0,search engine indexing,event detection,32770,151429,0
+LectureBank_fixed,lbfix_matched_both,58,108,0,multi-modal learning,random walks,9443,439091,26
+LectureBank_fixed,lbfix_matched_both,3,58,0,markov decision processes,multi-modal learning,54470,9443,4
+LectureBank_fixed,lbfix_matched_both,83,79,0,decision trees,seq2seq,800705,92195,181
+LectureBank_fixed,lbfix_matched_both,66,24,0,reinforcement learning,genetic algorithms,1721403,634894,32530
+LectureBank_fixed,lbfix_matched_both,79,48,0,seq2seq,facial recognition systems,92195,114463,1
+LectureBank_fixed,lbfix_matched_both,169,30,0,probabilistic context free grammars,bias-variance,736,52447,0
+LectureBank_fixed,lbfix_matched_both,87,0,0,tokenization,structured prediction,928545,45481,132
+LectureBank_fixed,lbfix_matched_both,12,16,0,event detection,matrix multiplication,151429,709849,102
+LectureBank_fixed,lbfix_matched_both,12,48,0,event detection,facial recognition systems,151429,114463,22
+LectureBank_fixed,lbfix_matched_both,115,0,0,normalization,structured prediction,8092640,45481,1807
+LectureBank_fixed,lbfix_matched_both,178,169,0,phonetics,probabilistic context free grammars,1216126,736,1
+LectureBank_fixed,lbfix_matched_both,166,12,0,edit distance,event detection,255159,151429,138
+LectureBank_fixed,lbfix_matched_both,133,60,0,highway networks,chat bots,20737,251908,0
+LectureBank_fixed,lbfix_matched_both,48,125,0,facial recognition systems,search engine indexing,114463,32770,0
+LectureBank_fixed,lbfix_matched_both,23,66,0,context sensitive grammar,reinforcement learning,2673,1721403,19
+LectureBank_fixed,lbfix_matched_both,178,60,0,phonetics,chat bots,1216126,251908,73
+LectureBank_fixed,lbfix_matched_both,62,24,0,multi-task learning,genetic algorithms,116418,634894,341
+LectureBank_fixed,lbfix_matched_both,133,108,0,highway networks,random walks,20737,439091,20
+LectureBank_fixed,lbfix_matched_both,58,217,0,multi-modal learning,knowledge representation,9443,381214,16
