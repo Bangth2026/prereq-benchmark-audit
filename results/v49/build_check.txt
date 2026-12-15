@@ -1,0 +1,6 @@
+Qwen2.5-7B-Instruct Q4_K_M, prompt p0: v48 build vs llama.cpp b12651 win-cpu-x64 (ggml-cpu-haswell, x64 emulation on ARM64; llama-cpp-python 0.3.38)
+overlapping pairs: 300 (v48 file: 300, new file: 1885)
+Spearman rho: 0.9974
+max |diff|: 0.2277; mean |diff|: 0.0076; median |diff|: 0.00000
+pairs with |diff| > 0.02: 31; > 0.05: 13
+same side of 0.5: 0.9967 (299/300)

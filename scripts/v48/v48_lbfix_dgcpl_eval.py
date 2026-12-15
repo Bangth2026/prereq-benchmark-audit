@@ -7,7 +7,7 @@ sys.path.insert(0, os.environ.get("PAIRAUDIT", os.path.dirname(os.path.dirname(o
 from pairaudit import two_way_bootstrap
 R = os.environ.get("AUDIT_WORK", ".")
 P = {}
-for f in glob.glob(f"{R}/runs_cpu/lbfix_k*_s*.csv"):
+for f in glob.glob(os.path.join(os.environ.get("DGCPL_LBFIX_DIR", f"{R}/results/v48/dgcpl_cpu_lbfix"), "lbfix_k*_s*.csv")):
     k = int(f.split("_k")[1].split("_")[0]); s = int(f.split("_s")[-1][:-4]); P.setdefault(k, []).append(pd.read_csv(f))
 D = []
 for k, L in sorted(P.items()):

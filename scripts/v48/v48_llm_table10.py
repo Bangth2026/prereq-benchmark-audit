@@ -22,7 +22,8 @@ print("\n".join(rows))
 reg = json.load(open(f"{R}/results/v47/llm_scores.json")); regfx = json.load(open(f"{R}/results/v47/llm_lbfix_scores.json"))
 regs = {(ds, a, b): s / reg["scale"] for ds, L in reg["scores"].items() for a, b, s in L}
 for a, b, s in regfx["scores"]: regs.setdefault(("LectureBank", a, b), s / regfx["scale"])
-for f in sorted(glob.glob(f"{D}/out_qwen_p0*.jsonl")):
+# 300-pair build/template checks: the current run and the superseded-build runs kept in superseded_builds/
+for f in [f"{D}/out_qwen_p0.jsonl"] + sorted(glob.glob(f"{D}/superseded_builds/out_qwen_p0*.jsonl")):
     X = [json.loads(l) for l in open(f)]
     k = [(d["ds"], d["a"], d["b"]) for d in X if (d["ds"], d["a"], d["b"]) in regs]
     p = {(d["ds"], d["a"], d["b"]): d["p"] for d in X}

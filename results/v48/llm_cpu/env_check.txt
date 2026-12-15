@@ -1,0 +1,2 @@
+pairs compared: 20; max |difference| = 0.1139; mean = 0.0111
+WARNING: scores differ from v48 by more than 0.02; report the llama-cpp-python version before going on

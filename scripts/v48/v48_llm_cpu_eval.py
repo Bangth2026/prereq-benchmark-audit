@@ -15,10 +15,16 @@ regs = {}
 for ds, L in reg["scores"].items():
     for a, b, s in L: regs[(ds, a, b)] = s / reg["scale"]
 for a, b, s in regfx["scores"]: regs[("LectureBank_fixed", a, b)] = s / regfx["scale"]
+# Score files are named explicitly (not globbed): scores from superseded llama.cpp builds are kept in
+# results/v48/llm_cpu/superseded_builds/ and must not enter Table S10. Override with LLM_FILES=a.jsonl,b.jsonl.
+FILES = os.environ.get("LLM_FILES", "out_qwen_p0.jsonl,out_qwen_p1.jsonl,out_qwen_p2.jsonl,out_olmo_p0.jsonl").split(",")
 V = {}
-for f in glob.glob(f"{D}/out_*.jsonl"):
-    for l in open(f):
-        d = json.loads(l); V.setdefault(f"{d['model']}_{d['variant']}", {})[(d["ds"], d["a"], d["b"])] = d["p"]
+for fn in FILES:
+    for l in open(f"{D}/{fn}"):
+        d = json.loads(l); key = (d["ds"], d["a"], d["b"]); var = V.setdefault(f"{d['model']}_{d['variant']}", {})
+        if key in var and abs(var[key] - d["p"]) > 1e-9:
+            sys.exit(f"conflicting scores for {key} in {fn}: remove duplicate score files")
+        var[key] = d["p"]
 B = pd.read_csv(f"{R}/results/v48/baselines_released.csv")
 bert = {(r.benchmark, r.c1, r.c2): r.bert_dir for r in B[B.setting == "both_unseen"].itertuples()}
 mp = pd.read_csv(f"{R}/results/v48/lbfix_matched_pairs.csv"); rev = set(zip(mp[mp.neg_type == "reversed"].start_concept, mp[mp.neg_type == "reversed"].end_concept))

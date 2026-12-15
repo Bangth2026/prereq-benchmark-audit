@@ -1,0 +1,376 @@
+ds,a,b,na,nb
+LectureBank,210,193,policy gradient methods,linear algebra
+LectureBank,193,182,linear algebra,tsne
+LectureBank,192,81,the ibm models,conditional probability
+LectureBank,44,193,domain adaptation,linear algebra
+LectureBank,183,201,language modeling,grammar checker
+LectureBank,91,179,predicate logic,first order logic
+LectureBank,174,146,clustering,spectral clustering
+LectureBank,189,218,query expansion,expectation maximization algorithm
+LectureBank,193,180,linear algebra,matrix factorization
+LectureBank,207,134,image retrieval,earley parsing
+LectureBank,106,134,context free grammar,earley parsing
+LectureBank,241,75,Sampling,monte carlo tree search
+LectureBank,159,109,citation networks,dual decomposition
+LectureBank,53,25,one-shot learning,transfer learning
+LectureBank,16,0,matrix multiplication,structured prediction
+LectureBank,73,65,probabilities,robotics
+LectureBank,52,73,structured sparsity,probabilities
+LectureBank,6,223,calculus,Variable Elimination
+LectureBank,193,156,linear algebra,neural machine translation
+LectureBank,3,41,markov decision processes,q learning
+LectureBank,65,73,robotics,probabilities
+LectureBank,233,32,Unsupervised learning,generative adversarial networks
+LectureBank,168,26,context free grammars,structured learning
+LectureBank,50,119,combinatory categorial grammar,bayes theorem
+LectureBank,237,75,AlphaGo,monte carlo tree search
+LectureBank,4,102,sentiment analysis,classification
+LectureBank,193,44,linear algebra,domain adaptation
+LectureBank,74,11,variational bayes models,dialog systems
+LectureBank,185,119,graphical models,bayes theorem
+LectureBank,201,213,grammar checker,first-order logic
+LectureBank,139,120,latent dirichlet allocation,capsule networks
+LectureBank,193,161,linear algebra,latent variable models
+LectureBank,208,42,loss function,prosody
+LectureBank,109,159,dual decomposition,citation networks
+LectureBank,73,225,probabilities,State Space Models
+LectureBank,193,90,linear algebra,speech recognition
+LectureBank,193,242,linear algebra,Canonical Correlation Analysis
+LectureBank,192,182,the ibm models,tsne
+LectureBank,224,239,Message Passing,"Restricted Boltzmann machine, deep belief networks"
+LectureBank,109,150,dual decomposition,expert systems
+LectureBank,63,81,inference,conditional probability
+LectureBank,134,164,earley parsing,bio text mining
+LectureBank,178,60,phonetics,chat bots
+LectureBank,36,123,entropy,imagenet
+LectureBank,73,173,probabilities,dimensionality reduction
+LectureBank,177,49,markov chain monte carlo,particle filter
+LectureBank,206,29,natural language processing intro,collaborative filtering
+LectureBank,208,137,loss function,ensemble learning
+LectureBank,99,138,bidirectional recurrent neural networks,word embedding
+LectureBank,44,164,domain adaptation,bio text mining
+LectureBank,97,187,beam search,noisy channel model
+LectureBank,193,98,linear algebra,regularization
+LectureBank,221,182,singular value decomposition,tsne
+LectureBank,133,16,highway networks,matrix multiplication
+LectureBank,34,129,gradient descent,activation functions
+LectureBank,244,104,ResNet,computer vision
+LectureBank,36,76,entropy,recursive neural network
+LectureBank,199,205,chomsky hierarchy,propositional logic
+LectureBank,129,172,activation functions,gated recurrent units
+LectureBank,15,90,automated essay scoring,speech recognition
+LectureBank,61,174,information theory,clustering
+LectureBank,158,212,penn treebank,shift-reduce parsing
+LectureBank,73,116,probabilities,recurrent neural networks
+LectureBank,14,57,a* search,search
+LectureBank,71,121,sentence simplification,text similarity
+LectureBank,134,100,earley parsing,tree adjoining grammar
+LectureBank,62,24,multi-task learning,genetic algorithms
+LectureBank,15,206,automated essay scoring,natural language processing intro
+LectureBank,102,208,classification,loss function
+LectureBank,8,155,harmonic functions,topic modeling
+LectureBank,206,144,natural language processing intro,parsing
+LectureBank,114,150,knowledge graph,expert systems
+LectureBank,129,34,activation functions,gradient descent
+LectureBank,10,79,semi-supervised learning,seq2seq
+LectureBank,199,212,chomsky hierarchy,shift-reduce parsing
+LectureBank,20,61,statistical machine translation,information theory
+LectureBank,126,127,part of speech tagging,n-gram models
+LectureBank,164,120,bio text mining,capsule networks
+LectureBank,38,128,toolkits for information retrieval,search engines
+LectureBank,48,125,facial recognition systems,search engine indexing
+LectureBank,168,28,context free grammars,lexical semantics
+LectureBank,27,176,named entity recognition,relation extraction
+LectureBank,89,202,crawling the web,information extraction
+LectureBank,206,164,natural language processing intro,bio text mining
+LectureBank,122,79,backpropagation,seq2seq
+LectureBank,58,217,multi-modal learning,knowledge representation
+LectureBank,178,169,phonetics,probabilistic context free grammars
+LectureBank,0,16,structured prediction,matrix multiplication
+LectureBank,206,190,natural language processing intro,word segmentation
+LectureBank,10,170,semi-supervised learning,neural networks
+LectureBank,36,61,entropy,information theory
+LectureBank,45,206,transliteration,natural language processing intro
+LectureBank,87,0,tokenization,structured prediction
+LectureBank,94,20,maximum likelihood estimation,statistical machine translation
+LectureBank,197,76,cross entropy,recursive neural network
+LectureBank,206,136,natural language processing intro,reading comprehension
+LectureBank,193,235,linear algebra,Mixture Models
+LectureBank,206,147,natural language processing intro,regular expressions
+LectureBank,57,14,search,a* search
+LectureBank,206,100,natural language processing intro,tree adjoining grammar
+LectureBank,16,12,matrix multiplication,event detection
+LectureBank,6,37,calculus,question answering
+LectureBank,3,58,markov decision processes,multi-modal learning
+LectureBank,11,21,dialog systems,greedy algorithms
+LectureBank,16,26,matrix multiplication,structured learning
+LectureBank,73,245,probabilities,Naive Bayes
+LectureBank,2,158,syntax,penn treebank
+LectureBank,86,242,optimization,Canonical Correlation Analysis
+LectureBank,100,180,tree adjoining grammar,matrix factorization
+LectureBank,13,143,cky parsing,semi supervised learning
+LectureBank,197,35,cross entropy,convolutional neural network
+LectureBank,16,58,matrix multiplication,multi-modal learning
+LectureBank,63,182,inference,tsne
+LectureBank,139,232,latent dirichlet allocation,Markov chains
+LectureBank,208,35,loss function,convolutional neural network
+LectureBank,134,206,earley parsing,natural language processing intro
+LectureBank,126,50,part of speech tagging,combinatory categorial grammar
+LectureBank,100,29,tree adjoining grammar,collaborative filtering
+LectureBank,81,210,conditional probability,policy gradient methods
+LectureBank,207,92,image retrieval,object detection
+LectureBank,80,53,feature learning,one-shot learning
+LectureBank,193,29,linear algebra,collaborative filtering
+LectureBank,102,95,classification,random forest
+LectureBank,182,193,tsne,linear algebra
+LectureBank,122,133,backpropagation,highway networks
+LectureBank,208,102,loss function,classification
+LectureBank,81,75,conditional probability,monte carlo tree search
+LectureBank,73,52,probabilities,structured sparsity
+LectureBank,206,209,natural language processing intro,kernels
+LectureBank,115,0,normalization,structured prediction
+LectureBank,109,218,dual decomposition,expectation maximization algorithm
+LectureBank,146,174,spectral clustering,clustering
+LectureBank,144,100,parsing,tree adjoining grammar
+LectureBank,71,167,sentence simplification,preprocessing
+LectureBank,125,12,search engine indexing,event detection
+LectureBank,139,161,latent dirichlet allocation,latent variable models
+LectureBank,73,234,probabilities,Meta-Learning
+LectureBank,16,3,matrix multiplication,markov decision processes
+LectureBank,21,1,greedy algorithms,spectral methods
+LectureBank,139,221,latent dirichlet allocation,singular value decomposition
+LectureBank,206,134,natural language processing intro,earley parsing
+LectureBank,186,184,semantic similarity,text mining
+LectureBank,102,4,classification,sentiment analysis
+LectureBank,190,193,word segmentation,linear algebra
+LectureBank,143,213,semi supervised learning,first-order logic
+LectureBank,75,237,monte carlo tree search,AlphaGo
+LectureBank,100,106,tree adjoining grammar,context free grammar
+LectureBank,179,91,first order logic,predicate logic
+LectureBank,57,65,search,robotics
+LectureBank,65,101,robotics,robotic locomotion
+LectureBank,58,108,multi-modal learning,random walks
+LectureBank,169,30,probabilistic context free grammars,bias-variance
+LectureBank,7,13,shallow parsing,cky parsing
+LectureBank,160,104,lexicography,computer vision
+LectureBank,218,184,expectation maximization algorithm,text mining
+LectureBank,121,71,text similarity,sentence simplification
+LectureBank,104,244,computer vision,ResNet
+LectureBank,119,177,bayes theorem,markov chain monte carlo
+LectureBank,65,5,robotics,planning
+LectureBank,183,11,language modeling,dialog systems
+LectureBank,35,36,convolutional neural network,entropy
+LectureBank,208,51,loss function,evaluation of information retrieval
+LectureBank,65,14,robotics,a* search
+LectureBank,200,2,dependency syntax,syntax
+LectureBank,73,119,probabilities,bayes theorem
+LectureBank,134,210,earley parsing,policy gradient methods
+LectureBank,85,201,hidden markov models,grammar checker
+LectureBank,16,122,matrix multiplication,backpropagation
+LectureBank,18,85,graph theory,hidden markov models
+LectureBank,127,126,n-gram models,part of speech tagging
+LectureBank,119,245,bayes theorem,Naive Bayes
+LectureBank,129,183,activation functions,language modeling
+LectureBank,61,20,information theory,statistical machine translation
+LectureBank,171,104,handwriting recognition,computer vision
+LectureBank,184,127,text mining,n-gram models
+LectureBank,160,18,lexicography,graph theory
+LectureBank,26,168,structured learning,context free grammars
+LectureBank,175,113,speech synthesis,variational autoencoders
+LectureBank,16,41,matrix multiplication,q learning
+LectureBank,53,61,one-shot learning,information theory
+LectureBank,63,164,inference,bio text mining
+LectureBank,16,216,matrix multiplication,linear regression
+LectureBank,85,175,hidden markov models,speech synthesis
+LectureBank,127,184,n-gram models,text mining
+LectureBank,197,208,cross entropy,loss function
+LectureBank,80,25,feature learning,transfer learning
+LectureBank,234,73,Meta-Learning,probabilities
+LectureBank,93,155,gibbs sampling,topic modeling
+LectureBank,81,192,conditional probability,the ibm models
+LectureBank,119,50,bayes theorem,combinatory categorial grammar
+LectureBank,245,119,Naive Bayes,bayes theorem
+LectureBank,34,172,gradient descent,gated recurrent units
+LectureBank,161,139,latent variable models,latent dirichlet allocation
+LectureBank,119,185,bayes theorem,graphical models
+LectureBank,5,110,planning,constraint satisfaction
+LectureBank,119,159,bayes theorem,citation networks
+LectureBank,185,150,graphical models,expert systems
+LectureBank,29,193,collaborative filtering,linear algebra
+LectureBank,13,7,cky parsing,shallow parsing
+LectureBank,34,64,gradient descent,long short term memory networks
+LectureBank,16,79,matrix multiplication,seq2seq
+LectureBank,190,81,word segmentation,conditional probability
+LectureBank,199,71,chomsky hierarchy,sentence simplification
+LectureBank,78,14,informed search,a* search
+LectureBank,119,150,bayes theorem,expert systems
+LectureBank,64,129,long short term memory networks,activation functions
+LectureBank,149,114,data structures and algorithms,knowledge graph
+LectureBank,167,71,preprocessing,sentence simplification
+LectureBank,162,206,text generation,natural language processing intro
+LectureBank,206,45,natural language processing intro,transliteration
+LectureBank,121,153,text similarity,information retrieval
+LectureBank,81,211,conditional probability,latent semantic indexing
+LectureBank,2,212,syntax,shift-reduce parsing
+LectureBank,104,18,computer vision,graph theory
+LectureBank,127,189,n-gram models,query expansion
+LectureBank,208,138,loss function,word embedding
+LectureBank,143,13,semi supervised learning,cky parsing
+LectureBank,83,79,decision trees,seq2seq
+LectureBank,65,57,robotics,search
+LectureBank,201,85,grammar checker,hidden markov models
+LectureBank,153,121,information retrieval,text similarity
+LectureBank,92,207,object detection,image retrieval
+LectureBank,38,125,toolkits for information retrieval,search engine indexing
+LectureBank,97,196,beam search,semantic role labeling
+LectureBank,74,154,variational bayes models,monte carlo methods
+LectureBank,36,35,entropy,convolutional neural network
+LectureBank,193,86,linear algebra,optimization
+LectureBank,119,49,bayes theorem,particle filter
+LectureBank,137,25,ensemble learning,transfer learning
+LectureBank,16,133,matrix multiplication,highway networks
+LectureBank,53,80,one-shot learning,feature learning
+LectureBank,206,22,natural language processing intro,parts of speech
+LectureBank,128,125,search engines,search engine indexing
+LectureBank,193,107,linear algebra,radial basis function network
+LectureBank,79,48,seq2seq,facial recognition systems
+LectureBank,64,34,long short term memory networks,gradient descent
+LectureBank,180,29,matrix factorization,collaborative filtering
+LectureBank,12,16,event detection,matrix multiplication
+LectureBank,225,73,State Space Models,probabilities
+LectureBank,90,190,speech recognition,word segmentation
+LectureBank,29,206,collaborative filtering,natural language processing intro
+LectureBank,116,73,recurrent neural networks,probabilities
+LectureBank,211,81,latent semantic indexing,conditional probability
+LectureBank,206,106,natural language processing intro,context free grammar
+LectureBank,75,210,monte carlo tree search,policy gradient methods
+LectureBank,212,199,shift-reduce parsing,chomsky hierarchy
+LectureBank,2,200,syntax,dependency syntax
+LectureBank,239,224,"Restricted Boltzmann machine, deep belief networks",Message Passing
+LectureBank,144,134,parsing,earley parsing
+LectureBank,192,156,the ibm models,neural machine translation
+LectureBank,166,12,edit distance,event detection
+LectureBank,90,193,speech recognition,linear algebra
+LectureBank,34,113,gradient descent,variational autoencoders
+LectureBank,81,190,conditional probability,word segmentation
+LectureBank,186,73,semantic similarity,probabilities
+LectureBank,193,136,linear algebra,reading comprehension
+LectureBank,35,208,convolutional neural network,loss function
+LectureBank,222,85,Markov Random Fields,hidden markov models
+LectureBank,90,221,speech recognition,singular value decomposition
+LectureBank,32,150,generative adversarial networks,expert systems
+LectureBank,73,186,probabilities,semantic similarity
+LectureBank,29,134,collaborative filtering,earley parsing
+LectureBank,128,26,search engines,structured learning
+LectureBank,159,185,citation networks,graphical models
+LectureBank,208,145,loss function,convolutional neural networks
+LectureBank,73,57,probabilities,search
+LectureBank,193,210,linear algebra,policy gradient methods
+LectureBank,14,78,a* search,informed search
+LectureBank,66,41,reinforcement learning,q learning
+LectureBank,93,183,gibbs sampling,language modeling
+LectureBank,50,96,combinatory categorial grammar,wordnet
+LectureBank,154,74,monte carlo methods,variational bayes models
+LectureBank,133,108,highway networks,random walks
+LectureBank,76,194,recursive neural network,autonomous cars
+LectureBank,155,93,topic modeling,gibbs sampling
+LectureBank,202,89,information extraction,crawling the web
+LectureBank,85,18,hidden markov models,graph theory
+LectureBank,170,238,neural networks,Autoencoders
+LectureBank,129,17,activation functions,neural turing machine
+LectureBank,57,73,search,probabilities
+LectureBank,6,240,calculus,Principal Component Analysis
+LectureBank,133,60,highway networks,chat bots
+LectureBank,85,222,hidden markov models,Markov Random Fields
+LectureBank,51,208,evaluation of information retrieval,loss function
+LectureBank,150,185,expert systems,graphical models
+LectureBank,73,228,probabilities,Dirichlet Processes
+LectureBank,88,10,generative and discriminative models,semi-supervised learning
+LectureBank,123,53,imagenet,one-shot learning
+LectureBank,85,93,hidden markov models,gibbs sampling
+LectureBank,98,193,regularization,linear algebra
+LectureBank,81,90,conditional probability,speech recognition
+LectureBank,199,158,chomsky hierarchy,penn treebank
+LectureBank,128,38,search engines,toolkits for information retrieval
+LectureBank,205,25,propositional logic,transfer learning
+LectureBank,36,99,entropy,bidirectional recurrent neural networks
+LectureBank,0,122,structured prediction,backpropagation
+LectureBank,7,56,shallow parsing,paraphrasing
+LectureBank,242,193,Canonical Correlation Analysis,linear algebra
+LectureBank,12,48,event detection,facial recognition systems
+LectureBank,182,221,tsne,singular value decomposition
+LectureBank,26,128,structured learning,search engines
+LectureBank,61,95,information theory,random forest
+LectureBank,66,24,reinforcement learning,genetic algorithms
+LectureBank,119,218,bayes theorem,expectation maximization algorithm
+LectureBank,41,3,q learning,markov decision processes
+LectureBank,215,151,support vector machines,linear programming
+LectureBank,17,175,neural turing machine,speech synthesis
+LectureBank,61,53,information theory,one-shot learning
+LectureBank,23,66,context sensitive grammar,reinforcement learning
+LectureBank,211,45,latent semantic indexing,transliteration
+LectureBank,36,197,entropy,cross entropy
+LectureBank,202,165,information extraction,recommendation system
+LectureBank,173,73,dimensionality reduction,probabilities
+LectureBank,193,232,linear algebra,Markov chains
+LectureBank,185,159,graphical models,citation networks
+LectureBank,10,66,semi-supervised learning,reinforcement learning
+LectureBank,28,168,lexical semantics,context free grammars
+LectureBank,75,241,monte carlo tree search,Sampling
+LectureBank,104,171,computer vision,handwriting recognition
+LectureBank,208,197,loss function,cross entropy
+LectureBank,238,170,Autoencoders,neural networks
+LectureBank,193,221,linear algebra,singular value decomposition
+LectureBank,165,112,recommendation system,k-nn
+LectureBank,49,177,particle filter,markov chain monte carlo
+LectureBank,119,196,bayes theorem,semantic role labeling
+LectureBank,232,139,Markov chains,latent dirichlet allocation
+LectureBank,32,233,generative adversarial networks,Unsupervised learning
+LectureBank,145,208,convolutional neural networks,loss function
+LectureBank,119,187,bayes theorem,noisy channel model
+LectureBank,81,63,conditional probability,inference
+LectureBank,156,44,neural machine translation,domain adaptation
+LectureBank,125,38,search engine indexing,toolkits for information retrieval
+LectureBank,197,99,cross entropy,bidirectional recurrent neural networks
+LectureBank,100,206,tree adjoining grammar,natural language processing intro
+LectureBank,100,190,tree adjoining grammar,word segmentation
+LectureBank,129,113,activation functions,variational autoencoders
+LectureBank,114,189,knowledge graph,query expansion
+LectureBank,101,65,robotic locomotion,robotics
+LectureBank,193,192,linear algebra,the ibm models
+LectureBank,148,21,logistic regression,greedy algorithms
+LectureBank,14,65,a* search,robotics
+LectureBank,122,238,backpropagation,Autoencoders
+LectureBank,25,53,transfer learning,one-shot learning
+LectureBank,5,65,planning,robotics
+LectureBank,16,191,matrix multiplication,dynamic programming
+LectureBank,193,139,linear algebra,latent dirichlet allocation
+LectureBank,190,206,word segmentation,natural language processing intro
+LectureBank,79,130,seq2seq,machine translation
+LectureBank,57,78,search,informed search
+LectureBank,86,107,optimization,radial basis function network
+LectureBank,28,12,lexical semantics,event detection
+LectureBank,206,105,natural language processing intro,stemming
+LectureBank,209,206,kernels,natural language processing intro
+LectureBank,210,15,policy gradient methods,automated essay scoring
+LectureBank,232,193,Markov chains,linear algebra
+LectureBank,58,16,multi-modal learning,matrix multiplication
+LectureBank,235,193,Mixture Models,linear algebra
+LectureBank,206,162,natural language processing intro,text generation
+LectureBank,22,206,parts of speech,natural language processing intro
+LectureBank,95,102,random forest,classification
+LectureBank,153,51,information retrieval,evaluation of information retrieval
+LectureBank,16,115,matrix multiplication,normalization
+LectureBank,51,153,evaluation of information retrieval,information retrieval
+LectureBank,109,173,dual decomposition,dimensionality reduction
+LectureBank,141,112,kernel function,k-nn
+LectureBank,81,139,conditional probability,latent dirichlet allocation
+LectureBank,137,35,ensemble learning,convolutional neural network
+LectureBank,109,185,dual decomposition,graphical models
+LectureBank,187,119,noisy channel model,bayes theorem
+LectureBank,106,100,context free grammar,tree adjoining grammar
+LectureBank,206,15,natural language processing intro,automated essay scoring
+LectureBank,193,120,linear algebra,capsule networks
+LectureBank,73,233,probabilities,Unsupervised learning
+LectureBank,129,64,activation functions,long short term memory networks
+LectureBank,223,6,Variable Elimination,calculus

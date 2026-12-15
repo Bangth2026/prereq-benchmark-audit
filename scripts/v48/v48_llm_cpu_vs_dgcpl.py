@@ -6,7 +6,7 @@ sys.path.insert(0, os.environ.get("PAIRAUDIT", "/home/claude/prereq-benchmark-au
 from pairaudit import two_way_bootstrap
 R = os.environ.get("AUDIT_WORK", "."); Dd = os.environ.get("LLM_DIR", f"{R}/results/v48/llm_cpu")
 P = {}
-for f in glob.glob(f"{R}/runs_cpu/lbfix_k*_s*.csv"):
+for f in glob.glob(os.path.join(os.environ.get("DGCPL_LBFIX_DIR", f"{R}/results/v48/dgcpl_cpu_lbfix"), "lbfix_k*_s*.csv")):
     k = int(f.split("_k")[1].split("_")[0]); P.setdefault(k, []).append(pd.read_csv(f))
 D = []
 for k, L in sorted(P.items()):
@@ -15,8 +15,9 @@ D = pd.concat(D).rename(columns={"c1": "a", "c2": "b"})
 S = pd.read_csv(f"{Dd}/pair_sets.csv"); S = S[S.set == "lbfix_both"][["a", "b"]]
 M = D.merge(S, on=["a", "b"])
 V = {}
-for f in glob.glob(f"{Dd}/out_*.jsonl"):
-    for l in open(f):
+FILES = os.environ.get("LLM_FILES", "out_qwen_p0.jsonl,out_qwen_p1.jsonl,out_qwen_p2.jsonl,out_olmo_p0.jsonl").split(",")  # explicit: see v48_llm_cpu_eval.py
+for fn in FILES:
+    for l in open(f"{Dd}/{fn}"):
         x = json.loads(l)
         if x["ds"] == "LectureBank": V.setdefault(f"{x['model']}_{x['variant']}", {})[(x["a"], x["b"])] = x["p"]
 cols = ["DGCPL"]
