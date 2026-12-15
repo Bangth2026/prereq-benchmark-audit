@@ -1,8 +1,8 @@
 4659178ec3538e9c96bb0a58b0e2ca0c5d664dda9f1bb9e2d208eb002f3a5e0c  ./.gitignore
-42bd30a77366b82baf2da7e509f6c841c6d7e1b35297842eec8a549c1d5a07d8  ./.zenodo.json
-205d1887c393654eeeccbc7d823cb5108f9395cd89ff69933ee01848cfc50ebc  ./CITATION.cff
+8332de87d955274a9a4e040b401f929e410c20714dcad543fdfb29d869fc6513  ./.zenodo.json
+bc91928a9f826736632220c067c88becb4f730b708623a75bfb642fed9a823ef  ./CITATION.cff
 eb3faa5a3ec7af42315e275290502b48de5f818ce57f09b54856eb92a3b4ef91  ./LICENSE
-77bb24d2ffdcb1602ef0e7ddfa5b1d88916cb384df20836be037ac2c7488a968  ./README.md
+ffa4be9364527e6c1ee4a4176b20e6659a2e54f6fab9241a2d1ab6f2c922939f  ./README.md
 96bfd025f46a51ee95bdeb54dd435b8e0e813a6d08dfc9161dc2cd0308cb18c5  ./data/LectureBank_corrected_matched_pairs.csv
 0f0488ca656b9c2408cdf365309284ce256e0ecf34c504c85b91ada8aff78858  ./data/LectureBank_corrected_pairs.csv
 27335a4c205f2fd9a71eb36eaa85f5d1c8a936cda105daa47452df80ee4568ce  ./data/cpl-cd-splits-corrected/LectureBank/fold0/test.csv
@@ -192,7 +192,8 @@ ab26ce6c6511e0a4e28e9f42d250e64399e5b5e78fbe805d3d6b7b5d7aa7c18a  ./data/sensiti
 d6aeb9a5c36c4a6ca1e475520a294c985c234583c05fc299c2a214a11b23389f  ./docs/OSF_preregistration_zrhn6.md
 74a46db39d034f5028f28622ad0ce2f9931a780bef97297528c398932bab76a8  ./docs/analysis_history.md
 75f446f6250b2769147db3b29027c88fd4daea2486d064b870b39625bc9b0162  ./docs/revision_log_1.4.0.md
-288d9c919e44bf1e7adcb5fc653802c2fcf90c510bee4fbae2ae4966b87259d1  ./docs/revision_log_1.5.0.md
+2e9687272cc204e6704feaa24099bfc05c53f14b17d64925b77468db088ea4fb  ./docs/revision_log_1.5.0.md
+3ba84ad690a6f47897285c2194fa40e3128bd6a607295288127918f2d3ef9fcc  ./docs/revision_log_1.5.1.md
 d251c496e9d391d5598a6c71a767ba42dbbd2ab4b656f198ce817c27dba0a811  ./docs/v48_revision_log.md
 f8f63e2eafe933c79bbd6b0745c55c8152352ae8579671d165783c860303adab  ./figures/Fig1.pdf
 37a00148a0a6635bbd63e262ac927d7c0fae561a612d759c4aa8f849779837b7  ./figures/Fig1.png
@@ -320,6 +321,9 @@ ffa83260b56fe3adf2b6aef4321924ff3c13ab62b6c5ebf85cc6d1c5f62e9621  ./results/v51/
 0bd5cac86951e2b55e7e5771a56a088b5570a758ef03c7e5a8f9659be4600050  ./results/v52/prereq_sentences.csv
 aa3a775809c2e8b88dc3554852af7d0bd1797ad95a41e2067270974ef6b11228  ./results/v52/verbatim_cache.json
 0250a1dcb6e9f8dc586f72648d7d3ba261c03bdc7be0c45c3ce05d92ff57e398  ./results/v52/verbatim_check.json
+b701790aa23b06e7630264955675161d288f17dd7902fb4b2e44c5b1b2bb784a  ./results/v53/conlearn_baselines.jsonl
+58369ed8ac2edbdd69a3adebfcae13b418a50187096081dc936d4913adeea95c  ./results/v53/conlearn_eval.json
+a99ea3720e7992e339ae3601d41e8b1bacc486f73058a5b6fea51ecbd06d1a9f  ./results/v53/conlearn_results.jsonl
 86be0878feb49f29bccd3e626be5edb69104b3ef715e74dbe66dbb198cc59c0a  ./run_qwen_v49.ps1
 0e34d2d58bf20fc648119470051eff9580e95edac89fd506a37a86261a61afdc  ./scripts/v46/dgcpl_kaggle.py
 5418db431c00c1a06ef00be261346dda4e9ed9b30ede8ed83ebe77388e6f6d81  ./scripts/v46/sum2.py
@@ -375,4 +379,5 @@ aef865e36c4a2ee626f9be77e10d614c59adda2bce0c4f37fbc25b7b7a4623d8  ./scripts/v51/
 5293bbedae0b8e448ac964bac835be60bc049da5fc3b76f875c389d2bb9e8fcd  ./scripts/v51/v51_corpus_check.py
 fb6f77e97b97bb1b603a3153db47a1d0f1f6f17b76cb82d8c07fbfbaf84cf524  ./scripts/v51/v51_corpus_counts.py
 b36532a108dbe1ea4d0eb96a8aba82ee3e57ecd54b1c3320f70db0670fb38eff  ./scripts/v52/v52_verbatim_check.py
+9d4481ae428eb7bce8a7f154162a665f5e1409f1abe067ad81d3aa066f012189  ./scripts/v53/v53_conlearn_eval.py
 98882dc195de9a479e5069e559ec5b5995324cd9be20a0376553ab340e329f82  ./tests/test_pairaudit.py

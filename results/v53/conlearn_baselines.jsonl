@@ -1,0 +1,12 @@
+{"dataset": "DSA", "mode": "M2", "seed": 2021, "bert_dir_auc": 0.7526824831068537, "label_count_auc": 0.730872998193114, "n": 1206}
+{"dataset": "DSA", "mode": "M2", "seed": 1, "bert_dir_auc": 0.7284999133684811, "label_count_auc": 0.7221031038835672, "n": 1206}
+{"dataset": "DSA", "mode": "M2", "seed": 2, "bert_dir_auc": 0.7452197965396896, "label_count_auc": 0.7186022623202395, "n": 1206}
+{"dataset": "DSA", "mode": "M3", "seed": 2021, "bert_dir_auc": 0.8089030377991416, "label_count_auc": 0.6634925319990256, "n": 1386}
+{"dataset": "DSA", "mode": "M3", "seed": 1, "bert_dir_auc": 0.8066612319859073, "label_count_auc": 0.6647832686793727, "n": 1386}
+{"dataset": "DSA", "mode": "M3", "seed": 2, "bert_dir_auc": 0.8135506268623152, "label_count_auc": 0.6710026986001012, "n": 1386}
+{"dataset": "ML", "mode": "M2", "seed": 2021, "bert_dir_auc": 0.7939153109070951, "label_count_auc": 0.7257414941828709, "n": 4542}
+{"dataset": "ML", "mode": "M2", "seed": 1, "bert_dir_auc": 0.7985327170974909, "label_count_auc": 0.7244466659919134, "n": 4542}
+{"dataset": "ML", "mode": "M2", "seed": 2, "bert_dir_auc": 0.7955792174840196, "label_count_auc": 0.7286270458547175, "n": 4542}
+{"dataset": "ML", "mode": "M3", "seed": 2021, "bert_dir_auc": 0.8106211045706372, "label_count_auc": 0.5267846476800554, "n": 4560}
+{"dataset": "ML", "mode": "M3", "seed": 1, "bert_dir_auc": 0.8127053756925207, "label_count_auc": 0.5291263417590027, "n": 4560}
+{"dataset": "ML", "mode": "M3", "seed": 2, "bert_dir_auc": 0.8069829899584489, "label_count_auc": 0.5287502164127424, "n": 4560}
