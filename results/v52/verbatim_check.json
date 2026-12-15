@@ -1,0 +1,285 @@
+{
+ "index": "v4_olmo-mix-1124_llama",
+ "family_A": {
+  "University_Course concepts_index.csv @0": [
+   0,
+   false
+  ],
+  "University_Course concepts_index.csv @50": [
+   0,
+   false
+  ],
+  "University_Course concepts_index.csv @100": [
+   0,
+   false
+  ],
+  "LectureBank concepts_index.csv @0": [
+   0,
+   false
+  ],
+  "LectureBank concepts_index.csv @50": [
+   0,
+   false
+  ],
+  "LectureBank concepts_index.csv @100": [
+   0,
+   false
+  ],
+  "MOOC concepts_index.csv @0": [
+   0,
+   false
+  ],
+  "MOOC concepts_index.csv @50": [
+   0,
+   false
+  ],
+  "MOOC concepts_index.csv @100": [
+   0,
+   false
+  ],
+  "LectureBank 208topics.csv @0": [
+   0,
+   false
+  ],
+  "LectureBank 208topics.csv @50": [
+   0,
+   false
+  ],
+  "LectureBank 208topics.csv @100": [
+   0,
+   false
+  ],
+  "control: MIT licence": [
+   124,
+   false
+  ]
+ },
+ "family_B": {
+  "University_Course UC_data.csv @0": [
+   0,
+   false
+  ],
+  "University_Course UC_data.csv @100": [
+   0,
+   false
+  ],
+  "University_Course UC_data.csv @200": [
+   0,
+   false
+  ],
+  "LectureBank LectureBank_data.csv @0": [
+   0,
+   false
+  ],
+  "LectureBank LectureBank_data.csv @100": [
+   0,
+   false
+  ],
+  "LectureBank LectureBank_data.csv @200": [
+   0,
+   false
+  ],
+  "MOOC MOOC_data.csv @0": [
+   0,
+   false
+  ],
+  "MOOC MOOC_data.csv @100": [
+   0,
+   false
+  ],
+  "MOOC MOOC_data.csv @200": [
+   0,
+   false
+  ],
+  "LectureBank prerequisite_annotation.csv @0": [
+   0,
+   false
+  ],
+  "LectureBank prerequisite_annotation.csv @100": [
+   0,
+   false
+  ],
+  "LectureBank prerequisite_annotation.csv @200": [
+   0,
+   false
+  ],
+  "LectureBank final_new_annotation.csv @0": [
+   0,
+   false
+  ],
+  "LectureBank final_new_annotation.csv @100": [
+   0,
+   false
+  ],
+  "LectureBank final_new_annotation.csv @200": [
+   0,
+   false
+  ],
+  "University_Course named pair 73,300": [
+   0,
+   false
+  ],
+  "University_Course named pair 258,139": [
+   0,
+   false
+  ],
+  "University_Course named pair 332,142": [
+   0,
+   false
+  ],
+  "University_Course named pair 134,162": [
+   0,
+   false
+  ],
+  "University_Course named pair 68,164": [
+   0,
+   false
+  ],
+  "University_Course named pair 134,300": [
+   0,
+   false
+  ],
+  "University_Course named pair 354,7": [
+   0,
+   false
+  ],
+  "University_Course named pair 319,235": [
+   0,
+   false
+  ],
+  "University_Course named pair 73,283": [
+   0,
+   false
+  ],
+  "University_Course named pair 318,191": [
+   0,
+   false
+  ],
+  "LectureBank named pair 2,40": [
+   0,
+   false
+  ],
+  "LectureBank named pair 3,68": [
+   0,
+   false
+  ],
+  "LectureBank named pair 4,64": [
+   0,
+   false
+  ],
+  "LectureBank named pair 4,76": [
+   0,
+   false
+  ],
+  "LectureBank named pair 4,83": [
+   0,
+   false
+  ],
+  "LectureBank named pair 4,109": [
+   0,
+   false
+  ],
+  "LectureBank named pair 5,7": [
+   0,
+   false
+  ],
+  "LectureBank named pair 5,46": [
+   0,
+   false
+  ],
+  "LectureBank named pair 5,69": [
+   0,
+   false
+  ],
+  "LectureBank named pair 5,73": [
+   0,
+   false
+  ],
+  "MOOC named pair 63,46": [
+   0,
+   false
+  ],
+  "MOOC named pair 184,339": [
+   0,
+   false
+  ],
+  "MOOC named pair 400,317": [
+   0,
+   false
+  ],
+  "MOOC named pair 404,310": [
+   0,
+   false
+  ],
+  "MOOC named pair 331,264": [
+   0,
+   false
+  ],
+  "MOOC named pair 404,46": [
+   0,
+   false
+  ],
+  "MOOC named pair 391,45": [
+   0,
+   false
+  ],
+  "MOOC named pair 50,219": [
+   0,
+   false
+  ],
+  "MOOC named pair 63,211": [
+   0,
+   false
+  ],
+  "MOOC named pair 193,31": [
+   0,
+   false
+  ]
+ },
+ "family_C": {
+  "LectureBank|both": {
+   "n_pairs": 201,
+   "n_pos": 106,
+   "failed_queries": 0,
+   "neg_any_sentence": 0,
+   "neg_fwd_sentence": 0,
+   "neg_rev_sentence": 0,
+   "pos_any_sentence": 0,
+   "pos_fwd_sentence": 0,
+   "pos_rev_sentence": 0
+  },
+  "LectureBank_fixed|lbfix_both": {
+   "n_pairs": 373,
+   "n_pos": 188,
+   "failed_queries": 0,
+   "neg_any_sentence": 0,
+   "neg_fwd_sentence": 0,
+   "neg_rev_sentence": 0,
+   "pos_any_sentence": 0,
+   "pos_fwd_sentence": 0,
+   "pos_rev_sentence": 0
+  },
+  "MOOC|both": {
+   "n_pairs": 381,
+   "n_pos": 211,
+   "failed_queries": 0,
+   "neg_any_sentence": 0,
+   "neg_fwd_sentence": 0,
+   "neg_rev_sentence": 0,
+   "pos_any_sentence": 2,
+   "pos_fwd_sentence": 2,
+   "pos_rev_sentence": 0
+  },
+  "University_Course|both": {
+   "n_pairs": 387,
+   "n_pos": 199,
+   "failed_queries": 0,
+   "neg_any_sentence": 1,
+   "neg_fwd_sentence": 0,
+   "neg_rev_sentence": 1,
+   "pos_any_sentence": 2,
+   "pos_fwd_sentence": 2,
+   "pos_rev_sentence": 0
+  }
+ }
+}

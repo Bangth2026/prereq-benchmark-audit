@@ -1,4 +1,4 @@
-# Release 1.4.0 (manuscript v50), 15 December 2026
+# Release 1.4.0, 15 December 2026 (manuscript revision of 15 December; the file was named v50_revision_log.md in release 1.4.0)
 
 - Evaluation scripts read the language-model score files by name (`LLM_FILES`), not by `out_*.jsonl`; a score that appears twice with different values stops the run. Scores of superseded llama.cpp builds moved to `results/v48/llm_cpu/superseded_builds/`.
 - DGCPL CPU run folder is `results/v48/dgcpl_cpu_lbfix/` by default (`DGCPL_LBFIX_DIR` overrides); the former `runs_cpu/` path no longer exists.
