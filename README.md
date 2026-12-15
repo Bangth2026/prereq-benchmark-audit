@@ -9,7 +9,7 @@ The audit covers the University Course, LectureBank and MOOC benchmarks as relea
 five simple inductive baselines and a zero-shot language-model reference. The last analysis stage was
 preregistered on OSF: osf.io/zrhn6 (embargoed until publication).
 
-Archived on Zenodo: release 1.0.0, https://doi.org/10.5281/zenodo.25113923 (all versions: https://doi.org/10.5281/zenodo.25113922); release 1.1.0: https://doi.org/10.5281/zenodo.25115108; release 1.2.0: https://doi.org/10.5281/zenodo.25123978; release 1.3.0 (https://doi.org/10.5281/zenodo.25143197) adds `pairaudit.order_structure_scores` and Section 5.9; release 1.4.0 adds the v49 revision analyses (Tables S10-S13); release 1.5.0 adds the corpus checks for the OLMo-2 reference (Tables S14-S15); release 1.5.1 adds the ConLearn audit (Table S16).
+Archived on Zenodo: release 1.0.0, https://doi.org/10.5281/zenodo.25113923 (all versions: https://doi.org/10.5281/zenodo.25113922); release 1.1.0: https://doi.org/10.5281/zenodo.25115108; release 1.2.0: https://doi.org/10.5281/zenodo.25123978; release 1.3.0 (https://doi.org/10.5281/zenodo.25143197) adds `pairaudit.order_structure_scores` and Section 5.9; release 1.4.0 adds the v49 revision analyses (Tables S10-S13); release 1.5.0 adds the corpus checks for the OLMo-2 reference (Tables S14-S15); release 1.5.1 adds the ConLearn audit (Table S16); release 1.5.2 adds its concept-group five-fold evaluation (Table S17).
 
 ## Contents
 
@@ -27,7 +27,7 @@ Archived on Zenodo: release 1.0.0, https://doi.org/10.5281/zenodo.25113923 (all 
 | `scripts/` | Scripts by stage (v46-v49). Scripts in v46-v47 keep the absolute paths of the original run and are archived as run; v48-v49 scripts run from the repository root with `AUDIT_WORK` set. `scripts/v48/dgcpl_run.py` runs the released DGCPL model on any fold directory, CPU or GPU. `scripts/v48/llm_cpu/` scores pairs with a GGUF model through llama.cpp on CPU (robustness run of the zero-shot reference, Table 10); `v48_llm_cpu_eval.py`, `v48_llm_cpu_vs_dgcpl.py` and `v48_llm_table10.py` evaluate it. |
 | `scripts/v49/` | Order-structure leakage on AL-CPL and the Course label sets (Section 5.9, Table 11). Needs local clones of `harrylclc/AL-CPL-dataset` and `harrylclc/RefD-dataset`; set `EXT_DATA` to their parent folder. |
 | `scripts/v49/`, `results/v49/` (release 1.4.0) | Revision analyses for the matched-negative and traced-positive checks: `v49_matched_dgcpl_eval.py` (Tables S11-S12; DGCPL CPU runs in `results/v49/dgcpl_cpu_lbfix_matched/`), `v49_e1_traced.py` (Table S13), `v49_labelcount_C.py` (regularisation sensitivity of the label-count model, Section 4.2), `v49_qwen_q4_eval.py` and `v49_q4_vs_dgcpl.py` (registered prompt at Q4_K_M, Tables S5, S10, S11). |
-| `scripts/v51/`, `results/v51/`, `scripts/v52/`, `results/v52/` (release 1.5.0) | Corpus checks for the OLMo-2 reference through the infini-gram API (Section 5.7, Supplementary S12): `v51_corpus_counts.py` (name and co-occurrence counts), `v51_corpus_check.py` (Table S14), `v52_verbatim_check.py` (verbatim file excerpts and prerequisite sentences, Table S15). Raw API responses are cached next to the outputs, so the tables rebuild without network access. `scripts/v51/conlearn/` holds the ConLearn audit harness; its results are in `results/v53/` and are summarised by `scripts/v53/v53_conlearn_eval.py` (Supplementary S13, Table S16; release 1.5.1). |
+| `scripts/v51/`, `results/v51/`, `scripts/v52/`, `results/v52/` (release 1.5.0) | Corpus checks for the OLMo-2 reference through the infini-gram API (Section 5.7, Supplementary S12): `v51_corpus_counts.py` (name and co-occurrence counts), `v51_corpus_check.py` (Table S14), `v52_verbatim_check.py` (verbatim file excerpts and prerequisite sentences, Table S15). Raw API responses are cached next to the outputs, so the tables rebuild without network access. `scripts/v51/conlearn/` holds the ConLearn audit harness; its results are in `results/v53/` and are summarised by `scripts/v53/v53_conlearn_eval.py` (Supplementary S13, Table S16; release 1.5.1); `scripts/v53/v53_conlearn_folds.py` and `v53_conlearn_folds_eval.py` give the concept-group five-fold evaluation (Table S17; release 1.5.2). |
 | `results/v48/llm_cpu/superseded_builds/` | Scores from earlier llama.cpp builds on 300-pair subsets, kept for the build-agreement check of Supplementary S5 only. The evaluation scripts read score files by name and never read this folder. |
 | `figures/` | Figures 1-2 and the graphical abstract (PNG and PDF). |
 | `notebooks/` | Self-contained Colab cells for the v48 GPU runs (they rebuild folds and labels and check their SHA-256 before running). |
@@ -71,7 +71,7 @@ Concept-group folds with exactly-one-unseen and both-unseen test sets; no pair a
 
 Code and derived files: MIT. The benchmark data belong to their original authors (DGCPL, LectureBank, AL-CPL, PREREQ releases); the files here contain only concept ids, labels and derived splits.
 
-## Reproducing the revision tables (releases 1.4.0-1.5.1)
+## Reproducing the revision tables (releases 1.4.0-1.5.2)
 
 ```
 export AUDIT_WORK=$PWD PAIRAUDIT=$PWD     # with DGCPL/ (commit 8bfa55ac) and LectureBank/ cloned here
@@ -85,5 +85,6 @@ pytest tests
 python scripts/v51/v51_corpus_check.py     # Table S14 (release 1.5.0)
 python scripts/v52/v52_verbatim_check.py   # Table S15 (reads the cached API responses)
 python scripts/v53/v53_conlearn_eval.py    # Table S16 (release 1.5.1)
+python scripts/v53/v53_conlearn_folds_eval.py   # Table S17 (release 1.5.2; reads results/v53/conlearn_folds/)
 ```
 These commands were run from a clean extraction of this release on 15 December 2026; every output matched the JSON files shipped in `results/` to the third decimal.
