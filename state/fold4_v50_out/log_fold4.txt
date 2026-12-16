@@ -1,0 +1,802 @@
+/usr/local/lib/python3.13/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+cuda
+HeteroData(
+  concept={
+    x=[406, 300],
+    num_nodes=406,
+  },
+  document={
+    x=[382, 300],
+    num_nodes=382,
+  },
+  (document, contains, concept)={
+    edge_index=[2, 154686],
+    edge_attr=[154686, 1],
+  },
+  (document, related_to, document)={
+    edge_index=[2, 145924],
+    edge_attr=[145924, 1],
+  },
+  (concept, similar_to, concept)={
+    edge_index=[2, 164430],
+    edge_attr=[164430, 1],
+  }
+)
+Training!!!!
+epoch: 0, average loss: 0.34654852747917175
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.5130597014925373, 'F1': 0.0, 'AUC': np.float64(0.48468506131549605)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.498015873015873, 'F1': 0.6649006622516557, 'AUC': np.float64(0.5447596963922964)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.4861111111111111, 'F1': 0.3508771929824561, 'AUC': np.float64(0.5467391304347825)}
+Saved new best model with val_auc: 0.4847
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 0 duration: 132.23 seconds
+
+epoch: 1, average loss: 0.34586188197135925
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.5130597014925373, 'F1': 0.0, 'AUC': np.float64(0.6675027870680045)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.498015873015873, 'F1': 0.6649006622516557, 'AUC': np.float64(0.6091168921153332)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5069444444444444, 'F1': 0.42276422764227645, 'AUC': np.float64(0.5532608695652175)}
+Saved new best model with val_auc: 0.6675
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 1 duration: 132.70 seconds
+
+epoch: 2, average loss: 0.3451966643333435
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.5149253731343284, 'F1': 0.007633587786259542, 'AUC': np.float64(0.7702759197324414)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.498015873015873, 'F1': 0.6649006622516557, 'AUC': np.float64(0.6564276490874446)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5277777777777778, 'F1': 0.46875, 'AUC': np.float64(0.5578985507246377)}
+Saved new best model with val_auc: 0.7703
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 2 duration: 132.66 seconds
+
+epoch: 3, average loss: 0.34449025988578796
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.539179104477612, 'F1': 0.11469534050179211, 'AUC': np.float64(0.8173634336677814)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.498015873015873, 'F1': 0.6649006622516557, 'AUC': np.float64(0.6826212934821976)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5486111111111112, 'F1': 0.5112781954887218, 'AUC': np.float64(0.558695652173913)}
+Saved new best model with val_auc: 0.8174
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 3 duration: 132.64 seconds
+
+epoch: 4, average loss: 0.3436906635761261
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.6026119402985075, 'F1': 0.3280757097791798, 'AUC': np.float64(0.8382316053511706)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.498015873015873, 'F1': 0.6649006622516557, 'AUC': np.float64(0.6970359668047179)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5520833333333334, 'F1': 0.5274725274725275, 'AUC': np.float64(0.5633333333333334)}
+Saved new best model with val_auc: 0.8382
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 4 duration: 132.94 seconds
+
+epoch: 5, average loss: 0.3427533507347107
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.6399253731343284, 'F1': 0.4306784660766962, 'AUC': np.float64(0.8484253065774806)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.498015873015873, 'F1': 0.6649006622516557, 'AUC': np.float64(0.7060591625592492)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5625, 'F1': 0.5531914893617021, 'AUC': np.float64(0.568695652173913)}
+Saved new best model with val_auc: 0.8484
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 5 duration: 133.15 seconds
+
+epoch: 6, average loss: 0.3416498005390167
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.6828358208955224, 'F1': 0.5405405405405406, 'AUC': np.float64(0.854096989966555)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.498015873015873, 'F1': 0.6649006622516557, 'AUC': np.float64(0.7118955009999527)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5555555555555556, 'F1': 0.5555555555555556, 'AUC': np.float64(0.5733816425120772)}
+Saved new best model with val_auc: 0.8541
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 6 duration: 133.56 seconds
+
+epoch: 7, average loss: 0.3403450846672058
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7126865671641791, 'F1': 0.6091370558375635, 'AUC': np.float64(0.857232441471572)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.4990079365079365, 'F1': 0.6653412856196156, 'AUC': np.float64(0.7126159394044376)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5347222222222222, 'F1': 0.524822695035461, 'AUC': np.float64(0.5772946859903383)}
+Saved new best model with val_auc: 0.8572
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 7 duration: 133.43 seconds
+
+epoch: 8, average loss: 0.3388368785381317
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7406716417910447, 'F1': 0.6650602409638554, 'AUC': np.float64(0.8587792642140468)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.5, 'F1': 0.6631016042780749, 'AUC': np.float64(0.7117833015763033)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.53125, 'F1': 0.49814126394052044, 'AUC': np.float64(0.5804347826086956)}
+Saved new best model with val_auc: 0.8588
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 8 duration: 133.37 seconds
+
+epoch: 9, average loss: 0.3370581269264221
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7481343283582089, 'F1': 0.6882217090069284, 'AUC': np.float64(0.8593924191750278)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.49503968253968256, 'F1': 0.6477508650519032, 'AUC': np.float64(0.7110687684046423)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5451388888888888, 'F1': 0.5201465201465202, 'AUC': np.float64(0.5841304347826087)}
+Saved new best model with val_auc: 0.8594
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 9 duration: 133.16 seconds
+
+epoch: 10, average loss: 0.33496612310409546
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7686567164179104, 'F1': 0.7280701754385965, 'AUC': np.float64(0.8600752508361205)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.5297619047619048, 'F1': 0.654014598540146, 'AUC': np.float64(0.7102636883296851)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5625, 'F1': 0.5401459854014599, 'AUC': np.float64(0.586304347826087)}
+Saved new best model with val_auc: 0.8601
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 10 duration: 133.35 seconds
+
+epoch: 11, average loss: 0.33257579803466797
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7761194029850746, 'F1': 0.7446808510638298, 'AUC': np.float64(0.8603678929765887)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.5595238095238095, 'F1': 0.6605504587155964, 'AUC': np.float64(0.7087381698502433)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5451388888888888, 'F1': 0.5403508771929825, 'AUC': np.float64(0.5873429951690821)}
+Saved new best model with val_auc: 0.8604
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 11 duration: 133.25 seconds
+
+epoch: 12, average loss: 0.3298720121383667
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.789179104477612, 'F1': 0.7640918580375783, 'AUC': np.float64(0.8607720178372351)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.5843253968253969, 'F1': 0.6618240516545602, 'AUC': np.float64(0.7076201124356329)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5520833333333334, 'F1': 0.5567010309278351, 'AUC': np.float64(0.5901449275362319)}
+Saved new best model with val_auc: 0.8608
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 12 duration: 133.28 seconds
+
+epoch: 13, average loss: 0.32683995366096497
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7742537313432836, 'F1': 0.7535641547861507, 'AUC': np.float64(0.8610507246376811)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6150793650793651, 'F1': 0.6700680272108843, 'AUC': np.float64(0.7067303906902036)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5659722222222222, 'F1': 0.5791245791245792, 'AUC': np.float64(0.5910144927536232)}
+Saved new best model with val_auc: 0.8611
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 13 duration: 132.94 seconds
+
+epoch: 14, average loss: 0.3235081136226654
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7910447761194029, 'F1': 0.7768924302788844, 'AUC': np.float64(0.8613991081382386)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6339285714285714, 'F1': 0.6696508504923904, 'AUC': np.float64(0.7061752988047809)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5659722222222222, 'F1': 0.5791245791245792, 'AUC': np.float64(0.5901449275362318)}
+Saved new best model with val_auc: 0.8614
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 14 duration: 132.92 seconds
+
+epoch: 15, average loss: 0.3198646903038025
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.792910447761194, 'F1': 0.7810650887573964, 'AUC': np.float64(0.861886845039019)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6309523809523809, 'F1': 0.651685393258427, 'AUC': np.float64(0.7057501220414784)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5694444444444444, 'F1': 0.5782312925170068, 'AUC': np.float64(0.5885024154589372)}
+Saved new best model with val_auc: 0.8619
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 15 duration: 132.84 seconds
+
+epoch: 16, average loss: 0.31603559851646423
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7947761194029851, 'F1': 0.7843137254901961, 'AUC': np.float64(0.8623188405797101)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6339285714285714, 'F1': 0.6448508180943214, 'AUC': np.float64(0.7052304615529974)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5694444444444444, 'F1': 0.5782312925170068, 'AUC': np.float64(0.5876811594202899)}
+Saved new best model with val_auc: 0.8623
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 16 duration: 132.70 seconds
+
+epoch: 17, average loss: 0.31207573413848877
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7947761194029851, 'F1': 0.7843137254901961, 'AUC': np.float64(0.8625418060200668)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6339285714285714, 'F1': 0.6350148367952523, 'AUC': np.float64(0.7049745681306395)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5625, 'F1': 0.5743243243243243, 'AUC': np.float64(0.5878260869565217)}
+Saved new best model with val_auc: 0.8625
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 17 duration: 133.07 seconds
+
+epoch: 18, average loss: 0.30804523825645447
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7910447761194029, 'F1': 0.7821011673151751, 'AUC': np.float64(0.8629598662207358)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6319444444444444, 'F1': 0.6256306760847629, 'AUC': np.float64(0.7049470103774627)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5625, 'F1': 0.5771812080536913, 'AUC': np.float64(0.587512077294686)}
+Saved new best model with val_auc: 0.8630
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 18 duration: 133.07 seconds
+
+epoch: 19, average loss: 0.3040207326412201
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.792910447761194, 'F1': 0.7844660194174757, 'AUC': np.float64(0.8633779264214047)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6388888888888888, 'F1': 0.6262833675564682, 'AUC': np.float64(0.7050296836369936)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5625, 'F1': 0.58, 'AUC': np.float64(0.5868599033816424)}
+Saved new best model with val_auc: 0.8634
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 19 duration: 133.23 seconds
+
+epoch: 20, average loss: 0.3000778555870056
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.792910447761194, 'F1': 0.7852998065764023, 'AUC': np.float64(0.8638795986622073)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6438492063492064, 'F1': 0.6232948583420777, 'AUC': np.float64(0.7054391131127663)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5763888888888888, 'F1': 0.6013071895424836, 'AUC': np.float64(0.5860869565217391)}
+Saved new best model with val_auc: 0.8639
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 20 duration: 132.94 seconds
+
+epoch: 21, average loss: 0.29630205035209656
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7947761194029851, 'F1': 0.7876447876447876, 'AUC': np.float64(0.8644370122630993)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6488095238095238, 'F1': 0.6226012793176973, 'AUC': np.float64(0.7061044360108971)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5798611111111112, 'F1': 0.6109324758842444, 'AUC': np.float64(0.5858212560386473)}
+Saved new best model with val_auc: 0.8644
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 21 duration: 132.97 seconds
+
+epoch: 22, average loss: 0.29275381565093994
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.792910447761194, 'F1': 0.7861271676300579, 'AUC': np.float64(0.8650780379041249)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6507936507936508, 'F1': 0.6206896551724138, 'AUC': np.float64(0.7067461379777333)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5729166666666666, 'F1': 0.61198738170347, 'AUC': np.float64(0.5872946859903383)}
+Saved new best model with val_auc: 0.8651
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 22 duration: 132.88 seconds
+
+epoch: 23, average loss: 0.2894822657108307
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.789179104477612, 'F1': 0.783109404990403, 'AUC': np.float64(0.8656772575250836)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6527777777777778, 'F1': 0.6195652173913043, 'AUC': np.float64(0.7076161756137505)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5659722222222222, 'F1': 0.6105919003115264, 'AUC': np.float64(0.5853623188405798)}
+Saved new best model with val_auc: 0.8657
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 23 duration: 133.42 seconds
+
+epoch: 24, average loss: 0.28652217984199524
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7873134328358209, 'F1': 0.7816091954022989, 'AUC': np.float64(0.8658862876254181)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6537698412698413, 'F1': 0.6194111232279171, 'AUC': np.float64(0.708671243878242)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5659722222222222, 'F1': 0.6105919003115264, 'AUC': np.float64(0.5845410628019324)}
+Saved new best model with val_auc: 0.8659
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 24 duration: 133.12 seconds
+
+epoch: 25, average loss: 0.2838790714740753
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7854477611940298, 'F1': 0.780114722753346, 'AUC': np.float64(0.8665830546265328)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6547619047619048, 'F1': 0.618421052631579, 'AUC': np.float64(0.7095058501173174)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5694444444444444, 'F1': 0.6196319018404908, 'AUC': np.float64(0.5844927536231883)}
+Saved new best model with val_auc: 0.8666
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 25 duration: 133.02 seconds
+
+epoch: 26, average loss: 0.28154096007347107
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7873134328358209, 'F1': 0.7816091954022989, 'AUC': np.float64(0.8671265328874025)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6547619047619048, 'F1': 0.6158940397350994, 'AUC': np.float64(0.7107223280789884)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5625, 'F1': 0.6134969325153374, 'AUC': np.float64(0.581256038647343)}
+Saved new best model with val_auc: 0.8671
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 26 duration: 132.82 seconds
+
+epoch: 27, average loss: 0.2794947326183319
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.789179104477612, 'F1': 0.7839388145315488, 'AUC': np.float64(0.867530657748049)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6577380952380952, 'F1': 0.6179401993355482, 'AUC': np.float64(0.7118561327811284)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5659722222222222, 'F1': 0.6130030959752322, 'AUC': np.float64(0.5806280193236715)}
+Saved new best model with val_auc: 0.8675
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 27 duration: 132.84 seconds
+
+epoch: 28, average loss: 0.2777149975299835
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7910447761194029, 'F1': 0.7862595419847328, 'AUC': np.float64(0.8680462653288741)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6587301587301587, 'F1': 0.6186252771618626, 'AUC': np.float64(0.7133521250964522)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5694444444444444, 'F1': 0.6050955414012739, 'AUC': np.float64(0.581207729468599)}
+Saved new best model with val_auc: 0.8680
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 28 duration: 132.85 seconds
+
+epoch: 29, average loss: 0.27617138624191284
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.792910447761194, 'F1': 0.7877629063097514, 'AUC': np.float64(0.8685340022296544)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6597222222222222, 'F1': 0.6193118756936737, 'AUC': np.float64(0.7145686030581233)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5694444444444444, 'F1': 0.6050955414012739, 'AUC': np.float64(0.5809178743961352)}
+Saved new best model with val_auc: 0.8685
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 29 duration: 132.92 seconds
+
+epoch: 30, average loss: 0.27483052015304565
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.792910447761194, 'F1': 0.7885714285714286, 'AUC': np.float64(0.8690635451505017)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6617063492063492, 'F1': 0.6198439241917503, 'AUC': np.float64(0.71574571280097)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5659722222222222, 'F1': 0.6031746031746031, 'AUC': np.float64(0.5802898550724638)}
+Saved new best model with val_auc: 0.8691
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 30 duration: 133.07 seconds
+
+epoch: 31, average loss: 0.27365657687187195
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7910447761194029, 'F1': 0.7870722433460076, 'AUC': np.float64(0.8695094760312152)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6626984126984127, 'F1': 0.6205357142857143, 'AUC': np.float64(0.7172023368974694)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5659722222222222, 'F1': 0.6031746031746031, 'AUC': np.float64(0.581256038647343)}
+Saved new best model with val_auc: 0.8695
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 31 duration: 133.10 seconds
+
+epoch: 32, average loss: 0.27262309193611145
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7966417910447762, 'F1': 0.7923809523809524, 'AUC': np.float64(0.8702480490523969)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6626984126984127, 'F1': 0.6196868008948546, 'AUC': np.float64(0.718532982693731)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5694444444444444, 'F1': 0.610062893081761, 'AUC': np.float64(0.5821256038647343)}
+Saved new best model with val_auc: 0.8702
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 32 duration: 133.20 seconds
+
+epoch: 33, average loss: 0.27171042561531067
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7985074626865671, 'F1': 0.7938931297709924, 'AUC': np.float64(0.8706661092530658)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6646825396825397, 'F1': 0.6210762331838565, 'AUC': np.float64(0.7201077114467033)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5694444444444444, 'F1': 0.610062893081761, 'AUC': np.float64(0.582415458937198)}
+Saved new best model with val_auc: 0.8707
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 33 duration: 133.10 seconds
+
+epoch: 34, average loss: 0.27089545130729675
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.7985074626865671, 'F1': 0.7938931297709924, 'AUC': np.float64(0.8711120401337793)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6646825396825397, 'F1': 0.6202247191011236, 'AUC': np.float64(0.7216155142276743)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5659722222222222, 'F1': 0.6081504702194357, 'AUC': np.float64(0.582463768115942)}
+Saved new best model with val_auc: 0.8711
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 34 duration: 132.99 seconds
+
+epoch: 35, average loss: 0.2701570689678192
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8003731343283582, 'F1': 0.7954110898661568, 'AUC': np.float64(0.8716415830546266)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6636904761904762, 'F1': 0.6186726659167604, 'AUC': np.float64(0.7232178007338237)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5659722222222222, 'F1': 0.6081504702194357, 'AUC': np.float64(0.5828985507246377)}
+Saved new best model with val_auc: 0.8716
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 35 duration: 132.93 seconds
+
+epoch: 36, average loss: 0.26948004961013794
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8041044776119403, 'F1': 0.7992351816443595, 'AUC': np.float64(0.8725891861761428)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6666666666666666, 'F1': 0.6207674943566591, 'AUC': np.float64(0.7247964663086783)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5555555555555556, 'F1': 0.5974842767295597, 'AUC': np.float64(0.5833816425120772)}
+Saved new best model with val_auc: 0.8726
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 36 duration: 132.79 seconds
+
+epoch: 37, average loss: 0.2688548266887665
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8078358208955224, 'F1': 0.8030592734225621, 'AUC': np.float64(0.8731884057971016)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6666666666666666, 'F1': 0.6207674943566591, 'AUC': np.float64(0.7262097853644709)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5555555555555556, 'F1': 0.5974842767295597, 'AUC': np.float64(0.5833333333333333)}
+Saved new best model with val_auc: 0.8732
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 37 duration: 132.89 seconds
+
+epoch: 38, average loss: 0.26827287673950195
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8059701492537313, 'F1': 0.8007662835249042, 'AUC': np.float64(0.8737458193979933)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6656746031746031, 'F1': 0.6192090395480226, 'AUC': np.float64(0.7276152307764988)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5659722222222222, 'F1': 0.6105919003115264, 'AUC': np.float64(0.5836714975845411)}
+Saved new best model with val_auc: 0.8737
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 38 duration: 133.31 seconds
+
+epoch: 39, average loss: 0.2677273452281952
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8059701492537313, 'F1': 0.8007662835249042, 'AUC': np.float64(0.8744704570791528)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6656746031746031, 'F1': 0.6166097838452788, 'AUC': np.float64(0.7288710769569942)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5659722222222222, 'F1': 0.6105919003115264, 'AUC': np.float64(0.5848067632850242)}
+Saved new best model with val_auc: 0.8745
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 39 duration: 133.37 seconds
+
+epoch: 40, average loss: 0.2672117352485657
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8041044776119403, 'F1': 0.7992351816443595, 'AUC': np.float64(0.8750278706800446)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6666666666666666, 'F1': 0.6173120728929385, 'AUC': np.float64(0.7301702281781963)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5729166666666666, 'F1': 0.6191950464396285, 'AUC': np.float64(0.5852657004830917)}
+Saved new best model with val_auc: 0.8750
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 40 duration: 133.23 seconds
+
+epoch: 41, average loss: 0.266717791557312
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8059701492537313, 'F1': 0.8015267175572519, 'AUC': np.float64(0.875515607580825)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6696428571428571, 'F1': 0.6202964652223489, 'AUC': np.float64(0.731500873974458)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5729166666666666, 'F1': 0.6191950464396285, 'AUC': np.float64(0.5855555555555555)}
+Saved new best model with val_auc: 0.8755
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 41 duration: 133.13 seconds
+
+epoch: 42, average loss: 0.2662416100502014
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8059701492537313, 'F1': 0.8007662835249042, 'AUC': np.float64(0.8759476031215161)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6696428571428571, 'F1': 0.6194285714285714, 'AUC': np.float64(0.7326858573610696)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5798611111111112, 'F1': 0.6276923076923077, 'AUC': np.float64(0.5863768115942029)}
+Saved new best model with val_auc: 0.8759
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 42 duration: 133.72 seconds
+
+epoch: 43, average loss: 0.2657807171344757
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8059701492537313, 'F1': 0.8007662835249042, 'AUC': np.float64(0.8766443701226311)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6696428571428571, 'F1': 0.6185567010309279, 'AUC': np.float64(0.7339298930759176)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5798611111111112, 'F1': 0.6299694189602446, 'AUC': np.float64(0.5872946859903382)}
+Saved new best model with val_auc: 0.8766
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 43 duration: 133.27 seconds
+
+epoch: 44, average loss: 0.26533401012420654
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8078358208955224, 'F1': 0.8023032629558541, 'AUC': np.float64(0.877020624303233)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6696428571428571, 'F1': 0.6185567010309279, 'AUC': np.float64(0.7351739287907657)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5798611111111112, 'F1': 0.6299694189602446, 'AUC': np.float64(0.5877294685990337)}
+Saved new best model with val_auc: 0.8770
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 44 duration: 133.51 seconds
+
+epoch: 45, average loss: 0.26490095257759094
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8097014925373134, 'F1': 0.8045977011494253, 'AUC': np.float64(0.8774665551839465)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6686507936507936, 'F1': 0.6169724770642202, 'AUC': np.float64(0.7363904067524369)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5833333333333334, 'F1': 0.6341463414634146, 'AUC': np.float64(0.5888405797101449)}
+Saved new best model with val_auc: 0.8775
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 45 duration: 133.22 seconds
+
+epoch: 46, average loss: 0.264477401971817
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8097014925373134, 'F1': 0.8045977011494253, 'AUC': np.float64(0.8778288740245261)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6686507936507936, 'F1': 0.6169724770642202, 'AUC': np.float64(0.737551769207754)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5798611111111112, 'F1': 0.6322188449848024, 'AUC': np.float64(0.5895169082125604)}
+Saved new best model with val_auc: 0.8778
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 46 duration: 133.10 seconds
+
+epoch: 47, average loss: 0.2640613615512848
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8134328358208955, 'F1': 0.8084291187739464, 'AUC': np.float64(0.878288740245262)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6716269841269841, 'F1': 0.619102416570771, 'AUC': np.float64(0.7386186479378927)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5798611111111112, 'F1': 0.6322188449848024, 'AUC': np.float64(0.5906280193236715)}
+Saved new best model with val_auc: 0.8783
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 47 duration: 133.11 seconds
+
+epoch: 48, average loss: 0.26365476846694946
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8115671641791045, 'F1': 0.8068833652007649, 'AUC': np.float64(0.87894370122631)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6755952380952381, 'F1': 0.6219653179190752, 'AUC': np.float64(0.7396776530242665)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5833333333333334, 'F1': 0.6341463414634146, 'AUC': np.float64(0.5905797101449275)}
+Saved new best model with val_auc: 0.8789
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 48 duration: 133.19 seconds
+
+epoch: 49, average loss: 0.26325640082359314
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8115671641791045, 'F1': 0.8068833652007649, 'AUC': np.float64(0.8793060200668896)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6736111111111112, 'F1': 0.6178861788617886, 'AUC': np.float64(0.7409059414515848)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5833333333333334, 'F1': 0.6341463414634146, 'AUC': np.float64(0.5914009661835748)}
+Saved new best model with val_auc: 0.8793
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 49 duration: 133.12 seconds
+
+epoch: 50, average loss: 0.2628621757030487
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8134328358208955, 'F1': 0.8084291187739464, 'AUC': np.float64(0.8796962095875139)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6755952380952381, 'F1': 0.6175438596491228, 'AUC': np.float64(0.7421854085633749)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5868055555555556, 'F1': 0.636085626911315, 'AUC': np.float64(0.5914492753623188)}
+Saved new best model with val_auc: 0.8797
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 50 duration: 133.11 seconds
+
+epoch: 51, average loss: 0.26247408986091614
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8190298507462687, 'F1': 0.8138195777351248, 'AUC': np.float64(0.8801142697881829)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6795634920634921, 'F1': 0.6231038506417736, 'AUC': np.float64(0.7432975607451616)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5902777777777778, 'F1': 0.6402439024390244, 'AUC': np.float64(0.5919323671497585)}
+Saved new best model with val_auc: 0.8801
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 51 duration: 133.06 seconds
+
+epoch: 52, average loss: 0.2620933949947357
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8208955223880597, 'F1': 0.8160919540229885, 'AUC': np.float64(0.8804208472686734)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6815476190476191, 'F1': 0.6254375729288215, 'AUC': np.float64(0.7445435648709509)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5902777777777778, 'F1': 0.6402439024390244, 'AUC': np.float64(0.5926086956521739)}
+Saved new best model with val_auc: 0.8804
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 52 duration: 132.98 seconds
+
+epoch: 53, average loss: 0.2617204189300537
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8227611940298507, 'F1': 0.817658349328215, 'AUC': np.float64(0.880964325529543)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6865079365079365, 'F1': 0.6334106728538283, 'AUC': np.float64(0.745649811819914)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5868055555555556, 'F1': 0.6382978723404256, 'AUC': np.float64(0.5927053140096619)}
+Saved new best model with val_auc: 0.8810
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 53 duration: 132.98 seconds
+
+epoch: 54, average loss: 0.2613525390625
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8227611940298507, 'F1': 0.8169556840077071, 'AUC': np.float64(0.8813823857302119)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6875, 'F1': 0.6341463414634146, 'AUC': np.float64(0.7468426688502906)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5833333333333334, 'F1': 0.6341463414634146, 'AUC': np.float64(0.5935265700483092)}
+Saved new best model with val_auc: 0.8814
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 54 duration: 133.33 seconds
+
+epoch: 55, average loss: 0.26098865270614624
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8264925373134329, 'F1': 0.8208092485549133, 'AUC': np.float64(0.8817168338907468)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6875, 'F1': 0.6341463414634146, 'AUC': np.float64(0.7479725367305481)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5833333333333334, 'F1': 0.6341463414634146, 'AUC': np.float64(0.5948309178743961)}
+Saved new best model with val_auc: 0.8817
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 55 duration: 133.36 seconds
+
+epoch: 56, average loss: 0.26063108444213867
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8264925373134329, 'F1': 0.8208092485549133, 'AUC': np.float64(0.8821627647714603)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6865079365079365, 'F1': 0.6334106728538283, 'AUC': np.float64(0.74899611041998)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5902777777777778, 'F1': 0.6380368098159509, 'AUC': np.float64(0.5957971014492753)}
+Saved new best model with val_auc: 0.8822
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 56 duration: 133.14 seconds
+
+epoch: 57, average loss: 0.2602790892124176
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8302238805970149, 'F1': 0.8246628131021194, 'AUC': np.float64(0.8824554069119287)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6884920634920635, 'F1': 0.6365740740740741, 'AUC': np.float64(0.7500747996157661)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5902777777777778, 'F1': 0.6380368098159509, 'AUC': np.float64(0.5968115942028985)}
+Saved new best model with val_auc: 0.8825
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 57 duration: 133.34 seconds
+
+epoch: 58, average loss: 0.25993043184280396
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8302238805970149, 'F1': 0.8246628131021194, 'AUC': np.float64(0.8827201783723524)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6904761904761905, 'F1': 0.6388888888888888, 'AUC': np.float64(0.751023573689432)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5868055555555556, 'F1': 0.6338461538461538, 'AUC': np.float64(0.5975845410628019)}
+Saved new best model with val_auc: 0.8827
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 58 duration: 133.60 seconds
+
+epoch: 59, average loss: 0.2595868408679962
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.832089552238806, 'F1': 0.8269230769230769, 'AUC': np.float64(0.882845596432553)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.691468253968254, 'F1': 0.6404624277456648, 'AUC': np.float64(0.7520314000913343)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5902777777777778, 'F1': 0.6358024691358025, 'AUC': np.float64(0.5982125603864735)}
+Saved new best model with val_auc: 0.8828
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 59 duration: 133.25 seconds
+
+epoch: 60, average loss: 0.25924965739250183
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8339552238805971, 'F1': 0.8291746641074856, 'AUC': np.float64(0.8830685618729096)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.691468253968254, 'F1': 0.6404624277456648, 'AUC': np.float64(0.7530785947120608)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5902777777777778, 'F1': 0.6358024691358025, 'AUC': np.float64(0.5989371980676329)}
+Saved new best model with val_auc: 0.8831
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 60 duration: 132.96 seconds
+
+epoch: 61, average loss: 0.25891581177711487
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8339552238805971, 'F1': 0.8291746641074856, 'AUC': np.float64(0.883598104793757)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6944444444444444, 'F1': 0.6443418013856813, 'AUC': np.float64(0.7539348534714895)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5833333333333334, 'F1': 0.6273291925465838, 'AUC': np.float64(0.5995169082125604)}
+Saved new best model with val_auc: 0.8836
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 61 duration: 132.90 seconds
+
+epoch: 62, average loss: 0.25858697295188904
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8339552238805971, 'F1': 0.8291746641074856, 'AUC': np.float64(0.8838628762541806)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6934523809523809, 'F1': 0.643598615916955, 'AUC': np.float64(0.7547163126151519)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5868055555555556, 'F1': 0.6292834890965732, 'AUC': np.float64(0.5986473429951691)}
+Saved new best model with val_auc: 0.8839
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 62 duration: 133.03 seconds
+
+epoch: 63, average loss: 0.258263498544693
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8339552238805971, 'F1': 0.8291746641074856, 'AUC': np.float64(0.8842809364548495)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6944444444444444, 'F1': 0.6451612903225806, 'AUC': np.float64(0.755519424279168)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5763888888888888, 'F1': 0.6211180124223602, 'AUC': np.float64(0.5995169082125604)}
+Saved new best model with val_auc: 0.8843
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 63 duration: 132.94 seconds
+
+epoch: 64, average loss: 0.25794506072998047
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8339552238805971, 'F1': 0.8291746641074856, 'AUC': np.float64(0.8846432552954292)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6944444444444444, 'F1': 0.6451612903225806, 'AUC': np.float64(0.7563737146276553)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5798611111111112, 'F1': 0.6230529595015576, 'AUC': np.float64(0.6001932367149759)}
+Saved new best model with val_auc: 0.8846
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 64 duration: 133.01 seconds
+
+epoch: 65, average loss: 0.25763359665870667
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8339552238805971, 'F1': 0.8291746641074856, 'AUC': np.float64(0.884824414715719)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6944444444444444, 'F1': 0.6443418013856813, 'AUC': np.float64(0.7571571421822589)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5833333333333334, 'F1': 0.6273291925465838, 'AUC': np.float64(0.6008212560386472)}
+Saved new best model with val_auc: 0.8848
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 65 duration: 132.97 seconds
+
+epoch: 66, average loss: 0.2573251724243164
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8339552238805971, 'F1': 0.8291746641074856, 'AUC': np.float64(0.8850473801560758)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6944444444444444, 'F1': 0.6435185185185185, 'AUC': np.float64(0.7579366329149804)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5798611111111112, 'F1': 0.6253869969040248, 'AUC': np.float64(0.6011594202898551)}
+Saved new best model with val_auc: 0.8850
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 66 duration: 133.42 seconds
+
+epoch: 67, average loss: 0.2570222020149231
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8339552238805971, 'F1': 0.8291746641074856, 'AUC': np.float64(0.8855211817168338)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6944444444444444, 'F1': 0.6435185185185185, 'AUC': np.float64(0.7587869864415854)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5833333333333334, 'F1': 0.6273291925465838, 'AUC': np.float64(0.6021256038647342)}
+Saved new best model with val_auc: 0.8855
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 67 duration: 133.16 seconds
+
+epoch: 68, average loss: 0.2567225992679596
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8339552238805971, 'F1': 0.8291746641074856, 'AUC': np.float64(0.8860507246376811)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6944444444444444, 'F1': 0.6435185185185185, 'AUC': np.float64(0.7594483725178337)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5902777777777778, 'F1': 0.63125, 'AUC': np.float64(0.6017391304347826)}
+Saved new best model with val_auc: 0.8861
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 68 duration: 133.53 seconds
+
+epoch: 69, average loss: 0.2564255893230438
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8339552238805971, 'F1': 0.8291746641074856, 'AUC': np.float64(0.8865245261984394)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6934523809523809, 'F1': 0.6427745664739885, 'AUC': np.float64(0.7602396737162025)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5868055555555556, 'F1': 0.6246056782334385, 'AUC': np.float64(0.602657004830918)}
+Saved new best model with val_auc: 0.8865
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 69 duration: 133.29 seconds
+
+epoch: 70, average loss: 0.25613096356391907
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8339552238805971, 'F1': 0.8291746641074856, 'AUC': np.float64(0.8868311036789298)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6944444444444444, 'F1': 0.6451612903225806, 'AUC': np.float64(0.7610900272428074)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5833333333333334, 'F1': 0.620253164556962, 'AUC': np.float64(0.6032850241545894)}
+Saved new best model with val_auc: 0.8868
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 70 duration: 133.18 seconds
+
+epoch: 71, average loss: 0.25584104657173157
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.835820895522388, 'F1': 0.8307692307692308, 'AUC': np.float64(0.8871098104793758)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6964285714285714, 'F1': 0.6474654377880185, 'AUC': np.float64(0.7618695179755287)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5868055555555556, 'F1': 0.6222222222222222, 'AUC': np.float64(0.603719806763285)}
+Saved new best model with val_auc: 0.8871
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 71 duration: 133.30 seconds
+
+epoch: 72, average loss: 0.2555554509162903
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.835820895522388, 'F1': 0.8307692307692308, 'AUC': np.float64(0.8872770345596431)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6954365079365079, 'F1': 0.6467203682393556, 'AUC': np.float64(0.7625623986268365)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5868055555555556, 'F1': 0.6222222222222222, 'AUC': np.float64(0.6039130434782609)}
+Saved new best model with val_auc: 0.8873
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 72 duration: 133.29 seconds
+
+epoch: 73, average loss: 0.25527632236480713
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.835820895522388, 'F1': 0.8307692307692308, 'AUC': np.float64(0.8874581939799331)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6964285714285714, 'F1': 0.6482758620689655, 'AUC': np.float64(0.7632828370313214)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5902777777777778, 'F1': 0.6242038216560509, 'AUC': np.float64(0.6047342995169083)}
+Saved new best model with val_auc: 0.8875
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 73 duration: 133.14 seconds
+
+epoch: 74, average loss: 0.2550000250339508
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8339552238805971, 'F1': 0.8291746641074856, 'AUC': np.float64(0.8877787068004459)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6954365079365079, 'F1': 0.6467203682393556, 'AUC': np.float64(0.764038706832748)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5902777777777778, 'F1': 0.6242038216560509, 'AUC': np.float64(0.6051690821256038)}
+Saved new best model with val_auc: 0.8878
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 74 duration: 133.04 seconds
+
+epoch: 75, average loss: 0.2547256648540497
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8339552238805971, 'F1': 0.8298279158699808, 'AUC': np.float64(0.8881967670011147)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6954365079365079, 'F1': 0.6467203682393556, 'AUC': np.float64(0.7645977355400532)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5868055555555556, 'F1': 0.6198083067092651, 'AUC': np.float64(0.6055555555555556)}
+Saved new best model with val_auc: 0.8882
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 75 duration: 133.20 seconds
+
+epoch: 76, average loss: 0.2544531524181366
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8339552238805971, 'F1': 0.8298279158699808, 'AUC': np.float64(0.8886426978818283)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6984126984126984, 'F1': 0.6513761467889908, 'AUC': np.float64(0.7653654158071272)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5868055555555556, 'F1': 0.6198083067092651, 'AUC': np.float64(0.6055555555555555)}
+Saved new best model with val_auc: 0.8886
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 76 duration: 133.46 seconds
+
+epoch: 77, average loss: 0.2541810870170593
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.835820895522388, 'F1': 0.8314176245210728, 'AUC': np.float64(0.8889771460423634)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6984126984126984, 'F1': 0.6513761467889908, 'AUC': np.float64(0.7660504228146703)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5902777777777778, 'F1': 0.6217948717948718, 'AUC': np.float64(0.606183574879227)}
+Saved new best model with val_auc: 0.8890
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 77 duration: 133.09 seconds
+
+epoch: 78, average loss: 0.2539116144180298
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8376865671641791, 'F1': 0.8330134357005758, 'AUC': np.float64(0.8893673355629879)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6994047619047619, 'F1': 0.6521239954075775, 'AUC': np.float64(0.766806292616097)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5902777777777778, 'F1': 0.6217948717948718, 'AUC': np.float64(0.6066666666666667)}
+Saved new best model with val_auc: 0.8894
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 78 duration: 133.08 seconds
+
+epoch: 79, average loss: 0.25364527106285095
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8395522388059702, 'F1': 0.8346153846153846, 'AUC': np.float64(0.8896599777034558)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.6994047619047619, 'F1': 0.6521239954075775, 'AUC': np.float64(0.7674361841172858)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.59375, 'F1': 0.6261980830670927, 'AUC': np.float64(0.6070531400966184)}
+Saved new best model with val_auc: 0.8897
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 79 duration: 133.14 seconds
+
+epoch: 80, average loss: 0.2533782124519348
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8395522388059702, 'F1': 0.8346153846153846, 'AUC': np.float64(0.890036231884058)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.7003968253968254, 'F1': 0.6536697247706422, 'AUC': np.float64(0.7681015070154167)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.59375, 'F1': 0.6261980830670927, 'AUC': np.float64(0.6073429951690821)}
+Saved new best model with val_auc: 0.8900
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 80 duration: 133.31 seconds
+
+epoch: 81, average loss: 0.2531101703643799
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8395522388059702, 'F1': 0.8346153846153846, 'AUC': np.float64(0.8902591973244147)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.7003968253968254, 'F1': 0.6536697247706422, 'AUC': np.float64(0.7687589562697825)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5868055555555556, 'F1': 0.617363344051447, 'AUC': np.float64(0.6076328502415459)}
+Saved new best model with val_auc: 0.8903
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 81 duration: 133.64 seconds
+
+epoch: 82, average loss: 0.2528446316719055
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8395522388059702, 'F1': 0.8346153846153846, 'AUC': np.float64(0.8906284838350056)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.7013888888888888, 'F1': 0.6552119129438717, 'AUC': np.float64(0.7694045950585011)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5868055555555556, 'F1': 0.617363344051447, 'AUC': np.float64(0.6080193236714975)}
+Saved new best model with val_auc: 0.8906
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 82 duration: 133.51 seconds
+
+epoch: 83, average loss: 0.25258302688598633
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8395522388059702, 'F1': 0.8346153846153846, 'AUC': np.float64(0.8909559643255296)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.7023809523809523, 'F1': 0.6567505720823799, 'AUC': np.float64(0.7701289702848684)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5902777777777778, 'F1': 0.6217948717948718, 'AUC': np.float64(0.6079710144927537)}
+Saved new best model with val_auc: 0.8910
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 83 duration: 133.53 seconds
+
+epoch: 84, average loss: 0.2523205876350403
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8395522388059702, 'F1': 0.8346153846153846, 'AUC': np.float64(0.8911789297658863)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.7033730158730159, 'F1': 0.6582857142857143, 'AUC': np.float64(0.7708809032644127)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5902777777777778, 'F1': 0.6217948717948718, 'AUC': np.float64(0.6078985507246376)}
+Saved new best model with val_auc: 0.8912
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 84 duration: 133.55 seconds
+
+epoch: 85, average loss: 0.25205835700035095
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8395522388059702, 'F1': 0.8346153846153846, 'AUC': np.float64(0.8913322185061315)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.7043650793650794, 'F1': 0.6598173515981736, 'AUC': np.float64(0.771542289340661)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5902777777777778, 'F1': 0.6217948717948718, 'AUC': np.float64(0.6082608695652174)}
+Saved new best model with val_auc: 0.8913
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 85 duration: 133.62 seconds
+
+epoch: 86, average loss: 0.2517961859703064
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8395522388059702, 'F1': 0.8346153846153846, 'AUC': np.float64(0.8913600891861762)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.7023809523809523, 'F1': 0.6575342465753424, 'AUC': np.float64(0.7723139064296175)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.59375, 'F1': 0.6261980830670927, 'AUC': np.float64(0.6085990338164251)}
+Saved new best model with val_auc: 0.8914
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 86 duration: 133.40 seconds
+
+epoch: 87, average loss: 0.25153475999832153
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8395522388059702, 'F1': 0.8346153846153846, 'AUC': np.float64(0.8916248606465997)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.7043650793650794, 'F1': 0.6598173515981736, 'AUC': np.float64(0.7729477347526887)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.59375, 'F1': 0.6261980830670927, 'AUC': np.float64(0.6088405797101448)}
+Saved new best model with val_auc: 0.8916
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 87 duration: 133.35 seconds
+
+epoch: 88, average loss: 0.25127342343330383
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8395522388059702, 'F1': 0.8346153846153846, 'AUC': np.float64(0.891819955406912)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.7063492063492064, 'F1': 0.662870159453303, 'AUC': np.float64(0.7736996677322332)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.59375, 'F1': 0.6261980830670927, 'AUC': np.float64(0.6095652173913043)}
+Saved new best model with val_auc: 0.8918
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 88 duration: 133.24 seconds
+
+epoch: 89, average loss: 0.25101497769355774
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8414179104477612, 'F1': 0.8362235067437379, 'AUC': np.float64(0.8920847268673356)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.7063492063492064, 'F1': 0.662870159453303, 'AUC': np.float64(0.7742429491520086)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.59375, 'F1': 0.6261980830670927, 'AUC': np.float64(0.6096618357487923)}
+Saved new best model with val_auc: 0.8921
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 89 duration: 133.33 seconds
+
+epoch: 90, average loss: 0.2507571578025818
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8414179104477612, 'F1': 0.8362235067437379, 'AUC': np.float64(0.8924470457079153)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.7063492063492064, 'F1': 0.662870159453303, 'AUC': np.float64(0.7748649670094327)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.59375, 'F1': 0.6261980830670927, 'AUC': np.float64(0.6101932367149758)}
+Saved new best model with val_auc: 0.8924
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 90 duration: 133.39 seconds
+
+epoch: 91, average loss: 0.25050321221351624
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8395522388059702, 'F1': 0.833976833976834, 'AUC': np.float64(0.8928372352285395)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.7073412698412699, 'F1': 0.6636259977194983, 'AUC': np.float64(0.7756287104546242)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5868055555555556, 'F1': 0.6198083067092651, 'AUC': np.float64(0.6103864734299517)}
+Saved new best model with val_auc: 0.8928
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 91 duration: 133.71 seconds
+
+epoch: 92, average loss: 0.2502516210079193
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8395522388059702, 'F1': 0.833976833976834, 'AUC': np.float64(0.8930741360089187)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.7073412698412699, 'F1': 0.6636259977194983, 'AUC': np.float64(0.7762231705588711)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5902777777777778, 'F1': 0.6217948717948718, 'AUC': np.float64(0.6105797101449276)}
+Saved new best model with val_auc: 0.8931
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 92 duration: 133.79 seconds
+
+epoch: 93, average loss: 0.2499997913837433
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8395522388059702, 'F1': 0.833976833976834, 'AUC': np.float64(0.8933528428093646)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.7073412698412699, 'F1': 0.6636259977194983, 'AUC': np.float64(0.7767861360880588)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5902777777777778, 'F1': 0.6217948717948718, 'AUC': np.float64(0.6114009661835749)}
+Saved new best model with val_auc: 0.8934
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 93 duration: 133.73 seconds
+
+epoch: 94, average loss: 0.24975165724754333
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8395522388059702, 'F1': 0.833976833976834, 'AUC': np.float64(0.8935200668896321)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.7063492063492064, 'F1': 0.662870159453303, 'AUC': np.float64(0.7774317748767774)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5868055555555556, 'F1': 0.617363344051447, 'AUC': np.float64(0.6119806763285023)}
+Saved new best model with val_auc: 0.8935
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 94 duration: 133.56 seconds
+
+epoch: 95, average loss: 0.24950672686100006
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8395522388059702, 'F1': 0.833976833976834, 'AUC': np.float64(0.893798773690078)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.7063492063492064, 'F1': 0.662870159453303, 'AUC': np.float64(0.7779868667622002)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5868055555555556, 'F1': 0.617363344051447, 'AUC': np.float64(0.6122222222222222)}
+Saved new best model with val_auc: 0.8938
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 95 duration: 133.43 seconds
+
+epoch: 96, average loss: 0.2492639720439911
+Validation metrics (Concept Prerequisite Relation): {'ACC': 0.8395522388059702, 'F1': 0.833976833976834, 'AUC': np.float64(0.8938545150501672)}
+Validation metrics (Document-Concept Containment Relation): {'ACC': 0.7073412698412699, 'F1': 0.664391353811149, 'AUC': np.float64(0.7785262113600931)}
+Validation metrics (Document-Document Dependency Relation): {'ACC': 0.5833333333333334, 'F1': 0.6129032258064516, 'AUC': np.float64(0.6128019323671496)}
+Saved new best model with val_auc: 0.8939
+Model parameters saved to /content/drive/MyDrive/gkrom_v50_out/GKROM_fold4.pth！
+Epoch 96 duration: 133.49 seconds
+
