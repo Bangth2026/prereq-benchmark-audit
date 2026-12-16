@@ -77,8 +77,8 @@ def train(args):
         st = torch.load(state_path, map_location=device, weights_only=False)
         for k, m in nets.items(): m.load_state_dict(st[k])
         optimizer.load_state_dict(st['optimizer']); best_val_auc = st['best_val_auc']; start_epoch = st['epoch'] + 1
-        np.random.set_state(st['np_rng']); random.setstate(st['py_rng']); torch.set_rng_state(st['torch_rng'])
-        if torch.cuda.is_available() and st.get('cuda_rng') is not None: torch.cuda.set_rng_state_all(st['cuda_rng'])
+        np.random.set_state(st['np_rng']); random.setstate(st['py_rng']); torch.set_rng_state(st['torch_rng'].cpu())  # v54: RNG states must be CPU ByteTensors (map_location moves them to the GPU)
+        if torch.cuda.is_available() and st.get('cuda_rng') is not None: torch.cuda.set_rng_state_all([s.cpu() for s in st['cuda_rng']])
         print(f"Resumed from {state_path}: next epoch {start_epoch}, best val AUC {best_val_auc:.4f}", flush=True)
 
     for epoch in range(start_epoch, args.epochs):
