@@ -9,7 +9,7 @@ The audit covers the University Course, LectureBank and MOOC benchmarks as relea
 five simple inductive baselines and a zero-shot language-model reference. The last analysis stage was
 preregistered on OSF: osf.io/zrhn6 (embargoed until publication).
 
-Archived on Zenodo: release 1.0.0, https://doi.org/10.5281/zenodo.25113923 (all versions: https://doi.org/10.5281/zenodo.25113922); release 1.1.0: https://doi.org/10.5281/zenodo.25115108; release 1.2.0: https://doi.org/10.5281/zenodo.25123978; release 1.3.0 (https://doi.org/10.5281/zenodo.25143197) adds `pairaudit.order_structure_scores` and Section 5.9; release 1.4.0 adds the v49 revision analyses (Tables S10-S13); release 1.5.0 adds the corpus checks for the OLMo-2 reference (Tables S14-S15); release 1.5.1 adds the ConLearn audit (Table S16); release 1.5.2 adds its concept-group five-fold evaluation (Table S17); release 1.6.0 completes the registered GKROM analysis on all five concept folds (Section 5.5, Table S9).
+Archived on Zenodo: release 1.0.0, https://doi.org/10.5281/zenodo.25113923 (all versions: https://doi.org/10.5281/zenodo.25113922); release 1.1.0: https://doi.org/10.5281/zenodo.25115108; release 1.2.0: https://doi.org/10.5281/zenodo.25123978; release 1.3.0 (https://doi.org/10.5281/zenodo.25143197) adds `pairaudit.order_structure_scores` and Section 5.9; release 1.4.0 adds the v49 revision analyses (Tables S10-S13); release 1.5.0 adds the corpus checks for the OLMo-2 reference (Tables S14-S15); release 1.5.1 adds the ConLearn audit (Table S16); release 1.5.2 adds its concept-group five-fold evaluation (Table S17); release 1.6.0 completes the registered GKROM analysis on all five concept folds (Section 5.5, Table S9); release 1.6.1 adds two exploratory recomputations from existing outputs: G1/G2 on the two GKROM folds trained for all 500 epochs and ConLearn's scores at threshold 0.5 (Table S9 note, Section S13). Release 1.6.0 was not archived separately; its content is in 1.6.1.
 
 ## Contents
 
@@ -28,9 +28,10 @@ Archived on Zenodo: release 1.0.0, https://doi.org/10.5281/zenodo.25113923 (all 
 | `scripts/v49/` | Order-structure leakage on AL-CPL and the Course label sets (Section 5.9, Table 11). Needs local clones of `harrylclc/AL-CPL-dataset` and `harrylclc/RefD-dataset`; set `EXT_DATA` to their parent folder. |
 | `scripts/v49/`, `results/v49/` (release 1.4.0) | Revision analyses for the matched-negative and traced-positive checks: `v49_matched_dgcpl_eval.py` (Tables S11-S12; DGCPL CPU runs in `results/v49/dgcpl_cpu_lbfix_matched/`), `v49_e1_traced.py` (Table S13), `v49_labelcount_C.py` (regularisation sensitivity of the label-count model, Section 4.2), `v49_qwen_q4_eval.py` and `v49_q4_vs_dgcpl.py` (registered prompt at Q4_K_M, Tables S5, S10, S11). |
 | `scripts/v51/`, `results/v51/`, `scripts/v52/`, `results/v52/` (release 1.5.0) | Corpus checks for the OLMo-2 reference through the infini-gram API (Section 5.7, Supplementary S12): `v51_corpus_counts.py` (name and co-occurrence counts), `v51_corpus_check.py` (Table S14), `v52_verbatim_check.py` (verbatim file excerpts and prerequisite sentences, Table S15). Raw API responses are cached next to the outputs, so the tables rebuild without network access. `scripts/v51/conlearn/` holds the ConLearn audit harness; its results are in `results/v53/` and are summarised by `scripts/v53/v53_conlearn_eval.py` (Supplementary S13, Table S16; release 1.5.1); `scripts/v53/v53_conlearn_folds.py` and `v53_conlearn_folds_eval.py` give the concept-group five-fold evaluation (Table S17; release 1.5.2). |
+| `scripts/v56/`, `results/v56/` (release 1.6.1) | Exploratory recomputations from existing outputs, no model run: `gkrom_epoch_sensitivity.py` (G1/G2 on folds 2-3, the GKROM folds trained for all 500 epochs, with the bootstrap of `gkrom_eval_v50.py`; it also reproduces the five-fold values) and `conlearn_threshold.py` (share of rows ConLearn scores at or above 0.5, recall and F1, Section S13). |
 | `results/v48/llm_cpu/superseded_builds/` | Scores from earlier llama.cpp builds on 300-pair subsets, kept for the build-agreement check of Supplementary S5 only. The evaluation scripts read score files by name and never read this folder. |
 | `figures/` | Figures 1-2 and the graphical abstract (PNG and PDF). |
-| `notebooks/` | Self-contained Colab cells for the v48 GPU runs (they rebuild folds and labels and check their SHA-256 before running). |
+| `notebooks/` | Self-contained Colab cells for the v48 GPU runs (they rebuild folds and labels and check their SHA-256 before running). `v51_conlearn_grid.ipynb` is the Kaggle launcher of the ConLearn grid, stored without cell outputs; its outputs are `results/v53/conlearn_results.jsonl` and `conlearn_baselines.jsonl`. |
 | `pairaudit/`, `tests/` | The audit package (Algorithm 1 of the paper) and its tests. |
 | `docs/` | Analysis history, revision log, OSF registration text, file hashes. |
 
@@ -71,7 +72,7 @@ Concept-group folds with exactly-one-unseen and both-unseen test sets; no pair a
 
 Code and derived files: MIT. The benchmark data belong to their original authors (DGCPL, LectureBank, AL-CPL, PREREQ releases); the files here contain only concept ids, labels and derived splits.
 
-## Reproducing the revision tables (releases 1.4.0-1.6.0)
+## Reproducing the revision tables (releases 1.4.0-1.6.1)
 
 ```
 export AUDIT_WORK=$PWD PAIRAUDIT=$PWD     # with DGCPL/ (commit 8bfa55ac) and LectureBank/ cloned here
@@ -89,5 +90,7 @@ python scripts/v53/v53_conlearn_folds_eval.py   # Table S17 (release 1.5.2; read
 # Table S9, G1/G2 on five folds (release 1.6.0); needs a GKROM clone (commit 1880f59) and sentence-transformers
 mkdir -p gk_preds && for k in 0 1; do cp results/v47/gkrom_pred_fold$k.csv gk_preds/pred_fold$k.csv; done
 GKROM_DIR=GKROM PRED_DIRS=gk_preds:results/v55/gkrom OUT_DIR=gk_out DGCPL_MOOC=DGCPL/data/MOOC python scripts/v50/gkrom/gkrom_eval_v50.py
+python scripts/v56/gkrom_epoch_sensitivity.py   # Table S9 note: folds 2-3 only (release 1.6.1; reads results/v55/gkrom/gkrom_eval_rows.csv)
+python scripts/v56/conlearn_threshold.py        # Section S13: ConLearn F1 at threshold 0.5 (release 1.6.1)
 ```
 These commands were run from a clean extraction of this release on 15 December 2026; every output matched the JSON files shipped in `results/` to the third decimal.

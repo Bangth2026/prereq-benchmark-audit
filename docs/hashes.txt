@@ -1,8 +1,8 @@
 4659178ec3538e9c96bb0a58b0e2ca0c5d664dda9f1bb9e2d208eb002f3a5e0c  ./.gitignore
-cfce6daa119bfbaa6d640877dced4b4ee7269cb4ae31d1a93c5d9cd87fb5dbc1  ./.zenodo.json
-dee92773cabbf4fa0e5ca35c29fb623bff5720de95e66a4a838a43494eb05efc  ./CITATION.cff
+d83ece1f765a13ddf11d1b6f44aeea7ae222d662e08525fb63902fc0f710e778  ./.zenodo.json
+b8d46b194a64efea8186eeda947f5f6ec7d092d9485081e06818a0e6cd13733e  ./CITATION.cff
 eb3faa5a3ec7af42315e275290502b48de5f818ce57f09b54856eb92a3b4ef91  ./LICENSE
-b7f868cd725d4e5adee382a47dedf7689be45e999d36bbefc21e426f5dd52be1  ./README.md
+171fedce44bb48536dd6dbc854c7063e95011c51467a568fc224dbb794ed0afe  ./README.md
 96bfd025f46a51ee95bdeb54dd435b8e0e813a6d08dfc9161dc2cd0308cb18c5  ./data/LectureBank_corrected_matched_pairs.csv
 0f0488ca656b9c2408cdf365309284ce256e0ecf34c504c85b91ada8aff78858  ./data/LectureBank_corrected_pairs.csv
 27335a4c205f2fd9a71eb36eaa85f5d1c8a936cda105daa47452df80ee4568ce  ./data/cpl-cd-splits-corrected/LectureBank/fold0/test.csv
@@ -196,6 +196,7 @@ d6aeb9a5c36c4a6ca1e475520a294c985c234583c05fc299c2a214a11b23389f  ./docs/OSF_pre
 3ba84ad690a6f47897285c2194fa40e3128bd6a607295288127918f2d3ef9fcc  ./docs/revision_log_1.5.1.md
 5e035bc4f5a1a9d119cf31c71668d3856813782ab3b479e38d1d23e1f5f6b6c1  ./docs/revision_log_1.5.2.md
 a24056b32c8f2e2886090ce8002578557d0e3aa59d6e2b97f3cde70ade73ad0a  ./docs/revision_log_1.6.0.md
+bceb2a8f0dbc398c979e454609ad86a58c7548795c8104814dd975e2e194642e  ./docs/revision_log_1.6.1.md
 d251c496e9d391d5598a6c71a767ba42dbbd2ab4b656f198ce817c27dba0a811  ./docs/v48_revision_log.md
 f8f63e2eafe933c79bbd6b0745c55c8152352ae8579671d165783c860303adab  ./figures/Fig1.pdf
 37a00148a0a6635bbd63e262ac927d7c0fae561a612d759c4aa8f849779837b7  ./figures/Fig1.png
@@ -208,7 +209,7 @@ af21450113ebaf749b1b51a30ad1804802f3d76e93fc5b59b3d310ef3adfc0ab  ./notebooks/v4
 1d92044461c00c8b2d92509688ff8fe111be290f4d4021a9c9a216b1389584f1  ./notebooks/v50_gkrom_fold2.ipynb
 e08b525b9f3d84d562272e587ec9ea04e589da02c0db2e1c695f88ebf3912f63  ./notebooks/v50_gkrom_fold3.ipynb
 2267ab7b6035ae2daac59c65cf07e2c50a9eea7bb56b0574a5240f70c7dfceba  ./notebooks/v50_gkrom_fold4.ipynb
-8ae2aef7f88f7b4a04b35c32a5730bd03cd1537db09387c6ea0bd5f353d89aa9  ./notebooks/v51_conlearn_grid.ipynb
+6a131f2f9833924cd43ba7d2df14f242f410f1c635ea30854f72aec57efe8e8f  ./notebooks/v51_conlearn_grid.ipynb
 cacbc0c06bd5aa57e4fb39084f92a3accaf28e3cc2262f61edf1a768a862f835  ./pairaudit/__init__.py
 8dfd7e7ff0040930b97445e42337407932c67498a559938d3a4ed36a5ef895f6  ./pairaudit/core.py
 f22aad500f73b20ce3f1ef085a19095955f550782709d2551eebef4a49ab6ad4  ./pyproject.toml
@@ -368,6 +369,8 @@ ceacf7c9f5b1ce378168e3c4861627616aae2bfa2282a9a1c988b603c4f377e3  ./results/v55/
 bd1ec1b352a4a1589e7a98289053154e3861d90219e1df6b2ea6c25a1458ac4e  ./results/v55/gkrom/pred_fold4.csv
 2075f691f5fd645e48d571e00f5e5765f9a4fa899fc2c4f7ca67bb52d7e61643  ./results/v55/gkrom/progress_fold4.jsonl
 e6bd2c694fba187e551f94f5ac9b7858e310f82d446c3120e9f42eb1ebc3696f  ./results/v55/gkrom/results_fold4.jsonl
+e9eb6779ff10d3711eab4037b0c105390642338f3e686845e14c549e0e57e32c  ./results/v56/conlearn_threshold.json
+6856244652faa0ab9e035ab263ffdf15c17baeb123e94a5d7d2f251319b273fc  ./results/v56/gkrom/gkrom_epoch_sensitivity.json
 86be0878feb49f29bccd3e626be5edb69104b3ef715e74dbe66dbb198cc59c0a  ./run_qwen_v49.ps1
 0e34d2d58bf20fc648119470051eff9580e95edac89fd506a37a86261a61afdc  ./scripts/v46/dgcpl_kaggle.py
 5418db431c00c1a06ef00be261346dda4e9ed9b30ede8ed83ebe77388e6f6d81  ./scripts/v46/sum2.py
@@ -426,4 +429,6 @@ b36532a108dbe1ea4d0eb96a8aba82ee3e57ecd54b1c3320f70db0670fb38eff  ./scripts/v52/
 9d4481ae428eb7bce8a7f154162a665f5e1409f1abe067ad81d3aa066f012189  ./scripts/v53/v53_conlearn_eval.py
 70964ea46db0fbae98ca67b2a078ec83e9981763dc5a935eb98badd87bc4d9ce  ./scripts/v53/v53_conlearn_folds.py
 2dd3e9d8bbff889bf979e79b6d787f7450237b32575131c27bc2e3a55077063f  ./scripts/v53/v53_conlearn_folds_eval.py
+b3770c17158c7aebeaa7a8dadac2c08b4e4a471f300849d60555658d00210ab8  ./scripts/v56/conlearn_threshold.py
+9a99bdea3fb9a0a11183d41b7dea93cd17997afa4a2ff9c92f6fcea2268e8933  ./scripts/v56/gkrom_epoch_sensitivity.py
 98882dc195de9a479e5069e559ec5b5995324cd9be20a0376553ab340e329f82  ./tests/test_pairaudit.py

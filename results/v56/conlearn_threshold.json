@@ -1,0 +1,22 @@
+{
+ "DSA": {
+  "rows_all_seeds": 18108,
+  "positive_share": 0.3333333333333333,
+  "predicted_positive_share": 0.45438480229732714,
+  "recall_at_0.5": 0.6865473823724321,
+  "f1_at_0.5": 0.5810431856421762,
+  "median_score_positives": 0.58887512,
+  "median_score_negatives": 0.39907685000000004,
+  "auc_pooled": 0.7171809819237874
+ },
+ "ML": {
+  "rows_all_seeds": 77472,
+  "positive_share": 0.3333333333333333,
+  "predicted_positive_share": 0.16649886410574144,
+  "recall_at_0.5": 0.24376548946716234,
+  "f1_at_0.5": 0.32512976783823566,
+  "median_score_positives": 0.31719728,
+  "median_score_negatives": 0.0423120265,
+  "auc_pooled": 0.7724136894218119
+ }
+}
