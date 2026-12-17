@@ -9,7 +9,7 @@ The audit covers the University Course, LectureBank and MOOC benchmarks as relea
 five simple inductive baselines and a zero-shot language-model reference. The last analysis stage was
 preregistered on OSF: osf.io/zrhn6 (embargoed until publication).
 
-Archived on Zenodo: release 1.0.0, https://doi.org/10.5281/zenodo.25113923 (all versions: https://doi.org/10.5281/zenodo.25113922); release 1.1.0: https://doi.org/10.5281/zenodo.25115108; release 1.2.0: https://doi.org/10.5281/zenodo.25123978; release 1.3.0 (https://doi.org/10.5281/zenodo.25143197) adds `pairaudit.order_structure_scores` and Section 5.9; release 1.4.0 adds the v49 revision analyses (Tables S10-S13); release 1.5.0 adds the corpus checks for the OLMo-2 reference (Tables S14-S15); release 1.5.1 adds the ConLearn audit (Table S16); release 1.5.2 adds its concept-group five-fold evaluation (Table S17).
+Archived on Zenodo: release 1.0.0, https://doi.org/10.5281/zenodo.25113923 (all versions: https://doi.org/10.5281/zenodo.25113922); release 1.1.0: https://doi.org/10.5281/zenodo.25115108; release 1.2.0: https://doi.org/10.5281/zenodo.25123978; release 1.3.0 (https://doi.org/10.5281/zenodo.25143197) adds `pairaudit.order_structure_scores` and Section 5.9; release 1.4.0 adds the v49 revision analyses (Tables S10-S13); release 1.5.0 adds the corpus checks for the OLMo-2 reference (Tables S14-S15); release 1.5.1 adds the ConLearn audit (Table S16); release 1.5.2 adds its concept-group five-fold evaluation (Table S17); release 1.6.0 completes the registered GKROM analysis on all five concept folds (Section 5.5, Table S9).
 
 ## Contents
 
@@ -71,7 +71,7 @@ Concept-group folds with exactly-one-unseen and both-unseen test sets; no pair a
 
 Code and derived files: MIT. The benchmark data belong to their original authors (DGCPL, LectureBank, AL-CPL, PREREQ releases); the files here contain only concept ids, labels and derived splits.
 
-## Reproducing the revision tables (releases 1.4.0-1.5.2)
+## Reproducing the revision tables (releases 1.4.0-1.6.0)
 
 ```
 export AUDIT_WORK=$PWD PAIRAUDIT=$PWD     # with DGCPL/ (commit 8bfa55ac) and LectureBank/ cloned here
@@ -86,5 +86,8 @@ python scripts/v51/v51_corpus_check.py     # Table S14 (release 1.5.0)
 python scripts/v52/v52_verbatim_check.py   # Table S15 (reads the cached API responses)
 python scripts/v53/v53_conlearn_eval.py    # Table S16 (release 1.5.1)
 python scripts/v53/v53_conlearn_folds_eval.py   # Table S17 (release 1.5.2; reads results/v53/conlearn_folds/)
+# Table S9, G1/G2 on five folds (release 1.6.0); needs a GKROM clone (commit 1880f59) and sentence-transformers
+mkdir -p gk_preds && for k in 0 1; do cp results/v47/gkrom_pred_fold$k.csv gk_preds/pred_fold$k.csv; done
+GKROM_DIR=GKROM PRED_DIRS=gk_preds:results/v55/gkrom OUT_DIR=gk_out DGCPL_MOOC=DGCPL/data/MOOC python scripts/v50/gkrom/gkrom_eval_v50.py
 ```
 These commands were run from a clean extraction of this release on 15 December 2026; every output matched the JSON files shipped in `results/` to the third decimal.
