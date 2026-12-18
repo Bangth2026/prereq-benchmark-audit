@@ -1,4 +1,4 @@
-# Release 1.7.0 and 1.7.1, 18 December 2026
+# Releases 1.7.0-1.7.2, 18 December 2026
 
 Analyses for the revision of the manuscript for the Journal of the Association for Information Science and
 Technology (new title: "Lost lineage, inflated scores: Leakage and label provenance in a derived release of
@@ -43,4 +43,12 @@ No registered result changes.
   variant (4) and two pairs with C (programming language) absent from the source. The two source files share 985
   pairs, and 979 of the 1,001 DGCPL MOOC positives (97.8%) are also University Course positives (401 of 406 MOOC
   concepts shared): the two benchmarks are largely one label set with two resource collections.
+
+## Release 1.7.2 (18 December 2026)
+
+- E1 restricted to the positives of the DGCPL release's source file (`scripts/v57/e1_train0_subset.py`,
+  `results/v57/e1_train0_subset.json`; Supplementary Table S13b). 824 of the 915 E1 positive pairs lie in
+  LectureBank 2.0 `split/train_edges_positive_0.txt` read correctly. Keeping those positives and all negatives, with
+  the existing scores (no refit): language model minus DGCPL 0.104 [0.040, 0.178] on exactly-one-unseen and
+  0.209 [0.077, 0.363] on both-unseen rows, as on all E1 positives.
 
