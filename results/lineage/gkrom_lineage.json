@@ -1,0 +1,73 @@
+{
+ "University_Course": {
+  "rows": 8694,
+  "distinct_rows": 8694,
+  "positives": 4347,
+  "negatives": 4347,
+  "shipped_source_pairs": 1007,
+  "shipped_source_equals_upstream_after_name_normalisation": false,
+  "positives_that_are_source_pairs_as_written": 1007,
+  "positives_implied_by_source_paths_only": 3340,
+  "positives_outside_source_closure": 0,
+  "source_closure_size": 13495,
+  "negatives_that_are_reversed_positives": 121,
+  "split": {
+   "test_rows": 870,
+   "test_positives": 454,
+   "test_positives_implied_by_training_path": 371,
+   "test_negatives_implied_by_training_path": 23,
+   "path_rule_auc": 0.8809
+  }
+ },
+ "MOOC": {
+  "rows": 8664,
+  "distinct_rows": 8664,
+  "positives": 4332,
+  "negatives": 4332,
+  "shipped_source_pairs": 1004,
+  "shipped_source_equals_upstream_after_name_normalisation": true,
+  "positives_that_are_source_pairs_as_written": 1004,
+  "positives_implied_by_source_paths_only": 3328,
+  "positives_outside_source_closure": 0,
+  "source_closure_size": 13434,
+  "negatives_that_are_reversed_positives": 113,
+  "split": {
+   "test_rows": 866,
+   "test_positives": 452,
+   "test_positives_implied_by_training_path": 382,
+   "test_negatives_implied_by_training_path": 21,
+   "path_rule_auc": 0.8972
+  }
+ },
+ "LectureBank": {
+  "rows": 1642,
+  "distinct_rows": 1642,
+  "positives": 821,
+  "negatives": 821,
+  "concepts_in_index": 320,
+  "shipped_annotation_equals_upstream": true,
+  "positives_matching_lb2_annotation_by_index_shift": {
+   "-2": 3,
+   "-1": 1,
+   "0": 467,
+   "1": 0,
+   "2": 1
+  },
+  "positives_matching_split_edges_read_correctly": 518,
+  "positives_matching_split_edges_read_unshifted": 4,
+  "positive_provenance": {
+   "lb2_annotation": 467,
+   "implied_by_lb2_annotation_paths": 348,
+   "other": 6
+  },
+  "negatives_that_are_reversed_positives": 3,
+  "split": {
+   "test_rows": 164,
+   "test_positives": 82,
+   "test_positives_implied_by_training_path": 50,
+   "test_negatives_implied_by_training_path": 0,
+   "path_rule_auc": 0.8049
+  }
+ },
+ "runtime_seconds": 0.4
+}
