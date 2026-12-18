@@ -1,0 +1,66 @@
+        benchmark  n_pairs  n_concepts  tau2  rho2 method  coverage_auc  coverage_diff  mean_width_auc  mean_width_diff
+University_Course      387         293   0.0   0.0 twoway         1.000          1.000           0.157            0.233
+University_Course      387         293   0.0   0.0   pair         0.947          0.959           0.090            0.134
+University_Course      387         293   0.0   0.0 fold_t         0.957          0.951           0.125            0.182
+        benchmark  n_pairs  n_concepts  tau2  rho2 method  coverage_auc  coverage_diff  mean_width_auc  mean_width_diff
+University_Course      387         293  0.25   0.0 twoway         0.996          0.999           0.165            0.195
+University_Course      387         293  0.25   0.0   pair         0.878          0.940           0.090            0.112
+University_Course      387         293  0.25   0.0 fold_t         0.939          0.949           0.137            0.155
+        benchmark  n_pairs  n_concepts  tau2  rho2 method  coverage_auc  coverage_diff  mean_width_auc  mean_width_diff
+University_Course      387         293   1.0   0.0 twoway         0.992          0.999           0.172            0.144
+University_Course      387         293   1.0   0.0   pair         0.834          0.942           0.090            0.082
+University_Course      387         293   1.0   0.0 fold_t         0.943          0.955           0.151            0.117
+        benchmark  n_pairs  n_concepts  tau2  rho2 method  coverage_auc  coverage_diff  mean_width_auc  mean_width_diff
+University_Course      387         293  0.25  0.25 twoway         0.992          0.998           0.172            0.183
+University_Course      387         293  0.25  0.25   pair         0.849          0.942           0.090            0.105
+University_Course      387         293  0.25  0.25 fold_t         0.947          0.956           0.153            0.148
+        benchmark  n_pairs  n_concepts  tau2  rho2 method  coverage_auc  coverage_diff  mean_width_auc  mean_width_diff
+University_Course      387         293   1.0  0.25 twoway         0.993          0.999           0.176            0.139
+University_Course      387         293   1.0  0.25   pair         0.818          0.944           0.090            0.079
+University_Course      387         293   1.0  0.25 fold_t         0.942          0.948           0.159            0.111
+  benchmark  n_pairs  n_concepts  tau2  rho2 method  coverage_auc  coverage_diff  mean_width_auc  mean_width_diff
+LectureBank      201         150   0.0   0.0 twoway         0.998          0.998           0.216            0.323
+LectureBank      201         150   0.0   0.0   pair         0.944          0.940           0.125            0.186
+LectureBank      201         150   0.0   0.0 fold_t         0.959          0.952           0.187            0.276
+  benchmark  n_pairs  n_concepts  tau2  rho2 method  coverage_auc  coverage_diff  mean_width_auc  mean_width_diff
+LectureBank      201         150  0.25   0.0 twoway         0.998          1.000           0.227            0.275
+LectureBank      201         150  0.25   0.0   pair         0.889          0.954           0.125            0.156
+LectureBank      201         150  0.25   0.0 fold_t         0.947          0.968           0.203            0.235
+  benchmark  n_pairs  n_concepts  tau2  rho2 method  coverage_auc  coverage_diff  mean_width_auc  mean_width_diff
+LectureBank      201         150   1.0   0.0 twoway         0.994          1.000           0.233            0.203
+LectureBank      201         150   1.0   0.0   pair         0.855          0.945           0.124            0.115
+LectureBank      201         150   1.0   0.0 fold_t         0.940          0.939           0.217            0.167
+  benchmark  n_pairs  n_concepts  tau2  rho2 method  coverage_auc  coverage_diff  mean_width_auc  mean_width_diff
+LectureBank      201         150  0.25  0.25 twoway         0.992          1.000           0.233            0.258
+LectureBank      201         150  0.25  0.25   pair         0.877          0.949           0.125            0.147
+LectureBank      201         150  0.25  0.25 fold_t         0.943          0.949           0.217            0.214
+  benchmark  n_pairs  n_concepts  tau2  rho2 method  coverage_auc  coverage_diff  mean_width_auc  mean_width_diff
+LectureBank      201         150   1.0  0.25 twoway         0.991          0.999           0.238            0.197
+LectureBank      201         150   1.0  0.25   pair         0.848          0.942           0.125            0.111
+LectureBank      201         150   1.0  0.25 fold_t         0.938          0.963           0.229            0.169
+benchmark  n_pairs  n_concepts  tau2  rho2 method  coverage_auc  coverage_diff  mean_width_auc  mean_width_diff
+     MOOC      381         271   0.0   0.0 twoway         0.999          0.996           0.158            0.235
+     MOOC      381         271   0.0   0.0   pair         0.959          0.952           0.092            0.136
+     MOOC      381         271   0.0   0.0 fold_t         0.958          0.936           0.130            0.190
+benchmark  n_pairs  n_concepts  tau2  rho2 method  coverage_auc  coverage_diff  mean_width_auc  mean_width_diff
+     MOOC      381         271  0.25   0.0 twoway         0.994          0.999           0.166            0.198
+     MOOC      381         271  0.25   0.0   pair         0.903          0.947           0.092            0.114
+     MOOC      381         271  0.25   0.0 fold_t         0.950          0.961           0.145            0.162
+benchmark  n_pairs  n_concepts  tau2  rho2 method  coverage_auc  coverage_diff  mean_width_auc  mean_width_diff
+     MOOC      381         271   1.0   0.0 twoway         0.996          0.998           0.174            0.146
+     MOOC      381         271   1.0   0.0   pair         0.843          0.941           0.091            0.083
+     MOOC      381         271   1.0   0.0 fold_t         0.937          0.942           0.166            0.117
+benchmark  n_pairs  n_concepts  tau2  rho2 method  coverage_auc  coverage_diff  mean_width_auc  mean_width_diff
+     MOOC      381         271  0.25  0.25 twoway         0.996          1.000           0.174            0.185
+     MOOC      381         271  0.25  0.25   pair         0.856          0.954           0.091            0.106
+     MOOC      381         271  0.25  0.25 fold_t         0.943          0.947           0.166            0.149
+benchmark  n_pairs  n_concepts  tau2  rho2 method  coverage_auc  coverage_diff  mean_width_auc  mean_width_diff
+     MOOC      381         271   1.0  0.25 twoway         0.987          0.999           0.176            0.141
+     MOOC      381         271   1.0  0.25   pair         0.815          0.932           0.091            0.080
+     MOOC      381         271   1.0  0.25 fold_t         0.935          0.933           0.172            0.112
+       coverage_auc               coverage_diff              
+                min   mean    max           min   mean    max
+method                                                       
+fold_t        0.935  0.945  0.959         0.933  0.950  0.968
+pair          0.815  0.874  0.959         0.932  0.946  0.959
+twoway        0.987  0.995  1.000         0.996  0.999  1.000

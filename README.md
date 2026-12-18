@@ -2,14 +2,14 @@
 
 Code, data splits, predictions and analysis logs for
 
-> Truong, H.B. *Seen concepts, inflated scores: leakage-corrected splits and an audit of concept prerequisite benchmarks.* Manuscript submitted to Information Sciences (2026).
+> Truong, H.B. *Lost lineage, inflated scores: Leakage and label provenance in a derived release of concept prerequisite benchmarks.* Manuscript submitted to the Journal of the Association for Information Science and Technology (2026).
 
 The audit covers the University Course, LectureBank and MOOC benchmarks as released with DGCPL
 (github.com/wisejw/DGCPL, commit 8bfa55ac), DGCPL itself, GKROM (github.com/wisejw/GKROM, MOOC only),
 five simple inductive baselines and a zero-shot language-model reference. The last analysis stage was
 preregistered on OSF: osf.io/zrhn6 (embargoed until publication).
 
-Archived on Zenodo: release 1.0.0, https://doi.org/10.5281/zenodo.25113923 (all versions: https://doi.org/10.5281/zenodo.25113922); release 1.1.0: https://doi.org/10.5281/zenodo.25115108; release 1.2.0: https://doi.org/10.5281/zenodo.25123978; release 1.3.0 (https://doi.org/10.5281/zenodo.25143197) adds `pairaudit.order_structure_scores` and Section 5.9; release 1.4.0 adds the v49 revision analyses (Tables S10-S13); release 1.5.0 adds the corpus checks for the OLMo-2 reference (Tables S14-S15); release 1.5.1 adds the ConLearn audit (Table S16); release 1.5.2 adds its concept-group five-fold evaluation (Table S17); release 1.6.0 completes the registered GKROM analysis on all five concept folds (Section 5.5, Table S9); release 1.6.1 adds two exploratory recomputations from existing outputs: G1/G2 on the two GKROM folds trained for all 500 epochs and ConLearn's scores at threshold 0.5 (Table S9 note, Section S13). Release 1.6.0 was not archived separately; its content is in 1.6.1.
+Archived on Zenodo: release 1.0.0, https://doi.org/10.5281/zenodo.25113923 (all versions: https://doi.org/10.5281/zenodo.25113922); release 1.1.0: https://doi.org/10.5281/zenodo.25115108; release 1.2.0: https://doi.org/10.5281/zenodo.25123978; release 1.3.0 (https://doi.org/10.5281/zenodo.25143197) adds `pairaudit.order_structure_scores` and Section 5.9; release 1.4.0 adds the v49 revision analyses (Tables S10-S13); release 1.5.0 adds the corpus checks for the OLMo-2 reference (Tables S14-S15); release 1.5.1 adds the ConLearn audit (Table S16); release 1.5.2 adds its concept-group five-fold evaluation (Table S17); release 1.6.0 completes the registered GKROM analysis on all five concept folds (Section 5.5, Table S9); release 1.6.1 adds two exploratory recomputations from existing outputs: G1/G2 on the two GKROM folds trained for all 500 epochs and ConLearn's scores at threshold 0.5 (Table S9 note, Section S13). Release 1.6.0 was not archived separately; its content is in 1.6.1. Release 1.7.0 adds the analyses of the JASIST revision: repeated rows in the DGCPL files, a provenance field for every pair of the corrected LectureBank labels, a coverage simulation of the two-way bootstrap with fold-level t intervals, and a small DGCPL hyperparameter check (`scripts/v57/`, `results/v57/`; see `docs/revision_log_1.7.0.md`).
 
 ## Contents
 
@@ -19,6 +19,7 @@ Archived on Zenodo: release 1.0.0, https://doi.org/10.5281/zenodo.25113923 (all 
 | `data/cpl-cd-splits-corrected/` | The same folds with the 13-51 training/validation pairs per fold that an index error dropped restored (`dropped_pairs.csv`); identical test files. **Use these for new work.** |
 | `data/sensitivity/concept-disjoint-validation/` | Corrected folds whose validation set is all training pairs touching one eighth of the training concepts (seed 200 + fold). |
 | `data/LectureBank_corrected_pairs.csv` | LectureBank labels for the 246 DGCPL concepts rebuilt from the LectureBank 2.0 split files read with 0-based ids (915 + 915 pairs; SHA-256 0f0488ca...78858). |
+| `data/LectureBank_corrected_pairs_provenance.csv` | The same 1,830 rows with a `provenance` field (`lb2_annotation`, `lb1_annotation`, `split_only`, `split_negative`), a `traced` flag and the LectureBank 2.0 topic ids of both concepts. **Default for new work: rows with `traced == 1`** (578 positives, 915 negatives). The original file is unchanged so that its registered SHA-256 still holds. |
 | `data/LectureBank_corrected_matched_pairs.csv` | The same positives with half the negatives replaced by reversed positives (DGCPL negative mix). |
 | `data/lecturebank-corrected-folds/`, `data/lecturebank-corrected-matched-folds/` | Concept-group folds on the corrected labels. |
 | `results/v46/` | DGCPL predictions (five-seed probability average) on authors' splits and CPL-CD; per-seed AUCs; evaluation. |
@@ -29,6 +30,7 @@ Archived on Zenodo: release 1.0.0, https://doi.org/10.5281/zenodo.25113923 (all 
 | `scripts/v49/`, `results/v49/` (release 1.4.0) | Revision analyses for the matched-negative and traced-positive checks: `v49_matched_dgcpl_eval.py` (Tables S11-S12; DGCPL CPU runs in `results/v49/dgcpl_cpu_lbfix_matched/`), `v49_e1_traced.py` (Table S13), `v49_labelcount_C.py` (regularisation sensitivity of the label-count model, Section 4.2), `v49_qwen_q4_eval.py` and `v49_q4_vs_dgcpl.py` (registered prompt at Q4_K_M, Tables S5, S10, S11). |
 | `scripts/v51/`, `results/v51/`, `scripts/v52/`, `results/v52/` (release 1.5.0) | Corpus checks for the OLMo-2 reference through the infini-gram API (Section 5.7, Supplementary S12): `v51_corpus_counts.py` (name and co-occurrence counts), `v51_corpus_check.py` (Table S14), `v52_verbatim_check.py` (verbatim file excerpts and prerequisite sentences, Table S15). Raw API responses are cached next to the outputs, so the tables rebuild without network access. `scripts/v51/conlearn/` holds the ConLearn audit harness; its results are in `results/v53/` and are summarised by `scripts/v53/v53_conlearn_eval.py` (Supplementary S13, Table S16; release 1.5.1); `scripts/v53/v53_conlearn_folds.py` and `v53_conlearn_folds_eval.py` give the concept-group five-fold evaluation (Table S17; release 1.5.2). |
 | `scripts/v56/`, `results/v56/` (release 1.6.1) | Exploratory recomputations from existing outputs, no model run: `gkrom_epoch_sensitivity.py` (G1/G2 on folds 2-3, the GKROM folds trained for all 500 epochs, with the bootstrap of `gkrom_eval_v50.py`; it also reproduces the five-fold values) and `conlearn_threshold.py` (share of rows ConLearn scores at or above 0.5, recall and F1, Section S13). |
+| `scripts/v57/`, `results/v57/` (release 1.7.0) | JASIST revision: `duplicate_rows.py` (repeated rows in the DGCPL files; test rows that repeat a training row), `mean_of_folds.py` (mean-of-fold columns of Tables 4-5), `bootstrap_coverage.py` (coverage simulation of the two-way concept bootstrap, Table S18), `fold_t_check.py` (both-unseen contrasts with fold-level t intervals, Table S19), `provenance_column.py` (per-pair provenance of the corrected labels), `dgcpl_run_hp.py` and `dgcpl_grid.sh` (DGCPL learning-rate and dropout check on concept-disjoint validation, Table S20). |
 | `results/v48/llm_cpu/superseded_builds/` | Scores from earlier llama.cpp builds on 300-pair subsets, kept for the build-agreement check of Supplementary S5 only. The evaluation scripts read score files by name and never read this folder. |
 | `figures/` | Figures 1-2 and the graphical abstract (PNG and PDF). |
 | `notebooks/` | Self-contained Colab cells for the v48 GPU runs (they rebuild folds and labels and check their SHA-256 before running). `v51_conlearn_grid.ipynb` is the Kaggle launcher of the ConLearn grid, stored without cell outputs; its outputs are `results/v53/conlearn_results.jsonl` and `conlearn_baselines.jsonl`. |
@@ -43,12 +45,12 @@ python -c "
 import pandas as pd
 from pairaudit import audit_split, member_folds, two_way_bootstrap
 tr = pd.read_csv('train.csv'); te = pd.read_csv('test.csv')   # columns a, b, y
-print(audit_split(tr, te))   # members seen, reverse leakage, reverse-rule AUC and its bound, label-count AUC
+print(audit_split(tr, te))   # members seen, repeated rows, reverse leakage, reverse-rule AUC and its bound, label-count AUC
 "
 ```
 
 `member_folds(pairs, k, seed)` yields member-disjoint folds tagged one_unseen / both_unseen; `two_way_bootstrap(df, cols)`
-returns replicate AUCs for intervals and paired differences. `pytest tests` checks Proposition 1 and reproduces Table 2.
+returns replicate AUCs for intervals and paired differences. `pytest tests` checks Proposition 1 and the repeated-row count and reproduces Table 3 of the paper.
 
 ## Reproducing
 

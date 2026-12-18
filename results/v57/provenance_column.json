@@ -1,0 +1,9 @@
+{
+ "counts": {
+  "split_negative": 915,
+  "lb1_annotation": 355,
+  "split_only": 337,
+  "lb2_annotation": 223
+ },
+ "rows": 1830
+}

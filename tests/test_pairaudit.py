@@ -47,11 +47,12 @@ def test_bootstrap_runs():
 @pytest.mark.skipif(not os.path.exists(os.path.join(os.environ.get("AUDIT_WORK", "."), "DGCPL/data")), reason="DGCPL data not present")
 def test_table2_reproduced():
     root = os.environ.get("AUDIT_WORK", ".")
-    expect = {"University_Course": (73, 202, 0.801), "LectureBank": (56, 121, 0.836), "MOOC": (60, 201, 0.757)}
-    for ds, (nrev, nte, auc) in expect.items():
+    expect = {"University_Course": (73, 202, 0.801, 19), "LectureBank": (56, 121, 0.836, 16), "MOOC": (60, 201, 0.757, 23)}
+    for ds, (nrev, nte, auc, ndup) in expect.items():
         rd = lambda s: pd.read_csv(f"{root}/DGCPL/data/{ds}/{s}.csv").rename(columns={"start_concept": "a", "end_concept": "b", "result": "y"})
         r = audit_split(rd("train"), rd("test"))
         assert round(r["reverse_in_train"] * nte) == nrev and abs(r["reverse_rule_auc"] - auc) < 0.0015
+        assert r["test_rows_in_train"] == ndup
 
 
 def test_order_structure_transitive_chain():
@@ -63,3 +64,10 @@ def test_order_structure_transitive_chain():
     rng = np.random.default_rng(0); m = rng.random(len(df)) < 0.8
     s = order_structure_scores(df[m], df[~m])
     assert roc_auc_score(df[~m].y, s) > 0.95
+
+
+def test_exact_duplicates_counted():
+    tr = pd.DataFrame({"a": [1, 1, 2], "b": [2, 2, 3], "y": [0, 0, 1]})
+    te = pd.DataFrame({"a": [1, 3], "b": [2, 1], "y": [0, 0]})
+    r = audit_split(tr, te)
+    assert r["test_rows_in_train"] == 1 and r["duplicate_train_rows"] == 1

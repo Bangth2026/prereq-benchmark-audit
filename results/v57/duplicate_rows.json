@@ -1,0 +1,38 @@
+{
+ "University_Course": {
+  "rows": 2014,
+  "distinct_rows": 1892,
+  "distinct_pairs": 1892,
+  "duplicate_rows": 122,
+  "duplicate_positive_rows": 2,
+  "pairs_with_both_labels": 0,
+  "test_rows": 202,
+  "test_rows_in_train": 19,
+  "test_rows_in_val": 1,
+  "test_rows_in_train_or_val": 20
+ },
+ "LectureBank": {
+  "rows": 1202,
+  "distinct_rows": 1145,
+  "distinct_pairs": 1145,
+  "duplicate_rows": 57,
+  "duplicate_positive_rows": 0,
+  "pairs_with_both_labels": 0,
+  "test_rows": 121,
+  "test_rows_in_train": 16,
+  "test_rows_in_val": 0,
+  "test_rows_in_train_or_val": 16
+ },
+ "MOOC": {
+  "rows": 2006,
+  "distinct_rows": 1884,
+  "distinct_pairs": 1884,
+  "duplicate_rows": 122,
+  "duplicate_positive_rows": 2,
+  "pairs_with_both_labels": 0,
+  "test_rows": 201,
+  "test_rows_in_train": 23,
+  "test_rows_in_val": 4,
+  "test_rows_in_train_or_val": 26
+ }
+}

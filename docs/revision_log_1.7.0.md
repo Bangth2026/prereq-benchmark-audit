@@ -1,0 +1,30 @@
+# Release 1.7.0, 18 December 2026
+
+Analyses for the revision of the manuscript for the Journal of the Association for Information Science and
+Technology (new title: "Lost lineage, inflated scores: Leakage and label provenance in a derived release of
+concept prerequisite benchmarks"). All are exploratory and were added after every earlier result was known.
+No registered result changes.
+
+- Repeated rows (`scripts/v57/duplicate_rows.py`, `results/v57/duplicate_rows.json`; main-text Tables 1 and 3,
+  Supplementary Table S2b). The DGCPL pair files repeat 122, 57 and 122 rows exactly (2, 0 and 2 positives),
+  which explains why the concept folds hold 1,892, 1,145 and 1,884 distinct pairs rather than 2,014, 1,202 and
+  2,006 rows. In the published split 19/202, 16/121 and 23/201 test rows repeat a training row (all negatives
+  but one MOOC positive).
+- `pairaudit.audit_split` now also returns `test_rows_in_train` and `duplicate_train_rows`; tests extended
+  (`pytest tests`: 6 passed, including the reproduction of main-text Table 3 when DGCPL data are present).
+- Mean-of-fold columns of main-text Tables 4 and 5 (`scripts/v57/mean_of_folds.py`), read from
+  `results/v48/eval_v48.json`.
+- Coverage simulation of the two-way concept bootstrap (`scripts/v57/bootstrap_coverage.py`, Table S18): on the
+  real both-unseen pair structures, 1,000 simulated data sets per setting and 1,000 replicates each, the two-way
+  bootstrap covered the population AUC in 98.7-100% and the difference in 99.6-100% of data sets (conservative);
+  a bootstrap over pairs covered the AUC in as few as 81.5%; a fold-level t interval was close to nominal.
+- Fold-level t intervals for every both-unseen contrast (`scripts/v57/fold_t_check.py`, Table S19). No conclusion
+  changes; among the both-unseen DGCPL drops only LectureBank's excludes zero, as with Holm-adjusted p-values.
+- Per-pair provenance of the corrected LectureBank labels (`scripts/v57/provenance_column.py`,
+  `data/LectureBank_corrected_pairs_provenance.csv`): 223 positives from the LectureBank 2.0 annotation, 355 from
+  the 1.0 annotation only, 337 from the split files only, 915 split negatives. The original file is unchanged.
+- DGCPL hyperparameter check on University Course with concept-disjoint validation (`scripts/v57/dgcpl_run_hp.py`,
+  `dgcpl_grid.sh`, `dgcpl_grid_eval.py`; Table S20): three configurations, seed 42, CPU. Tuning moved DGCPL's
+  pooled AUC by -0.002 (>=1 unseen) and +0.002 (both unseen); the BERT-directional regression with C tuned on the
+  same validation pairs stayed ahead on both-unseen pairs (-0.021 [-0.094, 0.038]).
+- README, CITATION.cff and .zenodo.json at version 1.7.0; `docs/hashes.txt` regenerated.

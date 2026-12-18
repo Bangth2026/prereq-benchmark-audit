@@ -57,7 +57,8 @@ def label_count_auc(train: pd.DataFrame, test: pd.DataFrame, C: float = 1.0) -> 
 def audit_split(train: pd.DataFrame, test: pd.DataFrame) -> dict:
     """Leakage descriptors of a published split and what they are worth.
 
-    Returns the share of test pairs with both / at least one member in training, the share with their reverse
+    Returns the number of test rows that repeat a training row exactly (same pair, same label) and of duplicated
+    training rows, the share of test pairs with both / at least one member in training, the share with their reverse
     labelled in training (overall, among positives = alpha, among negatives = beta), the accuracy of the reverse
     rule on leaked pairs, its empirical AUC, the closed-form value of Proposition 1, and the label-count AUC."""
     train, test = _check(train), _check(test)
@@ -69,8 +70,11 @@ def audit_split(train: pd.DataFrame, test: pd.DataFrame) -> dict:
     alpha = float(rev[y == 1].mean()) if (y == 1).any() else float("nan")
     beta = float(rev[y == 0].mean()) if (y == 0).any() else float("nan")
     s = reverse_rule_scores(train, test)
+    rows = set(train[["a", "b", "y"]].itertuples(index=False, name=None))
+    dup_test = int(sum(r in rows for r in test[["a", "b", "y"]].itertuples(index=False, name=None)))
     return {
         "n_train": len(train), "n_test": len(test),
+        "test_rows_in_train": dup_test, "duplicate_train_rows": int(train.duplicated(["a", "b", "y"]).sum()),
         "both_members_seen": float(np.mean([(a in seen) and (b in seen) for a, b in test[["a", "b"]].itertuples(index=False)])),
         "any_member_seen": float(np.mean([(a in seen) or (b in seen) for a, b in test[["a", "b"]].itertuples(index=False)])),
         "reverse_in_train": float(rev.mean()), "alpha": alpha, "beta": beta,

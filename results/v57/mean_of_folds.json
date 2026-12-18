@@ -1,0 +1,80 @@
+{
+ "University_Course": {
+  "ge1": {
+   "DGCPL_pooled": 0.8003830451848483,
+   "DGCPL_mean_of_folds": 0.8048117344648545,
+   "drop_mean_of_folds": 0.08798826553514538,
+   "best_baseline": "minilm_dir",
+   "best_mean_of_folds": 0.8169145829899473,
+   "DGCPL_minus_best_mean_of_folds": -0.012102848525092802
+  },
+  "both": {
+   "DGCPL_pooled": 0.7745108521330055,
+   "DGCPL_mean_of_folds": 0.7440343917852503,
+   "drop_mean_of_folds": 0.1487656082147496,
+   "best_baseline": "bert_dir",
+   "best_mean_of_folds": 0.7859524138731748,
+   "DGCPL_minus_best_mean_of_folds": -0.0419180220879245
+  },
+  "ge1_once": {
+   "DGCPL_pooled": 0.801314173215097,
+   "DGCPL_mean_of_folds": 0.7985068721284188,
+   "drop_mean_of_folds": 0.09429312787158117,
+   "best_baseline": "minilm_dir",
+   "best_mean_of_folds": 0.810329130813033,
+   "DGCPL_minus_best_mean_of_folds": -0.011822258684614284
+  }
+ },
+ "LectureBank": {
+  "ge1": {
+   "DGCPL_pooled": 0.6777483442491602,
+   "DGCPL_mean_of_folds": 0.700721474580097,
+   "drop_mean_of_folds": 0.17715352541990292,
+   "best_baseline": "label_counts",
+   "best_mean_of_folds": 0.7444134453430674,
+   "DGCPL_minus_best_mean_of_folds": -0.04369197076297038
+  },
+  "both": {
+   "DGCPL_pooled": 0.6001489572989077,
+   "DGCPL_mean_of_folds": 0.6067946027430284,
+   "drop_mean_of_folds": 0.27108039725697153,
+   "best_baseline": "bert_dir",
+   "best_mean_of_folds": 0.6838322351533745,
+   "DGCPL_minus_best_mean_of_folds": -0.07703763241034611
+  },
+  "ge1_once": {
+   "DGCPL_pooled": 0.7298191739258099,
+   "DGCPL_mean_of_folds": 0.7391246893140039,
+   "drop_mean_of_folds": 0.13875031068599608,
+   "best_baseline": "label_counts",
+   "best_mean_of_folds": 0.7252347822304407,
+   "DGCPL_minus_best_mean_of_folds": 0.013889907083563191
+  }
+ },
+ "MOOC": {
+  "ge1": {
+   "DGCPL_pooled": 0.8184801059040678,
+   "DGCPL_mean_of_folds": 0.8188311592966041,
+   "drop_mean_of_folds": 0.09852884070339574,
+   "best_baseline": "minilm_dir",
+   "best_mean_of_folds": 0.8210130322569281,
+   "DGCPL_minus_best_mean_of_folds": -0.002181872960324016
+  },
+  "both": {
+   "DGCPL_pooled": 0.808879286311681,
+   "DGCPL_mean_of_folds": 0.7961795257079849,
+   "drop_mean_of_folds": 0.12118047429201495,
+   "best_baseline": "minilm_dir",
+   "best_mean_of_folds": 0.8329048797090621,
+   "DGCPL_minus_best_mean_of_folds": -0.03672535400107724
+  },
+  "ge1_once": {
+   "DGCPL_pooled": 0.8330876371646474,
+   "DGCPL_mean_of_folds": 0.8265327603542832,
+   "drop_mean_of_folds": 0.0908272396457166,
+   "best_baseline": "minilm_dir",
+   "best_mean_of_folds": 0.8349612234284896,
+   "DGCPL_minus_best_mean_of_folds": -0.008428463074206305
+  }
+ }
+}

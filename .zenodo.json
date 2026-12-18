@@ -1,7 +1,7 @@
 {
-  "title": "prereq-benchmark-audit: code, concept-disjoint splits (CPL-CD), corrected LectureBank labels and analyses for \"Seen concepts, inflated scores: leakage-corrected splits and an audit of concept prerequisite benchmarks\"",
+  "title": "prereq-benchmark-audit: code, concept-disjoint splits (CPL-CD), corrected LectureBank labels with per-pair provenance and analyses for \"Lost lineage, inflated scores: Leakage and label provenance in a derived release of concept prerequisite benchmarks\"",
   "upload_type": "software",
-  "description": "Audit of concept prerequisite relation benchmarks (University Course, LectureBank, MOOC) as released with DGCPL: leakage descriptors, concept-disjoint five-fold splits (CPL-CD, as used and corrected), DGCPL and GKROM reruns, five inductive baselines, a zero-shot language-model reference, the LectureBank label-provenance check and labels rebuilt from LectureBank 2.0, with all predictions, evaluation scripts and analysis logs. The final analysis stage was preregistered on OSF (osf.io/zrhn6).",
+  "description": "Audit of concept prerequisite relation benchmarks (University Course, LectureBank, MOOC) as released with DGCPL: leakage descriptors, concept-disjoint five-fold splits (CPL-CD, as used and corrected), DGCPL and GKROM reruns, five inductive baselines, a zero-shot language-model reference, the LectureBank label-provenance check and labels rebuilt from LectureBank 2.0 with a provenance field for every pair, a coverage simulation of the two-way concept bootstrap, with all predictions, evaluation scripts and analysis logs. The final analysis stage was preregistered on OSF (osf.io/zrhn6).",
   "creators": [
     {
       "name": "Truong, Hai Bang",
@@ -16,7 +16,10 @@
     "benchmark audit",
     "pair-input prediction",
     "label provenance",
-    "concept-disjoint evaluation"
+    "concept-disjoint evaluation",
+    "data provenance",
+    "data reuse",
+    "derived datasets"
   ],
   "related_identifiers": [
     {
@@ -25,5 +28,5 @@
       "scheme": "url"
     }
   ],
-  "version": "1.6.1"
+  "version": "1.7.0"
 }
