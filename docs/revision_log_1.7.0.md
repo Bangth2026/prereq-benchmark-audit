@@ -1,4 +1,4 @@
-# Release 1.7.0, 18 December 2026
+# Release 1.7.0 and 1.7.1, 18 December 2026
 
 Analyses for the revision of the manuscript for the Journal of the Association for Information Science and
 Technology (new title: "Lost lineage, inflated scores: Leakage and label provenance in a derived release of
@@ -33,3 +33,14 @@ No registered result changes.
   `split/train_edges_positive_0.txt` read with identifiers numbered from 1 reproduces 601 of the 601 positives
   (read correctly, 2); no other split file reproduces more than 549.
 - README, CITATION.cff and .zenodo.json at version 1.7.0; `docs/hashes.txt` regenerated.
+
+## Release 1.7.1 (18 December 2026)
+
+- Lineage of the University Course and MOOC labels (`scripts/v57/ucd_mooc_lineage.py`,
+  `results/v57/ucd_mooc_lineage.json`; Supplementary Table S6c). Against the PREREQ repository that the DGCPL paper
+  links: 999 of 1,005 University Course and 999 of 1,001 MOOC positives are source pairs (CPR-Recover format
+  "A,B" = B is a prerequisite of A) reversed into prerequisite-first order; the others are an NP-complete name
+  variant (4) and two pairs with C (programming language) absent from the source. The two source files share 985
+  pairs, and 979 of the 1,001 DGCPL MOOC positives (97.8%) are also University Course positives (401 of 406 MOOC
+  concepts shared): the two benchmarks are largely one label set with two resource collections.
+

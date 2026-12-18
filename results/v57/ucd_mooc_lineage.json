@@ -1,0 +1,38 @@
+{
+ "University_Course": {
+  "dgcpl_positives": 1005,
+  "dgcpl_negatives": 887,
+  "source_pairs": 1007,
+  "positives_equal_to_source_as_prerequisite_then_dependent": 999,
+  "positives_equal_to_source_as_written": 0,
+  "negatives_that_are_source_pairs_as_written": 384,
+  "unmatched_positives": [
+   "Algorithm -> NP-completeness",
+   "Computational_complexity_theory -> NP-completeness",
+   "Computer_science -> NP-completeness",
+   "Floating_point -> C_(programming_language)",
+   "NP-completeness -> Shortest_path_problem",
+   "Object-oriented_programming -> C_(programming_language)"
+  ]
+ },
+ "MOOC": {
+  "dgcpl_positives": 1001,
+  "dgcpl_negatives": 883,
+  "source_pairs": 1004,
+  "positives_equal_to_source_as_prerequisite_then_dependent": 999,
+  "positives_equal_to_source_as_written": 0,
+  "negatives_that_are_source_pairs_as_written": 387,
+  "unmatched_positives": [
+   "Floating_point -> C_(programming_language)",
+   "Object-oriented_programming -> C_(programming_language)"
+  ]
+ },
+ "overlap": {
+  "source_pairs_shared": 985,
+  "dgcpl_positives_shared": 979,
+  "share_of_MOOC_positives_also_UCD": 0.978021978021978,
+  "concepts_shared": 401,
+  "concepts_UCD": 407,
+  "concepts_MOOC": 406
+ }
+}

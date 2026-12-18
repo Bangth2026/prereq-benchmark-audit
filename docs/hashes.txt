@@ -1,8 +1,8 @@
 4659178ec3538e9c96bb0a58b0e2ca0c5d664dda9f1bb9e2d208eb002f3a5e0c  ./.gitignore
-03fad0f4a8bacad8b913e3195942abdea0376bf59bae70e2913301e5502bc9e3  ./.zenodo.json
-2eea92a978a53dfb18fcef164474a67ddd4736925b6cbc02b62c5e2f628e2711  ./CITATION.cff
+f2b95f408b0ed5344c5f2e44a14e710be22de635771c181921a790163fab9ca2  ./.zenodo.json
+c066ed6856f568a65613bd7c0b300500f4ef256fce2753be532c4a9fa541c95c  ./CITATION.cff
 eb3faa5a3ec7af42315e275290502b48de5f818ce57f09b54856eb92a3b4ef91  ./LICENSE
-9ef0f96f60fb015a67aeae4f8afeeac6d6840d5ce69e940f4d5c06e151b22ec6  ./README.md
+9fbac44e57dff29185dd25cc52168b9945c5edfbdbbb16f7cb919520232904f2  ./README.md
 96bfd025f46a51ee95bdeb54dd435b8e0e813a6d08dfc9161dc2cd0308cb18c5  ./data/LectureBank_corrected_matched_pairs.csv
 0f0488ca656b9c2408cdf365309284ce256e0ecf34c504c85b91ada8aff78858  ./data/LectureBank_corrected_pairs.csv
 2ae087bb4140d25b3af3c9329add34ed645f3e63356b8ee0b972ad9e1b52fcae  ./data/LectureBank_corrected_pairs_provenance.csv
@@ -198,7 +198,7 @@ d6aeb9a5c36c4a6ca1e475520a294c985c234583c05fc299c2a214a11b23389f  ./docs/OSF_pre
 5e035bc4f5a1a9d119cf31c71668d3856813782ab3b479e38d1d23e1f5f6b6c1  ./docs/revision_log_1.5.2.md
 a24056b32c8f2e2886090ce8002578557d0e3aa59d6e2b97f3cde70ade73ad0a  ./docs/revision_log_1.6.0.md
 bceb2a8f0dbc398c979e454609ad86a58c7548795c8104814dd975e2e194642e  ./docs/revision_log_1.6.1.md
-d0645f688bd14df33713f38a9d5bccee2c870b198a734c0acde9331382fc153b  ./docs/revision_log_1.7.0.md
+4d1bc014d483fce969000306cb91476a7b07fe3377d18bb69b5a8b5bd096508c  ./docs/revision_log_1.7.0.md
 d251c496e9d391d5598a6c71a767ba42dbbd2ab4b656f198ce817c27dba0a811  ./docs/v48_revision_log.md
 f8f63e2eafe933c79bbd6b0745c55c8152352ae8579671d165783c860303adab  ./figures/Fig1.pdf
 37a00148a0a6635bbd63e262ac927d7c0fae561a612d759c4aa8f849779837b7  ./figures/Fig1.png
@@ -383,6 +383,7 @@ e624fe8712ed7e893d18922cc17bbc15ff72df809bbddad40bcc0d18e16e960c  ./results/v57/
 ff1b7d68999dc6d2f2301a205215a0e1d8b90b4769b6c327558bdf0b12cb5ab2  ./results/v57/fold_t_check.json
 10041710e5c4a1ce92831ea579d4ef982e881a83f0612e7070f1b9fdd13854b2  ./results/v57/mean_of_folds.json
 95d98f256c8087583593658dc854a720580eda6b07cce795ccc6dcc46989ca17  ./results/v57/provenance_column.json
+b836289c9939b9ec3933bb0e1cb30818004f24d96f35d6f13d8154865e003bb3  ./results/v57/ucd_mooc_lineage.json
 86be0878feb49f29bccd3e626be5edb69104b3ef715e74dbe66dbb198cc59c0a  ./run_qwen_v49.ps1
 0e34d2d58bf20fc648119470051eff9580e95edac89fd506a37a86261a61afdc  ./scripts/v46/dgcpl_kaggle.py
 5418db431c00c1a06ef00be261346dda4e9ed9b30ede8ed83ebe77388e6f6d81  ./scripts/v46/sum2.py
@@ -452,4 +453,5 @@ a2fbca5a7da75d20ab479a087b6dd103c8b113656ca400585fb266500f67b935  ./scripts/v57/
 aee2ff6032129210b0799061b6930d2e5474d3fb1250ed2b45ca40f20b0f9012  ./scripts/v57/fold_t_check.py
 040a56db7591e51fcede4e15c5cc87a2face65d24d8b21a36b5669cb8efadee0  ./scripts/v57/mean_of_folds.py
 f79d4eb573d8245b2062862c01782f72c9b34ae17a36c96dfa29788eccd75e6d  ./scripts/v57/provenance_column.py
+cdeae584690b5b60e7d6c47f67e8001b7f28c182e5c25ec81a04350da7f5d4df  ./scripts/v57/ucd_mooc_lineage.py
 6ade5486d31b9e3df54dee61a34717bd651d25c7481d30d5a1269c984a87caf6  ./tests/test_pairaudit.py
