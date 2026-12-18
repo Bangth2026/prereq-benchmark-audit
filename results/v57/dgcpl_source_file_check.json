@@ -1,0 +1,81 @@
+{
+ "dgcpl_positives": 601,
+ "concepts_with_several_topic_ids": {
+  "semi-supervised learning": [
+   14,
+   181
+  ],
+  "named entity recognition": [
+   34,
+   264
+  ],
+  "question answering": [
+   46,
+   62
+  ],
+  "semi supervised learning": [
+   14,
+   181
+  ],
+  "first order logic": [
+   236,
+   283
+  ],
+  "first-order logic": [
+   236,
+   283
+  ]
+ },
+ "files": {
+  "test_edges_positive_0.txt": {
+   "matched_unadjusted": 0,
+   "matched_correct": 0,
+   "edges": 155
+  },
+  "test_edges_positive_1.txt": {
+   "matched_unadjusted": 61,
+   "matched_correct": 1,
+   "edges": 155
+  },
+  "test_edges_positive_2.txt": {
+   "matched_unadjusted": 65,
+   "matched_correct": 0,
+   "edges": 155
+  },
+  "test_edges_positive_3.txt": {
+   "matched_unadjusted": 64,
+   "matched_correct": 0,
+   "edges": 155
+  },
+  "test_edges_positive_4.txt": {
+   "matched_unadjusted": 52,
+   "matched_correct": 0,
+   "edges": 155
+  },
+  "train_edges_positive_0.txt": {
+   "matched_unadjusted": 601,
+   "matched_correct": 2,
+   "edges": 1396
+  },
+  "train_edges_positive_1.txt": {
+   "matched_unadjusted": 540,
+   "matched_correct": 1,
+   "edges": 1396
+  },
+  "train_edges_positive_2.txt": {
+   "matched_unadjusted": 536,
+   "matched_correct": 2,
+   "edges": 1396
+  },
+  "train_edges_positive_3.txt": {
+   "matched_unadjusted": 537,
+   "matched_correct": 2,
+   "edges": 1396
+  },
+  "train_edges_positive_4.txt": {
+   "matched_unadjusted": 549,
+   "matched_correct": 2,
+   "edges": 1396
+  }
+ }
+}

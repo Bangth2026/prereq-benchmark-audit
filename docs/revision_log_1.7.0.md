@@ -27,4 +27,9 @@ No registered result changes.
   `dgcpl_grid.sh`, `dgcpl_grid_eval.py`; Table S20): three configurations, seed 42, CPU. Tuning moved DGCPL's
   pooled AUC by -0.002 (>=1 unseen) and +0.002 (both unseen); the BERT-directional regression with C tuned on the
   same validation pairs stayed ahead on both-unseen pairs (-0.021 [-0.094, 0.038]).
+- Source file of the DGCPL LectureBank positives (`scripts/v57/dgcpl_source_file_check.py`,
+  `results/v57/dgcpl_source_file_check.json`; Supplementary Table S6b), checking the DGCPL authors' reply of
+  17 Dec 2026 on issue wisejw/DGCPL#1: allowing for duplicate and variant topic names, LectureBank 2.0
+  `split/train_edges_positive_0.txt` read with identifiers numbered from 1 reproduces 601 of the 601 positives
+  (read correctly, 2); no other split file reproduces more than 549.
 - README, CITATION.cff and .zenodo.json at version 1.7.0; `docs/hashes.txt` regenerated.
